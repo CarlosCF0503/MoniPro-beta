@@ -44,7 +44,7 @@ do horário e a plataforma registra pontos e horas de monitoria.
 
 No RF-005, a coordenação assina e revoga a declaração pelo painel; o script
 `scripts/certificados.js` continua para emergências. Os códigos a partir do RF-008 vêm dos planos de novas funcionalidades e
-entram no Documento de Especificação na versão seguinte à v7.2.
+entram no Documento de Especificação a partir da v7.3.
 
 ### Páginas (`Monipro_web/`)
 
@@ -54,12 +54,13 @@ entram no Documento de Especificação na versão seguinte à v7.2.
 | `escolha_cadastro.html`, `cadastro.html`, `confirmar_email.html` | Cadastro de aluno ou monitor e confirmação do e-mail                       |
 | `redefinir_senha.html`                                           | Nova senha a partir do link enviado por e-mail                             |
 | `base.html`                                                      | Página inicial depois do login                                             |
-| `escolha_disciplina.html`, `cadastro_disciplina.html`            | Lista de disciplinas e cadastro de uma nova (monitor)                      |
+| `escolha_disciplina.html`, `cadastro_disciplina.html`            | Lista de disciplinas com busca e cadastro de uma nova (monitor)            |
 | `marcar_monitoria.html`                                          | Calendário e lista de vagas: inscrição (aluno) e criação de vaga (monitor) |
-| `perfil.html`, `perfil_aluno.html`, `perfil_monitor.html`        | Perfil de cada papel: inscrições, vagas, confirmação, pontos e horas       |
+| `perfil_aluno.html`, `perfil_monitor.html`                       | Perfil de cada papel: inscrições, vagas, confirmação, pontos e horas       |
 | `ranking.html`                                                   | Ranking de pontos por disciplina e semestre                                |
 | `painel.html`                                                    | Painel da coordenação (entrada pelo login com `?perfil=coordenacao`)       |
 | `certificado.html`                                               | Declaração de horas para imprimir                                          |
+| `verificar.html`                                                 | Conferência pública de uma declaração pelo código de verificação           |
 | `privacidade.html`                                               | Aviso de privacidade (LGPD)                                                |
 
 ## Arquitetura
@@ -73,7 +74,9 @@ entram no Documento de Especificação na versão seguinte à v7.2.
   (`Monipro_web/Dockerfile`). O JavaScript usa ES modules: cada página carrega
   `JS/config.js` (script comum, gerado no servidor) e o módulo da tela
   (`<script type="module">`), que importa o que usa, como `chamadaApi()` e `escaparHtml()` de
-  `JS/api.js` e `showToast()` de `JS/toast.js`. Nada é compartilhado por variável global.
+  `JS/api.js` e `showToast()` de `JS/toast.js`. Nada é compartilhado por variável global. As
+  telas maiores ficam divididas em módulos nas pastas `JS/marcar/`, `JS/perfil/`, `JS/painel/` e
+  `JS/disciplina/`.
 - **Banco:** migrações versionadas em `prisma/migrations/`. As regras que dependem de
   concorrência (capacidade da vaga, inscrição duplicada, confirmação de presença) rodam em
   `$transaction` com trava de linha.
@@ -136,11 +139,13 @@ docker compose -f docker-compose.e2e.yml down -v
   2 horas. O token não fica acessível ao JavaScript da página. Sair (`POST /auth/sair`)
   incrementa `versao_token` do usuário, o que invalida todas as sessões abertas, inclusive
   uma cópia roubada do cookie. Trocar a senha tem o mesmo efeito.
-- **Senhas:** bcrypt, com política de tamanho mínimo e limite de 72 caracteres. O login leva
-  o mesmo tempo para e-mail existente ou não.
+- **Senhas:** bcrypt (módulo nativo), com política de tamanho mínimo e limite de 72 bytes,
+  porque o bcrypt ignora o que passa disso (letra acentuada conta como 2). O login leva o mesmo
+  tempo para e-mail existente ou não.
 - **Defesas:** Helmet, CORS restrito às origens de `ALLOWED_ORIGINS`, limite global de
   requisições e limite extra em `/auth`. Os identificadores aparecem mascarados nos logs. O
-  frontend escapa todo dado vindo da API antes de inserir no HTML (`escaparHtml`).
+  frontend escapa todo dado vindo da API antes de inserir no HTML (`escaparHtml`). Um id
+  inválido na URL responde 404, antes de chegar ao banco.
 - **Banco:** conexão com SSL e validação da CA (`DB_CA_CERT`).
 - **LGPD:** a exclusão da conta anonimiza os dados pessoais, e `scripts/retencao.js` aplica
   os prazos de retenção (só simula, a não ser que receba `--aplicar`).
@@ -152,7 +157,10 @@ docker compose -f docker-compose.e2e.yml down -v
   pelo terminal. `--email ... --reenviar-convite` manda outro; a própria pessoa também pode pedir
   um link em "Esqueci minha senha". A coordenação entra por `/coordenacao` (ou pelo link "Acesso
   da coordenação" no rodapé do login). O cadastro público não cria coordenador.
-- **Segredos:** ficam só no `.env` de cada servidor, que não é versionado.
+- **Segredos:** ficam só no `.env` de cada servidor, que não é versionado. O roteiro de troca
+  está em `docs/operacao/backup-e-segredos.md`.
+- **Cópias de segurança:** `scripts/backup-banco.sh` faz o `pg_dump` e cifra a saída com GPG
+  (chave pública no servidor, privada fora dele), sem gravar a cópia em texto aberto.
 
 ## Endpoints da API
 
@@ -244,5 +252,8 @@ segundo falha ao recriar os containers.
 
 - `docs/evidencias/`: registro de cada fase, com testes, DAST, LGPD, deploy e o incidente do
   deploy #64.
+- `docs/planejamento/`: planos de cada funcionalidade e das reescritas de tela, com as decisões
+  tomadas.
+- `docs/operacao/`: cópias de segurança cifradas e troca de segredos no servidor.
 - Documento de Especificação do Projeto Integrador: requisitos, regras de negócio, casos de
   teste e decisões. É entregue à parte, fora do repositório.
