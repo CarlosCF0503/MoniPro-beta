@@ -25,8 +25,8 @@ module.exports = {
     // testes de integração (npm run test:int), que não entram nesta conta.
     collectCoverageFrom: ['src/**/*.js', '!src/server.js'],
     coverageReporters: ['text-summary', 'lcov', 'json-summary'],
-    // Piso mínimo, um pouco abaixo do medido em 17/11/2026 (linhas 94%, instruções 93%,
-    // ramos 81%, funções 86%): uma queda maior que isso reprova o PR.
+    // Piso mínimo, um pouco abaixo do medido em 13/12/2026 (linhas 92%, instruções 91%,
+    // ramos 81%, funções 82,6%): uma queda maior que isso reprova o PR. Ver QUALITY.md.
     coverageThreshold: {
         global: { lines: 90, statements: 90, branches: 78, functions: 82 }
     }

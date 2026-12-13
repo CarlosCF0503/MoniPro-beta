@@ -17,7 +17,7 @@ portão verde: as regras de proteção da branch exigem pull request e esse stat
 ## Suíte de testes automatizados
 
 - **Jest 30** com **Supertest**: `npm run test:cobertura` (`jest --runInBand --coverage`).
-  São 46 suítes e 714 testes (em 04/12/2026) de rotas, regras de negócio e módulos do
+  São 46 suítes e 714 testes (em 13/12/2026) de rotas, regras de negócio e módulos do
   front, com o Prisma simulado. Não precisam de banco.
 - No mesmo workflow, um segundo job roda `npm run test:int` contra um PostgreSQL 17 de
   verdade, criado vazio a cada execução: migrações, travas de concorrência e
@@ -30,7 +30,7 @@ O piso fica travado em `jest.config.js` (`coverageThreshold`) e conta todo o `sr
 menos o `server.js`. Se a cobertura cair abaixo de qualquer um dos valores, o Jest
 falha e o PR é reprovado.
 
-| Métrica    | Mínimo | Medido em 04/12/2026 |
+| Métrica    | Mínimo | Medido em 13/12/2026 |
 | ---------- | -----: | -------------------: |
 | Linhas     |    90% |               92,07% |
 | Instruções |    90% |               91,49% |
@@ -40,6 +40,12 @@ falha e o PR é reprovado.
 O MoniPro não tem componente de IA/ML, então o piso fica acima dos 80% de referência.
 Ele foi calibrado um pouco abaixo do valor medido, para que só uma queda real reprove.
 O piso sobe quando a cobertura medida sobe e nunca desce sem uma decisão da equipe.
+
+A margem em funções é a menor (0,6 ponto). Quase todas as funções que faltam são dos
+repositórios (`src/repositories/`), que os testes unitários simulam e que o `npm run test:int`
+exercita contra o PostgreSQL. Essa cobertura não entra na conta do portão, que mede só os
+testes unitários. Uma função nova num service ou num controller sem teste já pode reprovar
+o PR.
 
 ## Outras travas do mesmo portão
 
