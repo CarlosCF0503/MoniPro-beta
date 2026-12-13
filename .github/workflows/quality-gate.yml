@@ -1,8 +1,10 @@
-name: Verificação de Pull Request
+name: Quality Gate
 
-# R11: roda o mesmo gate de qualidade dos deploys (testes + lint) em todo pull request
-# para develop ou main, para que um problema seja apontado ANTES do merge, e não só
-# depois, no push que dispara o deploy. Inclui a auditoria de dependências de produção.
+# Portão de qualidade (ver QUALITY.md). Roda em todo pull request para develop ou main:
+# checkout, instalação, testes com piso de cobertura e lint (ESLint + Prettier), mais a
+# auditoria de dependências de produção. Na main, o job "Testes, lint e auditoria de
+# dependências" é um status check obrigatório: se falhar, o botão de merge fica bloqueado.
+# (Antes se chamava pull-request.yml — R11. O nome dos jobs não mudou.)
 
 on:
   pull_request:
