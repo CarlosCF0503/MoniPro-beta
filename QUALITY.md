@@ -2,8 +2,10 @@
 
 O portão de qualidade do MoniPro é o workflow
 [`.github/workflows/quality-gate.yml`](.github/workflows/quality-gate.yml). Ele roda
-sozinho em todo pull request para `main` e `develop`. Um PR só entra na `main` com o
-portão verde: as regras de proteção da branch exigem pull request e esse status check.
+sozinho em todo pull request para `main` e `develop`, e a equipe só mescla com o portão
+verde. Isso ainda é um combinado, não uma trava: em 13/12/2026 nem a `main` nem a `develop`
+tinham proteção de branch. Tornar o portão uma verificação obrigatória nas duas é um dos
+próximos passos da especificação.
 
 ## Linter (análise estática)
 
