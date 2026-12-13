@@ -27,6 +27,8 @@ const app = require('../src/app');
 
 const tokenMonitor = gerarToken({ id: 10, tipo: 'monitor' });
 const tokenAluno = gerarToken({ id: 20, tipo: 'aluno' });
+// R14: a vaga precisa estar no futuro; data relativa para o teste não vencer
+const HORARIO_FUTURO = new Date(Date.now() + 15 * 24 * 60 * 60 * 1000).toISOString();
 
 const cadastroValido = {
     nome_completo: 'Ana Aluna',
@@ -138,7 +140,7 @@ describe('POST /monitorias — schema', () => {
             .set('Cookie', `monipro_sessao=${tokenMonitor}`)
             .send({
                 id_disciplina: 1,
-                horario: '2026-12-10T14:00:00.000Z',
+                horario: HORARIO_FUTURO,
                 local: 'Sala 12',
                 status: 'cancelada'
             });
@@ -154,7 +156,7 @@ describe('POST /agendamentos — schema', () => {
         const resposta = await request(app)
             .post('/agendamentos')
             .set('Cookie', `monipro_sessao=${tokenAluno}`)
-            .send({ id_monitoria: 'abc', data_hora: '2026-12-10T14:00:00.000Z' });
+            .send({ id_monitoria: 'abc', data_hora: HORARIO_FUTURO });
 
         expect(resposta.status).toBe(400);
         expect(resposta.body.campos.id_monitoria).toBe('A monitoria selecionada é inválida.');
@@ -179,7 +181,7 @@ describe('POST /agendamentos — schema', () => {
         const resposta = await request(app)
             .post('/agendamentos')
             .set('Cookie', `monipro_sessao=${tokenAluno}`)
-            .send({ id_monitoria: 5, data_hora: '2026-12-10T14:00:00.000Z', status: 'concluido' });
+            .send({ id_monitoria: 5, data_hora: HORARIO_FUTURO, status: 'concluido' });
 
         expect(resposta.status).toBe(201);
         expect(prisma.agendamento.create.mock.calls[0][0].data.status).toBe('pendente');
