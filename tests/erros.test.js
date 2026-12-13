@@ -20,6 +20,8 @@ const app = require('../src/app');
 
 const tokenMonitor = gerarToken({ id: 10, tipo: 'monitor' });
 const tokenAluno = gerarToken({ id: 20, tipo: 'aluno' });
+// R14: a vaga precisa estar no futuro; data relativa para o teste não vencer
+const HORARIO_FUTURO = new Date(Date.now() + 15 * 24 * 60 * 60 * 1000).toISOString();
 
 describe('middleware central de erro', () => {
     beforeEach(() => jest.clearAllMocks());
@@ -90,7 +92,7 @@ describe('middleware central de erro', () => {
         const resposta = await request(app)
             .post('/monitorias')
             .set('Cookie', `monipro_sessao=${tokenMonitor}`)
-            .send({ id_disciplina: 99, horario: '2026-12-10T14:00:00.000Z', local: 'Sala 12' });
+            .send({ id_disciplina: 99, horario: HORARIO_FUTURO, local: 'Sala 12' });
 
         expect(resposta.status).toBe(400);
         expect(resposta.body.campos.id_disciplina).toBe('A disciplina informada não existe.');
