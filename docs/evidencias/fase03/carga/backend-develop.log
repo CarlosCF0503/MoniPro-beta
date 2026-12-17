@@ -1,0 +1,605 @@
+[dotenv@17.3.1] injecting env (0) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
+⚠️  JWT_SECRET tem menos de 32 caracteres. Use um segredo longo e aleatório.
+[dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  enable debug logging with { debug: true }
+{"level":30,"time":1797528783215,"pid":1,"hostname":"369f96dbe327","msg":"Conexão com o banco de dados estabelecida"}
+{"level":30,"time":1797528783219,"pid":1,"hostname":"369f96dbe327","porta":3000,"msg":"Servidor MoniPro no ar"}
+{"level":30,"time":1797528794141,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528794141,"pid":1,"hostname":"369f96dbe327","id":10,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528794141,"pid":1,"hostname":"369f96dbe327","id":10,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528794216,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528794216,"pid":1,"hostname":"369f96dbe327","id":11,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528794216,"pid":1,"hostname":"369f96dbe327","id":11,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528794288,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528794288,"pid":1,"hostname":"369f96dbe327","id":12,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528794288,"pid":1,"hostname":"369f96dbe327","id":12,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528794349,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528794349,"pid":1,"hostname":"369f96dbe327","id":13,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528794349,"pid":1,"hostname":"369f96dbe327","id":13,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528794411,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528794411,"pid":1,"hostname":"369f96dbe327","id":14,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528794411,"pid":1,"hostname":"369f96dbe327","id":14,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528794472,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528794472,"pid":1,"hostname":"369f96dbe327","id":15,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528794472,"pid":1,"hostname":"369f96dbe327","id":15,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528794551,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528794551,"pid":1,"hostname":"369f96dbe327","id":16,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528794551,"pid":1,"hostname":"369f96dbe327","id":16,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528794614,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528794614,"pid":1,"hostname":"369f96dbe327","id":17,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528794614,"pid":1,"hostname":"369f96dbe327","id":17,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528794679,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528794680,"pid":1,"hostname":"369f96dbe327","id":18,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528794680,"pid":1,"hostname":"369f96dbe327","id":18,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528794754,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528794754,"pid":1,"hostname":"369f96dbe327","id":19,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528794754,"pid":1,"hostname":"369f96dbe327","id":19,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528794813,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528794813,"pid":1,"hostname":"369f96dbe327","id":20,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528794813,"pid":1,"hostname":"369f96dbe327","id":20,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528794875,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528794875,"pid":1,"hostname":"369f96dbe327","id":21,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528794875,"pid":1,"hostname":"369f96dbe327","id":21,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528794948,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528794948,"pid":1,"hostname":"369f96dbe327","id":22,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528794948,"pid":1,"hostname":"369f96dbe327","id":22,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528795020,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528795020,"pid":1,"hostname":"369f96dbe327","id":23,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528795020,"pid":1,"hostname":"369f96dbe327","id":23,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528795079,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528795079,"pid":1,"hostname":"369f96dbe327","id":24,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528795080,"pid":1,"hostname":"369f96dbe327","id":24,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528795154,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528795154,"pid":1,"hostname":"369f96dbe327","id":25,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528795154,"pid":1,"hostname":"369f96dbe327","id":25,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528795219,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528795219,"pid":1,"hostname":"369f96dbe327","id":26,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528795219,"pid":1,"hostname":"369f96dbe327","id":26,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528795276,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528795276,"pid":1,"hostname":"369f96dbe327","id":27,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528795276,"pid":1,"hostname":"369f96dbe327","id":27,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528795341,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528795341,"pid":1,"hostname":"369f96dbe327","id":28,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528795341,"pid":1,"hostname":"369f96dbe327","id":28,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528795405,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528795405,"pid":1,"hostname":"369f96dbe327","id":29,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528795405,"pid":1,"hostname":"369f96dbe327","id":29,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528795459,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528795459,"pid":1,"hostname":"369f96dbe327","id":30,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528795459,"pid":1,"hostname":"369f96dbe327","id":30,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528795531,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528795531,"pid":1,"hostname":"369f96dbe327","id":31,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528795531,"pid":1,"hostname":"369f96dbe327","id":31,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528795605,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528795605,"pid":1,"hostname":"369f96dbe327","id":32,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528795605,"pid":1,"hostname":"369f96dbe327","id":32,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528795664,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528795664,"pid":1,"hostname":"369f96dbe327","id":33,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528795664,"pid":1,"hostname":"369f96dbe327","id":33,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528795735,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528795735,"pid":1,"hostname":"369f96dbe327","id":34,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528795735,"pid":1,"hostname":"369f96dbe327","id":34,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528795791,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528795791,"pid":1,"hostname":"369f96dbe327","id":35,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528795791,"pid":1,"hostname":"369f96dbe327","id":35,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528795864,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528795864,"pid":1,"hostname":"369f96dbe327","id":36,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528795864,"pid":1,"hostname":"369f96dbe327","id":36,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528795928,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528795928,"pid":1,"hostname":"369f96dbe327","id":37,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528795928,"pid":1,"hostname":"369f96dbe327","id":37,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528795994,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528795994,"pid":1,"hostname":"369f96dbe327","id":38,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528795994,"pid":1,"hostname":"369f96dbe327","id":38,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528796054,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528796054,"pid":1,"hostname":"369f96dbe327","id":39,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528796054,"pid":1,"hostname":"369f96dbe327","id":39,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528796122,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528796122,"pid":1,"hostname":"369f96dbe327","id":40,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528796122,"pid":1,"hostname":"369f96dbe327","id":40,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528796184,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528796184,"pid":1,"hostname":"369f96dbe327","id":41,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528796184,"pid":1,"hostname":"369f96dbe327","id":41,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528796241,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528796241,"pid":1,"hostname":"369f96dbe327","id":42,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528796241,"pid":1,"hostname":"369f96dbe327","id":42,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528796312,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528796312,"pid":1,"hostname":"369f96dbe327","id":43,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528796312,"pid":1,"hostname":"369f96dbe327","id":43,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528796383,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528796383,"pid":1,"hostname":"369f96dbe327","id":44,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528796383,"pid":1,"hostname":"369f96dbe327","id":44,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528796449,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528796449,"pid":1,"hostname":"369f96dbe327","id":45,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528796449,"pid":1,"hostname":"369f96dbe327","id":45,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528796513,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528796513,"pid":1,"hostname":"369f96dbe327","id":46,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528796513,"pid":1,"hostname":"369f96dbe327","id":46,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528796578,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528796578,"pid":1,"hostname":"369f96dbe327","id":47,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528796578,"pid":1,"hostname":"369f96dbe327","id":47,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528796641,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528796641,"pid":1,"hostname":"369f96dbe327","id":48,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528796641,"pid":1,"hostname":"369f96dbe327","id":48,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528796709,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528796709,"pid":1,"hostname":"369f96dbe327","id":49,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528796709,"pid":1,"hostname":"369f96dbe327","id":49,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528796779,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528796779,"pid":1,"hostname":"369f96dbe327","id":50,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528796779,"pid":1,"hostname":"369f96dbe327","id":50,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528796850,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528796850,"pid":1,"hostname":"369f96dbe327","id":51,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528796850,"pid":1,"hostname":"369f96dbe327","id":51,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528796907,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528796907,"pid":1,"hostname":"369f96dbe327","id":52,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528796907,"pid":1,"hostname":"369f96dbe327","id":52,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528796970,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528796970,"pid":1,"hostname":"369f96dbe327","id":53,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528796970,"pid":1,"hostname":"369f96dbe327","id":53,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528797037,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528797037,"pid":1,"hostname":"369f96dbe327","id":54,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528797037,"pid":1,"hostname":"369f96dbe327","id":54,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528797112,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528797112,"pid":1,"hostname":"369f96dbe327","id":55,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528797112,"pid":1,"hostname":"369f96dbe327","id":55,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528797172,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528797172,"pid":1,"hostname":"369f96dbe327","id":56,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528797172,"pid":1,"hostname":"369f96dbe327","id":56,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528797244,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528797244,"pid":1,"hostname":"369f96dbe327","id":57,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528797244,"pid":1,"hostname":"369f96dbe327","id":57,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528797318,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528797318,"pid":1,"hostname":"369f96dbe327","id":58,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528797318,"pid":1,"hostname":"369f96dbe327","id":58,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528797379,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528797379,"pid":1,"hostname":"369f96dbe327","id":59,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528797379,"pid":1,"hostname":"369f96dbe327","id":59,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528797440,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528797440,"pid":1,"hostname":"369f96dbe327","id":60,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528797440,"pid":1,"hostname":"369f96dbe327","id":60,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528797503,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528797503,"pid":1,"hostname":"369f96dbe327","id":61,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528797503,"pid":1,"hostname":"369f96dbe327","id":61,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528797578,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528797578,"pid":1,"hostname":"369f96dbe327","id":62,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528797578,"pid":1,"hostname":"369f96dbe327","id":62,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528797644,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528797644,"pid":1,"hostname":"369f96dbe327","id":63,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528797644,"pid":1,"hostname":"369f96dbe327","id":63,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528797701,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528797701,"pid":1,"hostname":"369f96dbe327","id":64,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528797701,"pid":1,"hostname":"369f96dbe327","id":64,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528797775,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528797775,"pid":1,"hostname":"369f96dbe327","id":65,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528797775,"pid":1,"hostname":"369f96dbe327","id":65,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528797850,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528797851,"pid":1,"hostname":"369f96dbe327","id":66,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528797851,"pid":1,"hostname":"369f96dbe327","id":66,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528797934,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528797934,"pid":1,"hostname":"369f96dbe327","id":67,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528797934,"pid":1,"hostname":"369f96dbe327","id":67,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528798008,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528798008,"pid":1,"hostname":"369f96dbe327","id":68,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528798008,"pid":1,"hostname":"369f96dbe327","id":68,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528798081,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528798081,"pid":1,"hostname":"369f96dbe327","id":69,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528798081,"pid":1,"hostname":"369f96dbe327","id":69,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528798155,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528798155,"pid":1,"hostname":"369f96dbe327","id":70,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528798155,"pid":1,"hostname":"369f96dbe327","id":70,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528798220,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528798220,"pid":1,"hostname":"369f96dbe327","id":71,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528798220,"pid":1,"hostname":"369f96dbe327","id":71,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528798295,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528798295,"pid":1,"hostname":"369f96dbe327","id":72,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528798295,"pid":1,"hostname":"369f96dbe327","id":72,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528798358,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528798358,"pid":1,"hostname":"369f96dbe327","id":73,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528798358,"pid":1,"hostname":"369f96dbe327","id":73,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528798426,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528798426,"pid":1,"hostname":"369f96dbe327","id":74,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528798426,"pid":1,"hostname":"369f96dbe327","id":74,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528798486,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528798486,"pid":1,"hostname":"369f96dbe327","id":75,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528798486,"pid":1,"hostname":"369f96dbe327","id":75,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528798546,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528798546,"pid":1,"hostname":"369f96dbe327","id":76,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528798546,"pid":1,"hostname":"369f96dbe327","id":76,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528798615,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528798615,"pid":1,"hostname":"369f96dbe327","id":77,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528798615,"pid":1,"hostname":"369f96dbe327","id":77,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528798692,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528798692,"pid":1,"hostname":"369f96dbe327","id":78,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528798692,"pid":1,"hostname":"369f96dbe327","id":78,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528798751,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528798751,"pid":1,"hostname":"369f96dbe327","id":79,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528798751,"pid":1,"hostname":"369f96dbe327","id":79,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528798827,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528798827,"pid":1,"hostname":"369f96dbe327","id":80,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528798827,"pid":1,"hostname":"369f96dbe327","id":80,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528798887,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528798887,"pid":1,"hostname":"369f96dbe327","id":81,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528798887,"pid":1,"hostname":"369f96dbe327","id":81,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528798960,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528798960,"pid":1,"hostname":"369f96dbe327","id":82,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528798960,"pid":1,"hostname":"369f96dbe327","id":82,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528799029,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528799029,"pid":1,"hostname":"369f96dbe327","id":83,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528799029,"pid":1,"hostname":"369f96dbe327","id":83,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528799091,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528799091,"pid":1,"hostname":"369f96dbe327","id":84,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528799091,"pid":1,"hostname":"369f96dbe327","id":84,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528799165,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528799165,"pid":1,"hostname":"369f96dbe327","id":85,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528799165,"pid":1,"hostname":"369f96dbe327","id":85,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528799238,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528799239,"pid":1,"hostname":"369f96dbe327","id":86,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528799239,"pid":1,"hostname":"369f96dbe327","id":86,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528799310,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528799310,"pid":1,"hostname":"369f96dbe327","id":87,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528799310,"pid":1,"hostname":"369f96dbe327","id":87,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528799385,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528799385,"pid":1,"hostname":"369f96dbe327","id":88,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528799385,"pid":1,"hostname":"369f96dbe327","id":88,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528799446,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528799446,"pid":1,"hostname":"369f96dbe327","id":89,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528799446,"pid":1,"hostname":"369f96dbe327","id":89,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528799503,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528799503,"pid":1,"hostname":"369f96dbe327","id":90,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528799503,"pid":1,"hostname":"369f96dbe327","id":90,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528799581,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528799581,"pid":1,"hostname":"369f96dbe327","id":91,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528799581,"pid":1,"hostname":"369f96dbe327","id":91,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528799651,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528799651,"pid":1,"hostname":"369f96dbe327","id":92,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528799651,"pid":1,"hostname":"369f96dbe327","id":92,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528799724,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528799724,"pid":1,"hostname":"369f96dbe327","id":93,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528799724,"pid":1,"hostname":"369f96dbe327","id":93,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528799791,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528799791,"pid":1,"hostname":"369f96dbe327","id":94,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528799791,"pid":1,"hostname":"369f96dbe327","id":94,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528799859,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528799859,"pid":1,"hostname":"369f96dbe327","id":95,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528799859,"pid":1,"hostname":"369f96dbe327","id":95,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528799926,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528799927,"pid":1,"hostname":"369f96dbe327","id":96,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528799927,"pid":1,"hostname":"369f96dbe327","id":96,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528799988,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528799988,"pid":1,"hostname":"369f96dbe327","id":97,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528799988,"pid":1,"hostname":"369f96dbe327","id":97,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528800053,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528800053,"pid":1,"hostname":"369f96dbe327","id":98,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528800053,"pid":1,"hostname":"369f96dbe327","id":98,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528800126,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528800126,"pid":1,"hostname":"369f96dbe327","id":99,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528800126,"pid":1,"hostname":"369f96dbe327","id":99,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528800204,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528800204,"pid":1,"hostname":"369f96dbe327","id":100,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528800204,"pid":1,"hostname":"369f96dbe327","id":100,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528800280,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528800280,"pid":1,"hostname":"369f96dbe327","id":101,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528800280,"pid":1,"hostname":"369f96dbe327","id":101,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528800356,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528800356,"pid":1,"hostname":"369f96dbe327","id":102,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528800356,"pid":1,"hostname":"369f96dbe327","id":102,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528800417,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528800417,"pid":1,"hostname":"369f96dbe327","id":103,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528800417,"pid":1,"hostname":"369f96dbe327","id":103,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528800476,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528800477,"pid":1,"hostname":"369f96dbe327","id":104,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528800477,"pid":1,"hostname":"369f96dbe327","id":104,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528800544,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528800544,"pid":1,"hostname":"369f96dbe327","id":105,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528800544,"pid":1,"hostname":"369f96dbe327","id":105,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528800608,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528800608,"pid":1,"hostname":"369f96dbe327","id":106,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528800608,"pid":1,"hostname":"369f96dbe327","id":106,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528800676,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528800676,"pid":1,"hostname":"369f96dbe327","id":107,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528800676,"pid":1,"hostname":"369f96dbe327","id":107,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528800745,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528800745,"pid":1,"hostname":"369f96dbe327","id":108,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528800745,"pid":1,"hostname":"369f96dbe327","id":108,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528800808,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528800808,"pid":1,"hostname":"369f96dbe327","id":109,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528800808,"pid":1,"hostname":"369f96dbe327","id":109,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528800873,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528800873,"pid":1,"hostname":"369f96dbe327","id":110,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528800873,"pid":1,"hostname":"369f96dbe327","id":110,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528800932,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528800932,"pid":1,"hostname":"369f96dbe327","id":111,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528800932,"pid":1,"hostname":"369f96dbe327","id":111,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528800997,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528800997,"pid":1,"hostname":"369f96dbe327","id":112,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528800997,"pid":1,"hostname":"369f96dbe327","id":112,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528801059,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528801059,"pid":1,"hostname":"369f96dbe327","id":113,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528801059,"pid":1,"hostname":"369f96dbe327","id":113,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528801126,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528801126,"pid":1,"hostname":"369f96dbe327","id":114,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528801127,"pid":1,"hostname":"369f96dbe327","id":114,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528801188,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528801188,"pid":1,"hostname":"369f96dbe327","id":115,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528801188,"pid":1,"hostname":"369f96dbe327","id":115,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528801247,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528801247,"pid":1,"hostname":"369f96dbe327","id":116,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528801247,"pid":1,"hostname":"369f96dbe327","id":116,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528801312,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528801312,"pid":1,"hostname":"369f96dbe327","id":117,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528801312,"pid":1,"hostname":"369f96dbe327","id":117,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528801378,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528801378,"pid":1,"hostname":"369f96dbe327","id":118,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528801378,"pid":1,"hostname":"369f96dbe327","id":118,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528801444,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528801444,"pid":1,"hostname":"369f96dbe327","id":119,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528801444,"pid":1,"hostname":"369f96dbe327","id":119,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528801507,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528801507,"pid":1,"hostname":"369f96dbe327","id":120,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528801507,"pid":1,"hostname":"369f96dbe327","id":120,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528801580,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528801580,"pid":1,"hostname":"369f96dbe327","id":121,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528801580,"pid":1,"hostname":"369f96dbe327","id":121,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528801642,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528801642,"pid":1,"hostname":"369f96dbe327","id":122,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528801642,"pid":1,"hostname":"369f96dbe327","id":122,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528801701,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528801701,"pid":1,"hostname":"369f96dbe327","id":123,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528801701,"pid":1,"hostname":"369f96dbe327","id":123,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528801776,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528801776,"pid":1,"hostname":"369f96dbe327","id":124,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528801776,"pid":1,"hostname":"369f96dbe327","id":124,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528801842,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528801842,"pid":1,"hostname":"369f96dbe327","id":125,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528801842,"pid":1,"hostname":"369f96dbe327","id":125,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528801906,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528801906,"pid":1,"hostname":"369f96dbe327","id":126,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528801906,"pid":1,"hostname":"369f96dbe327","id":126,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528801971,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528801972,"pid":1,"hostname":"369f96dbe327","id":127,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528801972,"pid":1,"hostname":"369f96dbe327","id":127,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528802043,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528802043,"pid":1,"hostname":"369f96dbe327","id":128,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528802043,"pid":1,"hostname":"369f96dbe327","id":128,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528802102,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528802102,"pid":1,"hostname":"369f96dbe327","id":129,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528802102,"pid":1,"hostname":"369f96dbe327","id":129,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528802161,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528802161,"pid":1,"hostname":"369f96dbe327","id":130,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528802161,"pid":1,"hostname":"369f96dbe327","id":130,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528802229,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528802230,"pid":1,"hostname":"369f96dbe327","id":131,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528802230,"pid":1,"hostname":"369f96dbe327","id":131,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528802303,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528802303,"pid":1,"hostname":"369f96dbe327","id":132,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528802303,"pid":1,"hostname":"369f96dbe327","id":132,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528802364,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528802364,"pid":1,"hostname":"369f96dbe327","id":133,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528802364,"pid":1,"hostname":"369f96dbe327","id":133,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528802424,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528802424,"pid":1,"hostname":"369f96dbe327","id":134,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528802424,"pid":1,"hostname":"369f96dbe327","id":134,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528802488,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528802488,"pid":1,"hostname":"369f96dbe327","id":135,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528802488,"pid":1,"hostname":"369f96dbe327","id":135,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528802559,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528802559,"pid":1,"hostname":"369f96dbe327","id":136,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528802559,"pid":1,"hostname":"369f96dbe327","id":136,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528802626,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528802626,"pid":1,"hostname":"369f96dbe327","id":137,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528802626,"pid":1,"hostname":"369f96dbe327","id":137,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528802716,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528802716,"pid":1,"hostname":"369f96dbe327","id":138,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528802716,"pid":1,"hostname":"369f96dbe327","id":138,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528802777,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528802777,"pid":1,"hostname":"369f96dbe327","id":139,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528802777,"pid":1,"hostname":"369f96dbe327","id":139,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528802841,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528802842,"pid":1,"hostname":"369f96dbe327","id":140,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528802842,"pid":1,"hostname":"369f96dbe327","id":140,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528802912,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528802912,"pid":1,"hostname":"369f96dbe327","id":141,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528802912,"pid":1,"hostname":"369f96dbe327","id":141,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528803004,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528803004,"pid":1,"hostname":"369f96dbe327","id":142,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528803004,"pid":1,"hostname":"369f96dbe327","id":142,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528803089,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528803089,"pid":1,"hostname":"369f96dbe327","id":143,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528803089,"pid":1,"hostname":"369f96dbe327","id":143,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528803164,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528803164,"pid":1,"hostname":"369f96dbe327","id":144,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528803164,"pid":1,"hostname":"369f96dbe327","id":144,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528803232,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528803232,"pid":1,"hostname":"369f96dbe327","id":145,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528803232,"pid":1,"hostname":"369f96dbe327","id":145,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528803294,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528803294,"pid":1,"hostname":"369f96dbe327","id":146,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528803294,"pid":1,"hostname":"369f96dbe327","id":146,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528803354,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528803354,"pid":1,"hostname":"369f96dbe327","id":147,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528803354,"pid":1,"hostname":"369f96dbe327","id":147,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528803416,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528803416,"pid":1,"hostname":"369f96dbe327","id":148,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528803416,"pid":1,"hostname":"369f96dbe327","id":148,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528803496,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528803496,"pid":1,"hostname":"369f96dbe327","id":149,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528803496,"pid":1,"hostname":"369f96dbe327","id":149,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528803570,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528803570,"pid":1,"hostname":"369f96dbe327","id":150,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528803570,"pid":1,"hostname":"369f96dbe327","id":150,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528803646,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528803646,"pid":1,"hostname":"369f96dbe327","id":151,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528803646,"pid":1,"hostname":"369f96dbe327","id":151,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528803710,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528803710,"pid":1,"hostname":"369f96dbe327","id":152,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528803710,"pid":1,"hostname":"369f96dbe327","id":152,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528803787,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528803787,"pid":1,"hostname":"369f96dbe327","id":153,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528803787,"pid":1,"hostname":"369f96dbe327","id":153,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528803868,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528803868,"pid":1,"hostname":"369f96dbe327","id":154,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528803868,"pid":1,"hostname":"369f96dbe327","id":154,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528803927,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528803927,"pid":1,"hostname":"369f96dbe327","id":155,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528803927,"pid":1,"hostname":"369f96dbe327","id":155,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528804005,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528804005,"pid":1,"hostname":"369f96dbe327","id":156,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528804005,"pid":1,"hostname":"369f96dbe327","id":156,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528804072,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528804072,"pid":1,"hostname":"369f96dbe327","id":157,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528804072,"pid":1,"hostname":"369f96dbe327","id":157,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528804139,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528804139,"pid":1,"hostname":"369f96dbe327","id":158,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528804139,"pid":1,"hostname":"369f96dbe327","id":158,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528804202,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528804202,"pid":1,"hostname":"369f96dbe327","id":159,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528804202,"pid":1,"hostname":"369f96dbe327","id":159,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528804264,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528804264,"pid":1,"hostname":"369f96dbe327","id":160,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528804264,"pid":1,"hostname":"369f96dbe327","id":160,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528804337,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528804337,"pid":1,"hostname":"369f96dbe327","id":161,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528804337,"pid":1,"hostname":"369f96dbe327","id":161,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528804405,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528804405,"pid":1,"hostname":"369f96dbe327","id":162,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528804405,"pid":1,"hostname":"369f96dbe327","id":162,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528804468,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528804468,"pid":1,"hostname":"369f96dbe327","id":163,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528804468,"pid":1,"hostname":"369f96dbe327","id":163,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528804533,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528804533,"pid":1,"hostname":"369f96dbe327","id":164,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528804533,"pid":1,"hostname":"369f96dbe327","id":164,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528804593,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528804593,"pid":1,"hostname":"369f96dbe327","id":165,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528804593,"pid":1,"hostname":"369f96dbe327","id":165,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528804670,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528804670,"pid":1,"hostname":"369f96dbe327","id":166,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528804670,"pid":1,"hostname":"369f96dbe327","id":166,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528804748,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528804748,"pid":1,"hostname":"369f96dbe327","id":167,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528804748,"pid":1,"hostname":"369f96dbe327","id":167,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528804820,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528804820,"pid":1,"hostname":"369f96dbe327","id":168,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528804820,"pid":1,"hostname":"369f96dbe327","id":168,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528804899,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528804899,"pid":1,"hostname":"369f96dbe327","id":169,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528804899,"pid":1,"hostname":"369f96dbe327","id":169,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528804965,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528804966,"pid":1,"hostname":"369f96dbe327","id":170,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528804966,"pid":1,"hostname":"369f96dbe327","id":170,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528805031,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528805031,"pid":1,"hostname":"369f96dbe327","id":171,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528805031,"pid":1,"hostname":"369f96dbe327","id":171,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528805104,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528805104,"pid":1,"hostname":"369f96dbe327","id":172,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528805104,"pid":1,"hostname":"369f96dbe327","id":172,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528805170,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528805170,"pid":1,"hostname":"369f96dbe327","id":173,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528805170,"pid":1,"hostname":"369f96dbe327","id":173,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528805245,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528805245,"pid":1,"hostname":"369f96dbe327","id":174,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528805245,"pid":1,"hostname":"369f96dbe327","id":174,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528805312,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528805312,"pid":1,"hostname":"369f96dbe327","id":175,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528805312,"pid":1,"hostname":"369f96dbe327","id":175,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528805388,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528805388,"pid":1,"hostname":"369f96dbe327","id":176,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528805388,"pid":1,"hostname":"369f96dbe327","id":176,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528805460,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528805460,"pid":1,"hostname":"369f96dbe327","id":177,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528805460,"pid":1,"hostname":"369f96dbe327","id":177,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528805531,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528805531,"pid":1,"hostname":"369f96dbe327","id":178,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528805531,"pid":1,"hostname":"369f96dbe327","id":178,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528805592,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528805592,"pid":1,"hostname":"369f96dbe327","id":179,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528805592,"pid":1,"hostname":"369f96dbe327","id":179,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528805661,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528805661,"pid":1,"hostname":"369f96dbe327","id":180,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528805661,"pid":1,"hostname":"369f96dbe327","id":180,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528805723,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528805723,"pid":1,"hostname":"369f96dbe327","id":181,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528805723,"pid":1,"hostname":"369f96dbe327","id":181,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528805795,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528805795,"pid":1,"hostname":"369f96dbe327","id":182,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528805795,"pid":1,"hostname":"369f96dbe327","id":182,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528805871,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528805871,"pid":1,"hostname":"369f96dbe327","id":183,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528805871,"pid":1,"hostname":"369f96dbe327","id":183,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528805933,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528805934,"pid":1,"hostname":"369f96dbe327","id":184,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528805934,"pid":1,"hostname":"369f96dbe327","id":184,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528805993,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528805993,"pid":1,"hostname":"369f96dbe327","id":185,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528805993,"pid":1,"hostname":"369f96dbe327","id":185,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528806058,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528806058,"pid":1,"hostname":"369f96dbe327","id":186,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528806058,"pid":1,"hostname":"369f96dbe327","id":186,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528806136,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528806136,"pid":1,"hostname":"369f96dbe327","id":187,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528806136,"pid":1,"hostname":"369f96dbe327","id":187,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528806204,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528806204,"pid":1,"hostname":"369f96dbe327","id":188,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528806204,"pid":1,"hostname":"369f96dbe327","id":188,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528806263,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528806263,"pid":1,"hostname":"369f96dbe327","id":189,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528806263,"pid":1,"hostname":"369f96dbe327","id":189,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528806335,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528806335,"pid":1,"hostname":"369f96dbe327","id":190,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528806335,"pid":1,"hostname":"369f96dbe327","id":190,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528806401,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528806401,"pid":1,"hostname":"369f96dbe327","id":191,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528806401,"pid":1,"hostname":"369f96dbe327","id":191,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528806461,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528806461,"pid":1,"hostname":"369f96dbe327","id":192,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528806461,"pid":1,"hostname":"369f96dbe327","id":192,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528806538,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528806538,"pid":1,"hostname":"369f96dbe327","id":193,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528806538,"pid":1,"hostname":"369f96dbe327","id":193,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528806603,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528806603,"pid":1,"hostname":"369f96dbe327","id":194,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528806603,"pid":1,"hostname":"369f96dbe327","id":194,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528806666,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528806666,"pid":1,"hostname":"369f96dbe327","id":195,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528806666,"pid":1,"hostname":"369f96dbe327","id":195,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528806743,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528806743,"pid":1,"hostname":"369f96dbe327","id":196,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528806743,"pid":1,"hostname":"369f96dbe327","id":196,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528806818,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528806818,"pid":1,"hostname":"369f96dbe327","id":197,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528806818,"pid":1,"hostname":"369f96dbe327","id":197,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528806880,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528806880,"pid":1,"hostname":"369f96dbe327","id":198,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528806880,"pid":1,"hostname":"369f96dbe327","id":198,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528806952,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528806952,"pid":1,"hostname":"369f96dbe327","id":199,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528806952,"pid":1,"hostname":"369f96dbe327","id":199,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528807017,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528807017,"pid":1,"hostname":"369f96dbe327","id":200,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528807017,"pid":1,"hostname":"369f96dbe327","id":200,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528807085,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528807085,"pid":1,"hostname":"369f96dbe327","id":201,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528807085,"pid":1,"hostname":"369f96dbe327","id":201,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528807150,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528807150,"pid":1,"hostname":"369f96dbe327","id":202,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528807150,"pid":1,"hostname":"369f96dbe327","id":202,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528807214,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528807214,"pid":1,"hostname":"369f96dbe327","id":203,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528807214,"pid":1,"hostname":"369f96dbe327","id":203,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528807272,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528807272,"pid":1,"hostname":"369f96dbe327","id":204,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528807272,"pid":1,"hostname":"369f96dbe327","id":204,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528807335,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528807335,"pid":1,"hostname":"369f96dbe327","id":205,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528807335,"pid":1,"hostname":"369f96dbe327","id":205,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528807396,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528807396,"pid":1,"hostname":"369f96dbe327","id":206,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528807396,"pid":1,"hostname":"369f96dbe327","id":206,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528807459,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528807459,"pid":1,"hostname":"369f96dbe327","id":207,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528807459,"pid":1,"hostname":"369f96dbe327","id":207,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528807525,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528807525,"pid":1,"hostname":"369f96dbe327","id":208,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528807525,"pid":1,"hostname":"369f96dbe327","id":208,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":30,"time":1797528807586,"pid":1,"hostname":"369f96dbe327","modelo":"confirmar-email","msg":"E-mail não enviado (EMAIL_TRANSPORTE=console)"}
+{"level":30,"time":1797528807586,"pid":1,"hostname":"369f96dbe327","id":209,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797528807586,"pid":1,"hostname":"369f96dbe327","id":209,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
