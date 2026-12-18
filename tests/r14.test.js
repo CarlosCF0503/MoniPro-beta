@@ -1,6 +1,12 @@
 // Certificados, PR 1 (R14): vaga e inscrição só no futuro, e a finalização não aceita término
 // no futuro nem sessão com mais de 4h. Sem isso, duas contas combinadas forjariam pontos e horas.
 jest.mock('../src/services/notificacaoService');
+// Aqui só importa o passado e o futuro; a faixa de 07:00 a 22:00 (RN-015) tem testes próprios em
+// horarioVaga.test.js. Sem o mock, "4 minutos atrás" falharia de madrugada.
+jest.mock('../src/utils/horarioVaga', () => ({
+    ...jest.requireActual('../src/utils/horarioVaga'),
+    dentroDoHorarioDasVagas: () => true
+}));
 jest.mock('../src/config/bancoDeDados', () => ({
     // Plano 7: a disciplina das vagas existe e está aprovada
     disciplina: { findUnique: async () => ({ id: 1, status: 'aprovada', id_criador: null }) },

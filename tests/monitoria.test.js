@@ -1,5 +1,6 @@
 const request = require('supertest');
 const { gerarToken } = require('./helpers/token');
+const { emDias } = require('./helpers/horario');
 
 // Plano 3: os avisos por e-mail têm testes próprios (tests/notificacoes.test.js)
 jest.mock('../src/services/notificacaoService');
@@ -34,8 +35,8 @@ const tokenAluno = gerarToken({ id: 20, tipo: 'aluno' });
 
 const dadosVaga = {
     id_disciplina: 1,
-    // R14: a vaga precisa estar no futuro; data relativa para o teste não vencer
-    horario: new Date(Date.now() + 10 * 24 * 60 * 60 * 1000).toISOString(),
+    // R14: a vaga precisa estar no futuro; data relativa para o teste não vencer. RN-015: às 14h.
+    horario: emDias(10).toISOString(),
     local: 'Sala 12'
 };
 
@@ -436,7 +437,7 @@ describe('PATCH /monitorias/:id (editar vaga, RF-009 e RN-010)', () => {
     });
 
     it('com novo horário, a data_hora das inscrições acompanha a vaga', async () => {
-        const novo = daqui(5 * 24 * HORA).toISOString();
+        const novo = emDias(5).toISOString();
         const resposta = await editar({ horario: novo });
 
         expect(resposta.status).toBe(200);
@@ -451,7 +452,7 @@ describe('PATCH /monitorias/:id (editar vaga, RF-009 e RN-010)', () => {
         prisma.$queryRaw.mockResolvedValue([vaga]);
 
         const resposta = await editar({
-            horario: daqui(5 * 24 * HORA).toISOString(),
+            horario: emDias(5).toISOString(),
             local: 'Sala 30'
         });
 
@@ -562,7 +563,7 @@ describe('PATCH /monitorias/:id (editar vaga, RF-009 e RN-010)', () => {
     it('retorna 409 quando o monitor já tem outra vaga ativa no novo horário', async () => {
         prisma.monitoria.findFirst.mockResolvedValue({ id: 8 });
 
-        const resposta = await editar({ horario: daqui(5 * 24 * HORA).toISOString() });
+        const resposta = await editar({ horario: emDias(5).toISOString() });
 
         expect(resposta.status).toBe(409);
         expect(prisma.monitoria.findFirst.mock.calls[0][0].where.id).toEqual({ not: 7 });

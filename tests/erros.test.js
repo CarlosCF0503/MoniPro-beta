@@ -1,6 +1,7 @@
 // Tarefa 8 — tratamento de erro robusto (classes de erro + middleware central)
 const request = require('supertest');
 const { gerarToken } = require('./helpers/token');
+const { emDias } = require('./helpers/horario');
 
 jest.mock('../src/config/bancoDeDados', () => ({
     // Plano 7: a disciplina das vagas existe e está aprovada
@@ -21,7 +22,7 @@ const app = require('../src/app');
 const tokenMonitor = gerarToken({ id: 10, tipo: 'monitor' });
 const tokenAluno = gerarToken({ id: 20, tipo: 'aluno' });
 // R14: a vaga precisa estar no futuro; data relativa para o teste não vencer
-const HORARIO_FUTURO = new Date(Date.now() + 15 * 24 * 60 * 60 * 1000).toISOString();
+const HORARIO_FUTURO = emDias(15).toISOString();
 
 describe('middleware central de erro', () => {
     beforeEach(() => jest.clearAllMocks());
