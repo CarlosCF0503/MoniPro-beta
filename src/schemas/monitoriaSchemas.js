@@ -7,6 +7,7 @@ const { normalizarLinkSala, MENSAGEM_LINK_SALA } = require('../utils/linkSala');
 const { TURNOS } = require('../config/turnos');
 const { MAX_OCORRENCIAS } = require('../config/recorrencia');
 const { gerarOcorrencias, diaNoCampus } = require('../utils/recorrencia');
+const { dentroDoHorarioDasVagas, MENSAGEM_HORARIO_VAGA } = require('../utils/horarioVaga');
 
 const MENSAGEM_CAPACIDADE = 'A capacidade da vaga deve ser um número inteiro maior ou igual a 1.';
 
@@ -33,10 +34,14 @@ const camposCriar = z.object({
     horario: dataHoraIso({
         obrigatorio: 'O horário é obrigatório.',
         invalido: 'O horário deve ser uma data/hora ISO 8601 (ex.: 2026-09-10T14:00:00.000Z).'
-    }).refine(
-        (valor) => new Date(valor).getTime() > Date.now() - MINUTOS_TOLERANCIA_RELOGIO * 60000,
-        'Escolha um dia e horário que ainda não passaram.'
-    ),
+    })
+        .refine(
+            (valor) => new Date(valor).getTime() > Date.now() - MINUTOS_TOLERANCIA_RELOGIO * 60000,
+            'Escolha um dia e horário que ainda não passaram.'
+        )
+        // RN-015: início entre 07:00 e 22:00 (horário de Brasília). Na vaga semanal todas as
+        // datas têm a mesma hora, então basta conferir a primeira.
+        .refine(dentroDoHorarioDasVagas, MENSAGEM_HORARIO_VAGA),
     // Obrigatório na presencial; na on-line o local vira "On-line" (ver o refinamento abaixo)
     local: textoObrigatorio('O local é obrigatório.', 120).optional(),
     modalidade: modalidade.optional(),
