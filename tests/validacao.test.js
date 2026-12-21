@@ -1,6 +1,7 @@
 // Tarefa 9 — validação de entrada com schema (zod)
 const request = require('supertest');
 const { gerarToken } = require('./helpers/token');
+const { emDias } = require('./helpers/horario');
 
 // Plano 3: os avisos por e-mail têm testes próprios (tests/notificacoes.test.js)
 jest.mock('../src/services/notificacaoService');
@@ -28,7 +29,7 @@ const app = require('../src/app');
 const tokenMonitor = gerarToken({ id: 10, tipo: 'monitor' });
 const tokenAluno = gerarToken({ id: 20, tipo: 'aluno' });
 // R14: a vaga precisa estar no futuro; data relativa para o teste não vencer
-const HORARIO_FUTURO = new Date(Date.now() + 15 * 24 * 60 * 60 * 1000).toISOString();
+const HORARIO_FUTURO = emDias(15).toISOString();
 
 const cadastroValido = {
     nome_completo: 'Ana Aluna',

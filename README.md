@@ -250,10 +250,22 @@ segundo falha ao recriar os containers.
 
 ## Documentação e evidências
 
+Em vigor (descrevem o sistema como ele está hoje):
+
+- `README.md`: este arquivo.
+- `QUALITY.md`: o portão de qualidade, o piso de cobertura e os números medidos.
+- `SECURITY.md`: como reportar uma falha de segurança e o que fazer num incidente com dado
+  pessoal (LGPD).
+- `docs/operacao/deploy-e-rollback.md`: deploy, conferência e como voltar a versão anterior.
+- `docs/operacao/backup-e-segredos.md`: cópias de segurança cifradas e troca de segredos no
+  servidor.
+
+Registro histórico (valem para a data em que foram escritos):
+
+- `docs/planejamento/`: planos de cada funcionalidade e das reescritas de tela, com as decisões
+  tomadas. Todos já foram entregues.
 - `docs/evidencias/`: registro de cada fase, com testes, DAST, LGPD, deploy e o incidente do
   deploy #64.
-- `docs/planejamento/`: planos de cada funcionalidade e das reescritas de tela, com as decisões
-  tomadas.
-- `docs/operacao/`: cópias de segurança cifradas e troca de segredos no servidor.
-- Documento de Especificação do Projeto Integrador: requisitos, regras de negócio, casos de
-  teste e decisões. É entregue à parte, fora do repositório.
+
+O Documento de Especificação do Projeto Integrador (requisitos, regras de negócio, casos de
+teste e decisões) é entregue à parte, fora do repositório.

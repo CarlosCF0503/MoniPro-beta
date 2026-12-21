@@ -3,6 +3,7 @@
 const request = require('supertest');
 const app = require('../../src/app');
 const h = require('./helpers');
+const { emDias } = require('../helpers/horario');
 
 afterAll(() => h.prisma.$disconnect());
 beforeEach(() => h.limparBanco());
@@ -57,7 +58,7 @@ describe('Disciplina pendente', () => {
 
     it('vagas: o criador abre e vê; aluno e outro monitor não veem nem se inscrevem', async () => {
         const { criador, outro, aluno, doCriador, pendente } = await cenario();
-        const horario = new Date(Date.now() + 3 * h.DIA).toISOString();
+        const horario = emDias(3).toISOString();
         const criada = await doCriador.post('/monitorias', {
             id_disciplina: pendente.id,
             horario,
@@ -95,7 +96,7 @@ describe('Revisão pela coordenação', () => {
         const { coord, aluno, doCriador, pendente } = await cenario();
         await doCriador.post('/monitorias', {
             id_disciplina: pendente.id,
-            horario: new Date(Date.now() + 3 * h.DIA).toISOString(),
+            horario: emDias(3).toISOString(),
             local: 'Sala 1'
         });
         const doCoord = await como(coord);
@@ -122,7 +123,7 @@ describe('Revisão pela coordenação', () => {
         const { coord, criador, calc, doCriador, pendente } = await cenario();
         const vaga = await doCriador.post('/monitorias', {
             id_disciplina: pendente.id,
-            horario: new Date(Date.now() + 3 * h.DIA).toISOString(),
+            horario: emDias(3).toISOString(),
             local: 'Sala 1'
         });
         await h.prisma.eventoPontuacao.create({

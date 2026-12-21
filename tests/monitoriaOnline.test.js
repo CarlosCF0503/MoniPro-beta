@@ -5,8 +5,9 @@ const {
     atualizarMonitoriaSchema
 } = require('../src/schemas/monitoriaSchemas');
 const { montar } = require('../src/services/email/modelos');
+const { emDias } = require('./helpers/horario');
 
-const amanha = () => new Date(Date.now() + 24 * 60 * 60 * 1000).toISOString();
+const amanha = () => emDias(1).toISOString();
 const base = () => ({ id_disciplina: 3, horario: amanha(), capacidade: 2 });
 
 describe('link da sala', () => {

@@ -1,0 +1,113 @@
+{
+ "cenarios": [
+  {
+   "nome": "Usuários navegando: lista de vagas (GET /monitorias/:id)",
+   "conc": 50,
+   "n": 1494,
+   "rps": 49.8,
+   "p50": 16.45469999999841,
+   "p95": 30.575199999999313,
+   "p99": 216.5053999999982,
+   "max": 255.1154000000024,
+   "ok": 1494,
+   "erros": 0,
+   "st": {
+    "200": 1494
+   }
+  },
+  {
+   "nome": "Usuários navegando: lista de vagas (GET /monitorias/:id)",
+   "conc": 100,
+   "n": 2988,
+   "rps": 99.6,
+   "p50": 14.854899999998452,
+   "p95": 30.509500000000116,
+   "p99": 277.42519999999786,
+   "max": 389.7676999999967,
+   "ok": 2988,
+   "erros": 0,
+   "st": {
+    "200": 2988
+   }
+  },
+  {
+   "nome": "Usuários navegando: lista de vagas (GET /monitorias/:id)",
+   "conc": 200,
+   "n": 5955,
+   "rps": 198.5,
+   "p50": 16.16150000000198,
+   "p95": 35.198199999998906,
+   "p99": 385.5436000000045,
+   "max": 506.0883000000031,
+   "ok": 5955,
+   "erros": 0,
+   "st": {
+    "200": 5955
+   }
+  },
+  {
+   "nome": "Login sem pausa (POST /auth/login)",
+   "conc": 10,
+   "n": 1634,
+   "rps": 81.7,
+   "p50": 123.37780000001658,
+   "p95": 143.16380000000936,
+   "p99": 152.2509999999893,
+   "max": 167.53130000000237,
+   "ok": 1634,
+   "erros": 0,
+   "st": {
+    "200": 1634
+   }
+  },
+  {
+   "nome": "Login sem pausa (POST /auth/login)",
+   "conc": 50,
+   "n": 1672,
+   "rps": 83.6,
+   "p50": 607.0418000000063,
+   "p95": 646.0653999999922,
+   "p99": 672.594299999997,
+   "max": 5570.233400000026,
+   "ok": 1672,
+   "erros": 0,
+   "st": {
+    "200": 1672
+   }
+  },
+  {
+   "nome": "Inscrição simultânea na mesma vaga (POST /agendamentos)",
+   "conc": 200,
+   "n": 200,
+   "rps": 208.2791807463434,
+   "p50": 654.5327999999863,
+   "p95": 934.2239000000118,
+   "p99": 951.4635000000126,
+   "max": 952.8371999999799,
+   "ok": 10,
+   "erros": 0,
+   "st": {
+    "201": 10,
+    "409": 190
+   },
+   "porStatus": {
+    "201": 10,
+    "409": 190
+   },
+   "vagaStatus": 201,
+   "idVaga": 26
+  }
+ ],
+ "preparo": {
+  "alunos": 200,
+  "idDisc": 1
+ },
+ "vagaResp": "{\"success\":true,\"monitoria\":{\"id\":26,\"horario\":\"2026-12-20T17:00:00.000Z\",\"data_fim\":null,\"descricao\":\"Teste de carga\",\"local\":\"Sala de carga\",\"status\":\"ativa\",\"capacidade\":10,\"modalidade\":\"presencial\",\"link\":null,\"id_serie\":null,\"id_monitor\":1,\"id_disciplina\":1}}",
+ "conferencia": {
+  "capacidade": 10,
+  "vagas_disponiveis": 0,
+  "na_fila": 0
+ },
+ "amostraOutro": "{\"success\":false,\"erro\":\"Esta vaga de monitoria está lotada.\"}",
+ "data": "2026-12-17T17:39:17.550Z"
+}

@@ -12,6 +12,7 @@ const {
 const logger = require('../utils/logger');
 const { randomUUID } = require('crypto');
 const { gerarOcorrencias } = require('../utils/recorrencia');
+const { dentroDoHorarioDasVagas, MENSAGEM_HORARIO_VAGA } = require('../utils/horarioVaga');
 const { MINUTOS_MAX_SESSAO, MINUTOS_TOLERANCIA_RELOGIO } = require('../utils/regrasConclusao');
 const {
     ErroValidacao,
@@ -22,8 +23,8 @@ const {
 } = require('../utils/erros');
 
 // RN-010: devolve o novo horário (Date) se ele de fato muda, ou null. Mudar dia ou horário
-// exige 24h ou mais até o início atual, um horário que ainda não passou e nenhuma outra vaga
-// ativa do mesmo monitor no mesmo horário.
+// exige 24h ou mais até o início atual, um horário que ainda não passou, entre 07:00 e 22:00
+// (RN-015), e nenhuma outra vaga ativa do mesmo monitor no mesmo horário.
 async function validarNovoHorario(vaga, horario, agora, tx) {
     if (horario === undefined) return null;
     const novo = new Date(horario);
@@ -39,6 +40,11 @@ async function validarNovoHorario(vaga, horario, agora, tx) {
     if (novo <= agora) {
         const mensagem = 'Escolha um dia e horário que ainda não passaram.';
         throw new ErroValidacao(mensagem, { horario: mensagem });
+    }
+    // RN-015: só o horário novo é conferido; uma vaga antiga fora da faixa continua editável
+    // nos outros campos.
+    if (!dentroDoHorarioDasVagas(novo)) {
+        throw new ErroValidacao(MENSAGEM_HORARIO_VAGA, { horario: MENSAGEM_HORARIO_VAGA });
     }
     const conflito = await monitoriaRepository.buscarOutraAtivaNoHorario(
         vaga.id_monitor,

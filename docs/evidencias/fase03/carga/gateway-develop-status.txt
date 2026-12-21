@@ -1,0 +1,8 @@
+Respostas HTTP no log de acesso do Nginx da pilha local, rodada da develop (17/12/2026)
+
+200  13899
+201  211   (200 cadastros, 1 vaga e 10 inscrições)
+409  190   (inscrições recusadas por vaga lotada)
+
+Nenhuma resposta 4xx além das 409 e nenhuma 5xx. As contagens por cenário em carga-develop.json confirmam isso.
+As outras linhas do log são mensagens de inicialização do Nginx, sem código HTTP.
