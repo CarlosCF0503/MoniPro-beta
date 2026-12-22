@@ -125,8 +125,8 @@ class CertificadoService {
     }
 
     /**
-     * Revogação (PR 5), só pelo script scripts/certificados.js até existir o perfil
-     * Administrador. Sem `aplicar`, só devolve o que faria. Vale para a válida e para a
+     * Revogação pelo script scripts/certificados.js, para emergências; a coordenação revoga
+     * pelo painel (RF-031). Sem `aplicar`, só devolve o que faria. Vale para a válida e para a
      * substituída; a verificação pública passa a mostrar "Revogada" na hora.
      */
     async revogar(codigoDigitado, motivoDigitado, { aplicar = false, agora = new Date() } = {}) {

@@ -20,31 +20,32 @@ do horário e a plataforma registra pontos e horas de monitoria.
 
 ## Funcionalidades
 
-| Código          | Funcionalidade                                                                                      | Situação  |
-| :-------------- | :-------------------------------------------------------------------------------------------------- | :-------- |
-| RF-001          | Cadastro e login de aluno e monitor, sessão por cookie                                              | Concluído |
-| RF-002          | Vagas por disciplina e inscrição pelo calendário, com limite de capacidade                          | Concluído |
-| RF-003          | Perfil do aluno e do monitor, com as inscrições, as vagas e a exclusão da conta (LGPD)              | Concluído |
-| RF-004          | Gamificação: pontos depois da confirmação dos dois lados (monitor +10, aluno +2), extrato e ranking | Concluído |
-| RF-005          | Declaração de horas do monitor, por semestre, com código de verificação                             | Concluído |
-| RF-006 / RF-007 | Avaliação da monitoria (1 a 5), resumo sem nome para o monitor e moderação                          | Concluído |
-| RF-008 / RN-009 | Recuperar a senha por e-mail                                                                        | Concluído |
-| RF-009 / RN-010 | Editar uma vaga ativa                                                                               | Concluído |
-| RF-010 / RN-011 | Avisos por e-mail ao aluno (vaga alterada ou cancelada, lembretes)                                  | Concluído |
-| RF-011 / RN-008 | Extrato de pontos e ranking por disciplina e semestre                                               | Concluído |
-| RF-012 / RN-014 | Painel da coordenação: indicadores e gráficos do semestre, monitores e registro de ações            | Concluído |
-| RF-013 / RN-015 | Lista de espera nas vagas lotadas, com inscrição automática quando abre um lugar                    | Concluído |
-| RF-014          | Vaga semanal: até 16 de uma vez, pula a data com conflito; cancelar esta e as próximas              | Concluído |
-| RF-015          | Adicionar à agenda: arquivo .ics da inscrição ou da vaga, gerado no navegador, com alarme 1 h antes | Concluído |
-| RF-016          | Monitoria on-line, com o link da sala só para os inscritos                                          | Concluído |
-| RN-016          | Faltas marcadas pelo monitor; 3 em 30 dias bloqueiam novas inscrições por 7 dias                    | Concluído |
-| RF-017          | Filtros em Marcar monitoria: período do dia, monitor e só com lugar livre (tela e API)              | Concluído |
-| RF-018 / RN-017 | Confirmação do e-mail no cadastro                                                                   | Concluído |
-| RN-001          | Cancelamento com pelo menos 24 h de antecedência                                                    | Concluído |
+| Código                                         | Funcionalidade                                                                                                                       | Situação  |
+| :--------------------------------------------- | :----------------------------------------------------------------------------------------------------------------------------------- | :-------- |
+| RF-001, RF-003, RN-002                         | Cadastro de aluno e monitor (uma conta por papel), login e sessão por cookie                                                         | Concluído |
+| RF-002, RN-012                                 | Confirmação do e-mail no cadastro                                                                                                    | Concluído |
+| RF-004, RN-004                                 | Recuperar a senha por e-mail                                                                                                         | Concluído |
+| RF-005, RF-024, RN-013                         | Disciplina criada por monitor: fica pendente até a coordenação aprovar, juntar ou recusar                                            | Concluído |
+| RF-006, RF-010, RF-011, RN-015                 | Vagas por disciplina (presenciais ou on-line, das 07:00 às 22:00) e inscrição pelo calendário, com filtros e limite de lugares       | Concluído |
+| RF-007                                         | Vaga semanal: até 16 de uma vez, pula a data com conflito; cancelar esta e as próximas                                               | Concluído |
+| RF-008, RN-005                                 | Editar uma vaga ativa                                                                                                                | Concluído |
+| RF-009, RF-028, RN-001                         | Cancelar vaga ou inscrição até 24 h antes, com as exceções da RN-001                                                                 | Concluído |
+| RF-012, RN-010                                 | Lista de espera nas vagas lotadas, com inscrição automática quando abre um lugar                                                     | Concluído |
+| RF-013                                         | Adicionar à agenda: arquivo .ics gerado no navegador, com alarme 1 h antes                                                           | Concluído |
+| RF-014, RN-006                                 | Avisos por e-mail ao aluno (inscrição, vaga alterada ou cancelada, lembrete, lugar aberto)                                           | Concluído |
+| RF-015, RF-029, RN-003, RN-007                 | Presença confirmada pelos dois lados, finalização da monitoria, pontos (monitor +10, aluno +2) e horas                               | Concluído |
+| RF-016, RF-030, RN-011                         | Faltas marcadas pelo monitor (3 em 30 dias bloqueiam por 7 dias) e pedido de revisão com atestado                                    | Concluído |
+| RF-017, RF-026, RN-008                         | Avaliação da monitoria (1 a 5), resumo sem nome para o monitor e moderação                                                           | Concluído |
+| RF-018                                         | Perfil do aluno e do monitor, com as inscrições, as vagas, as faltas, as horas e as avaliações                                       | Concluído |
+| RF-019                                         | Extrato de pontos e ranking de monitores por disciplina e semestre                                                                   | Concluído |
+| RF-020, RF-021                                 | Declaração de horas do monitor, por semestre, com verificação pública pelo código                                                    | Concluído |
+| RF-022, RF-023, RF-025, RF-031, RF-032, RN-009 | Painel da coordenação: indicadores, monitores, assinatura e revogação de declarações, faltas, pedidos de revisão e registro de ações | Concluído |
+| RF-027, RN-014                                 | Exclusão da própria conta (anonimização) e prazos de guarda dos dados (LGPD)                                                         | Concluído |
+| RN-016                                         | O monitor não se inscreve na própria vaga, nem pela conta de aluno                                                                   | Concluído |
 
-No RF-005, a coordenação assina e revoga a declaração pelo painel; o script
-`scripts/certificados.js` continua para emergências. Os códigos a partir do RF-008 vêm dos planos de novas funcionalidades e
-entram no Documento de Especificação a partir da v7.3.
+Os códigos seguem a numeração da especificação v7.5 (RN-001 a RN-016, RF-001 a RF-032). Os planos em `docs/planejamento/` usam a numeração da época.
+A assinatura e a revogação das declarações são feitas pelo painel; o script
+`scripts/certificados.js` continua para emergências.
 
 ### Páginas (`Monipro_web/`)
 
@@ -213,13 +214,14 @@ indicam rota restrita a esse papel.
 | GET    | `/admin/resumo`                        | Indicadores e gráficos do semestre (`periodo` opcional) (coordenação)        |
 | GET    | `/admin/monitores`                     | Uma linha por monitor com vaga no semestre (coordenação)                     |
 | GET    | `/admin/auditoria`                     | Últimas ações registradas no painel (coordenação)                            |
-| GET    | `/admin/certificados`                  | Certificados para assinar (`situacao=pendente`) ou assinados (coordenação)   |
-| GET    | `/admin/certificados/:id/sessoes`      | Sessões guardadas no certificado, para conferir (coordenação)                |
-| POST   | `/admin/certificados/:id/assinar`      | Assina o certificado e avisa o monitor (coordenação)                         |
+| GET    | `/admin/certificados`                  | Declarações para assinar (`situacao=pendente`) ou assinadas (coordenação)    |
+| GET    | `/admin/certificados/:id/sessoes`      | Sessões guardadas na declaração, para conferir (coordenação)                 |
+| POST   | `/admin/certificados/:id/assinar`      | Assina a declaração e avisa o monitor (coordenação)                          |
 | POST   | `/admin/certificados/:id/revogar`      | Revoga com motivo e avisa o monitor (coordenação)                            |
 | GET    | `/admin/disciplinas`                   | Pendentes de revisão, com a aprovada mais parecida (coordenação)             |
 | POST   | `/admin/disciplinas/:id/aprovar`       | Publica a disciplina para os alunos (coordenação)                            |
 | POST   | `/admin/disciplinas/:id/mesclar`       | Junta com uma aprovada; vagas e pontos passam para ela (coordenação)         |
+| POST   | `/admin/disciplinas/:id/recusar`       | Recusa com motivo; a disciplina e as vagas dela são removidas (coordenação)  |
 | GET    | `/admin/faltas`                        | Faltas do semestre, inscrições sem presença e bloqueados (coordenação)       |
 | POST   | `/admin/agendamentos/:id/falta`        | Marca a falta, sem o prazo de 7 dias do monitor (coordenação)                |
 | POST   | `/admin/agendamentos/:id/anular-falta` | Anula a falta com justificativa (coordenação)                                |
