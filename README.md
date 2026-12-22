@@ -40,8 +40,10 @@ do horário e a plataforma registra pontos e horas de monitoria.
 | RF-019                                         | Extrato de pontos e ranking de monitores por disciplina e semestre                                                                   | Concluído |
 | RF-020, RF-021                                 | Declaração de horas do monitor, por semestre, com verificação pública pelo código                                                    | Concluído |
 | RF-022, RF-023, RF-025, RF-031, RF-032, RN-009 | Painel da coordenação: indicadores, monitores, assinatura e revogação de declarações, faltas, pedidos de revisão e registro de ações | Concluído |
-| RF-027, RN-014                                 | Exclusão da própria conta (anonimização) e prazos de guarda dos dados (LGPD)                                                         | Concluído |
+| RF-027, RN-014                                 | Exclusão da própria conta (anonimização) e prazos de guarda dos dados (LGPD)                                                         | Parcial   |
 | RN-016                                         | O monitor não se inscreve na própria vaga, nem pela conta de aluno                                                                   | Concluído |
+
+A RN-014 está parcial porque a rotina de retenção (`scripts/retencao.js`) ainda não roda automaticamente no servidor.
 
 Os códigos seguem a numeração da especificação v7.5 (RN-001 a RN-016, RF-001 a RF-032). Os planos em `docs/planejamento/` usam a numeração da época.
 A assinatura e a revogação das declarações são feitas pelo painel; o script
