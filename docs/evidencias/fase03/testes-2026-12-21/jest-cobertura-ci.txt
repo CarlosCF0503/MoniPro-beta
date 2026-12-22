@@ -1,0 +1,520 @@
+Testes, lint e auditoria de dependências	Rodar testes automatizados com cobertura	﻿2026-12-22T01:32:03.4417816Z ##[group]Run npm run test:cobertura
+^[[36;1mnpm run test:cobertura^[[0m
+shell: /usr/bin/bash -e {0}
+env:
+  DATABASE_URL: ***localhost:5432/teste
+  JWT_SECRET: segredo-de-ci
+##[endgroup]
+
+> Moni-Pro@1.0.0 test:cobertura
+> jest --runInBand --coverage
+PASS tests/painelCoordenacao.test.js
+
+  ● Console
+
+    console.log
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+    console.log
+      [dotenv@17.3.1] injecting env (0) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+    console.log
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+    console.log
+      [dotenv@17.3.1] injecting env (0) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+PASS tests/monitoria.test.js
+  ● Console
+
+    console.log
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+{"level":30,"time":1797903126578,"pid":2933,"hostname":"runnervmee2he","id_monitoria":7,"id_monitor":10,"campos":["local"],"liberados":2,"promovidos_da_fila":0,"msg":"Vaga de monitoria editada"}
+PASS tests/perfilDados.test.js
+{"level":30,"time":1797903126582,"pid":2933,"hostname":"runnervmee2he","id_monitoria":7,"id_monitor":10,"campos":["horario"],"liberados":2,"promovidos_da_fila":0,"msg":"Vaga de monitoria editada"}
+{"level":30,"time":1797903126584,"pid":2933,"hostname":"runnervmee2he","id_monitoria":7,"id_monitor":10,"campos":["horario","local"],"liberados":2,"promovidos_da_fila":0,"msg":"Vaga de monitoria editada"}
+{"level":30,"time":1797903126587,"pid":2933,"hostname":"runnervmee2he","id_monitoria":7,"id_monitor":10,"campos":["local"],"liberados":2,"promovidos_da_fila":0,"msg":"Vaga de monitoria editada"}
+{"level":30,"time":1797903126589,"pid":2933,"hostname":"runnervmee2he","id_monitoria":7,"id_monitor":10,"campos":["descricao","capacidade"],"liberados":0,"promovidos_da_fila":0,"msg":"Vaga de monitoria editada"}
+{"level":30,"time":1797903126591,"pid":2933,"hostname":"runnervmee2he","id_monitoria":7,"id_monitor":10,"campos":["horario","local"],"liberados":0,"promovidos_da_fila":0,"msg":"Vaga de monitoria editada"}
+{"level":30,"time":1797903126594,"pid":2933,"hostname":"runnervmee2he","id_monitoria":7,"id_monitor":10,"campos":["local"],"liberados":0,"promovidos_da_fila":0,"msg":"Vaga de monitoria editada"}
+{"level":30,"time":1797903126607,"pid":2933,"hostname":"runnervmee2he","id_monitoria":7,"id_monitor":10,"campos":["capacidade"],"liberados":0,"promovidos_da_fila":0,"msg":"Vaga de monitoria editada"}
+{"level":30,"time":1797903126612,"pid":2933,"hostname":"runnervmee2he","id_monitoria":7,"id_monitor":10,"campos":["local"],"liberados":2,"promovidos_da_fila":0,"msg":"Vaga de monitoria editada"}
+{"level":30,"time":1797903126631,"pid":2933,"hostname":"runnervmee2he","id_monitoria":7,"id_monitor":10,"campos":["local"],"liberados":2,"promovidos_da_fila":0,"msg":"Vaga de monitoria editada"}
+PASS tests/agendamento.test.js
+  ● Console
+
+    console.log
+      [dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  load multiple .env files with { path: ['.env.local', '.env'] }
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+{"level":30,"time":1797903127507,"pid":2933,"hostname":"runnervmee2he","id_agendamento":9,"tamanho":209,"msg":"Revisão de falta pedida"}
+{"level":30,"time":1797903127513,"pid":2933,"hostname":"runnervmee2he","id_recurso":3,"id_coordenador":50,"msg":"Revisão de falta aceita"}
+{"level":30,"time":1797903127517,"pid":2933,"hostname":"runnervmee2he","id_recurso":3,"id_coordenador":50,"msg":"Revisão de falta recusada"}
+{"level":30,"time":1797903127605,"pid":2933,"hostname":"runnervmee2he","id_agendamento":9,"tamanho":3145733,"msg":"Revisão de falta pedida"}
+PASS tests/recursoFalta.test.js
+  ● Console
+
+    console.log
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+    console.log
+      [dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  enable debug logging with { debug: true }
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+    console.log
+      [dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  specify custom .env file path with { path: '/custom/path/.env' }
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+    console.log
+      [dotenv@17.3.1] injecting env (0) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+{"level":30,"time":1797903127622,"pid":2933,"hostname":"runnervmee2he","id_recurso":3,"id_coordenador":50,"msg":"Revisão de falta aceita"}
+{"level":30,"time":1797903127624,"pid":2933,"hostname":"runnervmee2he","id_recurso":3,"id_coordenador":50,"msg":"Revisão de falta recusada"}
+{"level":30,"time":1797903127943,"pid":2933,"hostname":"runnervmee2he","id_certificado":41,"id_coordenador":50,"msg":"Certificado assinado"}
+PASS tests/coordenacaoCertificados.test.js
+  ● Console
+
+    console.log
+      [dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  override existing env vars with { override: true }
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+    console.log
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+    console.log
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+    console.log
+      [dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  suppress all logs with { quiet: true }
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+{"level":30,"time":1797903127947,"pid":2933,"hostname":"runnervmee2he","id_certificado":41,"id_coordenador":50,"msg":"Certificado assinado"}
+{"level":30,"time":1797903127949,"pid":2933,"hostname":"runnervmee2he","id_certificado":41,"id_coordenador":50,"msg":"Certificado revogado pela coordenação"}
+{"level":30,"time":1797903127950,"pid":2933,"hostname":"runnervmee2he","id_certificado":41,"id_coordenador":50,"msg":"Certificado revogado pela coordenação"}
+{"level":30,"time":1797903127952,"pid":2933,"hostname":"runnervmee2he","id_certificado":41,"id_coordenador":50,"msg":"Certificado revogado pela coordenação"}
+{"level":30,"time":1797903127981,"pid":2933,"hostname":"runnervmee2he","id_certificado":41,"id_coordenador":50,"msg":"Certificado assinado"}
+{"level":30,"time":1797903127985,"pid":2933,"hostname":"runnervmee2he","id_certificado":41,"id_coordenador":50,"msg":"Certificado revogado pela coordenação"}
+{"level":30,"time":1797903128310,"pid":2933,"hostname":"runnervmee2he","id":7,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797903128310,"pid":2933,"hostname":"runnervmee2he","id":7,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":50,"time":1797903128381,"pid":2933,"hostname":"runnervmee2he","id":7,"err":"banco fora","msg":"Não foi possível gerar o link de confirmação"}
+{"level":30,"time":1797903128381,"pid":2933,"hostname":"runnervmee2he","id":7,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":40,"time":1797903128391,"pid":2933,"hostname":"runnervmee2he","identificador":"d***@exemplo.edu.br","tipo_usuario":"aluno","msg":"Tentativa de login falhou"}
+{"level":30,"time":1797903128402,"pid":2933,"hostname":"runnervmee2he","id":7,"msg":"E-mail confirmado pelo link"}
+{"level":30,"time":1797903128413,"pid":2933,"hostname":"runnervmee2he","id":7,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797903128415,"pid":2933,"hostname":"runnervmee2he","id":7,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797903128494,"pid":2933,"hostname":"runnervmee2he","id":7,"msg":"Senha redefinida pelo link"}
+{"level":30,"time":1797903128500,"pid":2933,"hostname":"runnervmee2he","id":7,"msg":"Link de confirmação de e-mail gerado"}
+{"level":30,"time":1797903128500,"pid":2933,"hostname":"runnervmee2he","id":7,"msg":"E-mail de conta pendente corrigido"}
+PASS tests/confirmarEmail.test.js
+  ● Console
+
+    console.log
+      [dotenv@17.3.1] injecting env (0) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+{"level":30,"time":1797903128833,"pid":2933,"hostname":"runnervmee2he","id":7,"msg":"Conta excluída (anonimizada) a pedido do titular"}
+{"level":40,"time":1797903128909,"pid":2933,"hostname":"runnervmee2he","id":3,"err":"banco fora","msg":"Não foi possível registrar o acesso"}
+PASS tests/privacidade.test.js
+  ● Console
+
+    console.log
+      [dotenv@17.3.1] injecting env (0) from .env -- tip: 🛡️ auth for agents: https://vestauth.com
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+PASS tests/marcarDatas.test.js
+PASS tests/notificacoes.test.js
+  ● Console
+
+    console.log
+      [dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  override existing env vars with { override: true }
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+{"level":40,"time":1797903129227,"pid":2933,"hostname":"runnervmee2he","id_notificacao":1,"modelo":"inscricao","tentativas":1,"err":"provedor fora do ar","msg":"Falha ao enviar aviso por e-mail"}
+{"level":40,"time":1797903129228,"pid":2933,"hostname":"runnervmee2he","id_notificacao":1,"modelo":"inscricao","tentativas":2,"err":"provedor fora do ar","msg":"Falha ao enviar aviso por e-mail"}
+{"level":40,"time":1797903129228,"pid":2933,"hostname":"runnervmee2he","id_notificacao":1,"modelo":"inscricao","tentativas":3,"err":"provedor fora do ar","msg":"Falha ao enviar aviso por e-mail"}
+{"level":40,"time":1797903129229,"pid":2933,"hostname":"runnervmee2he","id_notificacao":1,"modelo":"inscricao","tentativas":4,"err":"provedor fora do ar","msg":"Falha ao enviar aviso por e-mail"}
+{"level":40,"time":1797903129230,"pid":2933,"hostname":"runnervmee2he","id_notificacao":1,"modelo":"inscricao","tentativas":5,"err":"caixa inexistente","msg":"Falha ao enviar aviso por e-mail"}
+{"level":40,"time":1797903129231,"pid":2933,"hostname":"runnervmee2he","id_notificacao":1,"modelo":"inscricao","tentativas":1,"err":"falhou","msg":"Falha ao enviar aviso por e-mail"}
+{"level":30,"time":1797903129472,"pid":2933,"hostname":"runnervmee2he","id_disciplina":31,"id_coordenador":50,"msg":"Disciplina aprovada"}
+PASS tests/coordenacaoDisciplinas.test.js
+  ● Console
+
+    console.log
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+    console.log
+      [dotenv@17.3.1] injecting env (0) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+    console.log
+      [dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  write to custom object with { processEnv: myObject }
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+{"level":30,"time":1797903129478,"pid":2933,"hostname":"runnervmee2he","id_disciplina":31,"id_coordenador":50,"msg":"Disciplina aprovada"}
+{"level":30,"time":1797903129479,"pid":2933,"hostname":"runnervmee2he","origem":31,"destino":3,"vagas":2,"pontos":5,"msg":"Disciplinas mescladas"}
+{"level":30,"time":1797903129480,"pid":2933,"hostname":"runnervmee2he","origem":31,"destino":3,"vagas":1,"pontos":0,"msg":"Disciplinas mescladas"}
+{"level":30,"time":1797903129500,"pid":2933,"hostname":"runnervmee2he","id_disciplina":31,"id_coordenador":50,"msg":"Disciplina aprovada"}
+{"level":30,"time":1797903129504,"pid":2933,"hostname":"runnervmee2he","origem":31,"destino":3,"vagas":0,"pontos":0,"msg":"Disciplinas mescladas"}
+{"level":30,"time":1797903129812,"pid":2933,"hostname":"runnervmee2he","id_agendamento":9,"nota":4,"msg":"Monitoria avaliada"}
+{"level":30,"time":1797903129812,"pid":2933,"hostname":"runnervmee2he","id_agendamento":9,"nota":5,"msg":"Monitoria avaliada"}
+{"level":30,"time":1797903129820,"pid":2933,"hostname":"runnervmee2he","id_avaliacao":7,"ocultar":true,"id_coordenador":50,"msg":"Comentário moderado"}
+{"level":30,"time":1797903129820,"pid":2933,"hostname":"runnervmee2he","id_avaliacao":7,"ocultar":false,"id_coordenador":50,"msg":"Comentário moderado"}
+PASS tests/avaliacao.test.js
+  ● Console
+
+    console.log
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+    console.log
+      [dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  override existing env vars with { override: true }
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+    console.log
+      [dotenv@17.3.1] injecting env (0) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+    console.log
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+    console.log
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+{"level":30,"time":1797903129835,"pid":2933,"hostname":"runnervmee2he","id_agendamento":9,"nota":5,"msg":"Monitoria avaliada"}
+{"level":30,"time":1797903129850,"pid":2933,"hostname":"runnervmee2he","id_avaliacao":7,"ocultar":true,"id_coordenador":50,"msg":"Comentário moderado"}
+{"level":30,"time":1797903129852,"pid":2933,"hostname":"runnervmee2he","id_avaliacao":7,"ocultar":false,"id_coordenador":50,"msg":"Comentário moderado"}
+{"level":50,"time":1797903130174,"pid":2933,"hostname":"runnervmee2he","id":1,"err":"prisma.$transaction is not a function","msg":"Não foi possível gerar o link de confirmação"}
+{"level":30,"time":1797903130175,"pid":2933,"hostname":"runnervmee2he","id":1,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":40,"time":1797903130242,"pid":2933,"hostname":"runnervmee2he","identificador":"n***@exemplo.com","tipo_usuario":"aluno","msg":"Tentativa de login falhou"}
+{"level":40,"time":1797903130370,"pid":2933,"hostname":"runnervmee2he","identificador":"a***@exemplo.com","tipo_usuario":"aluno","msg":"Tentativa de login falhou"}
+{"level":40,"time":1797903130616,"pid":2933,"hostname":"runnervmee2he","identificador":"n***@exemplo.com","tipo_usuario":"aluno","msg":"Tentativa de login falhou"}
+{"level":40,"time":1797903130678,"pid":2933,"hostname":"runnervmee2he","identificador":"a***@exemplo.com","tipo_usuario":"aluno","msg":"Tentativa de login falhou"}
+{"level":40,"time":1797903130739,"pid":2933,"hostname":"runnervmee2he","identificador":"a***@exemplo.com","tipo_usuario":"aluno","msg":"Tentativa de login falhou"}
+{"level":40,"time":1797903130802,"pid":2933,"hostname":"runnervmee2he","identificador":"n***@exemplo.com","tipo_usuario":"aluno","msg":"Tentativa de login falhou"}
+{"level":40,"time":1797903130864,"pid":2933,"hostname":"runnervmee2he","identificador":"***23","tipo_usuario":"aluno","msg":"Tentativa de login falhou"}
+{"level":40,"time":1797903130927,"pid":2933,"hostname":"runnervmee2he","identificador":"a***@exemplo.com","tipo_usuario":"aluno","msg":"Tentativa de login falhou"}
+PASS tests/auth.test.js
+  ● Console
+
+    console.log
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+{"level":50,"time":1797903130991,"pid":2933,"hostname":"runnervmee2he","id":2,"err":"prisma.$transaction is not a function","msg":"Não foi possível gerar o link de confirmação"}
+{"level":30,"time":1797903130991,"pid":2933,"hostname":"runnervmee2he","id":2,"tipo_usuario":"monitor","msg":"Usuário cadastrado"}
+PASS tests/certificados.test.js
+  ● Console
+
+    console.log
+      [dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  override existing env vars with { override: true }
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+    console.log
+      [dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  override existing env vars with { override: true }
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+    console.log
+      [dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  load multiple .env files with { path: ['.env.local', '.env'] }
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+{"level":30,"time":1797903131390,"pid":2933,"hostname":"runnervmee2he","id_monitor":10,"periodo":"2026.2","substituidas":0,"msg":"Declaração de horas emitida"}
+{"level":30,"time":1797903131698,"pid":2933,"hostname":"runnervmee2he","id_agendamento":9,"id_coordenador":50,"msg":"Falta marcada pela coordenação"}
+{"level":30,"time":1797903131705,"pid":2933,"hostname":"runnervmee2he","id_agendamento":9,"id_coordenador":50,"msg":"Falta anulada pela coordenação"}
+{"level":30,"time":1797903131708,"pid":2933,"hostname":"runnervmee2he","id_agendamento":9,"id_coordenador":50,"msg":"Falta anulada pela coordenação"}
+PASS tests/coordenacaoFaltas.test.js
+  ● Console
+
+    console.log
+      [dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  enable debug logging with { debug: true }
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+    console.log
+      [dotenv@17.3.1] injecting env (0) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+    console.log
+      [dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  enable debug logging with { debug: true }
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+    console.log
+      [dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  suppress all logs with { quiet: true }
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+    console.log
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+{"level":30,"time":1797903131729,"pid":2933,"hostname":"runnervmee2he","id_agendamento":9,"id_coordenador":50,"msg":"Falta marcada pela coordenação"}
+{"level":30,"time":1797903131733,"pid":2933,"hostname":"runnervmee2he","id_agendamento":9,"id_coordenador":50,"msg":"Falta anulada pela coordenação"}
+PASS tests/disciplina.test.js
+  ● Console
+
+    console.log
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+PASS tests/sessao.test.js
+  ● Console
+
+    console.log
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+{"level":40,"time":1797903132361,"pid":2933,"hostname":"runnervmee2he","identificador":"a***@exemplo.com","tipo_usuario":"aluno","msg":"Tentativa de login falhou"}
+{"level":30,"time":1797903132723,"pid":2933,"hostname":"runnervmee2he","id_monitoria":5,"promovidos":2,"msg":"Lista de espera: lugar preenchido"}
+{"level":30,"time":1797903132724,"pid":2933,"hostname":"runnervmee2he","id_monitoria":5,"promovidos":1,"msg":"Lista de espera: lugar preenchido"}
+PASS tests/listaEspera.test.js
+  ● Console
+
+    console.log
+      [dotenv@17.3.1] injecting env (0) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+    console.log
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+    console.log
+      [dotenv@17.3.1] injecting env (0) from .env -- tip: 🛡️ auth for agents: https://vestauth.com
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+    console.log
+      [dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  write to custom object with { processEnv: myObject }
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+{"level":30,"time":1797903132752,"pid":2933,"hostname":"runnervmee2he","id_monitoria":5,"promovidos":1,"msg":"Lista de espera: lugar preenchido"}
+PASS tests/perfil.test.js
+  ● Console
+
+    console.log
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+PASS tests/vagasRecorrentes.test.js
+  ● Console
+
+    console.log
+      [dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  write to custom object with { processEnv: myObject }
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+{"level":50,"time":1797903133433,"pid":2933,"hostname":"runnervmee2he","err":{"type":"Error","message":"caiu","stack":"Error: caiu\n    at Object.<anonymous> (/home/runner/work/MoniPro-beta/MoniPro-beta/tests/vagasRecorrentes.test.js:103:64)\n    at Promise.finally.completed (/home/runner/work/MoniPro-beta/MoniPro-beta/node_modules/jest-circus/build/jestAdapterInit.js:1834:28)\n    at new Promise (<anonymous>)\n    at callAsyncCircusFn (/home/runner/work/MoniPro-beta/MoniPro-beta/node_modules/jest-circus/build/jestAdapterInit.js:1774:10)\n    at _callCircusTest (/home/runner/work/MoniPro-beta/MoniPro-beta/node_modules/jest-circus/build/jestAdapterInit.js:1167:40)\n    at processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at _runTestInContext (/home/runner/work/MoniPro-beta/MoniPro-beta/node_modules/jest-circus/build/jestAdapterInit.js:1103:3)\n    at runTestWithContext (/home/runner/work/MoniPro-beta/MoniPro-beta/node_modules/jest-circus/build/jestAdapterInit.js:996:5)\n    at _runTestsForDescribeBlockOnce (/home/runner/work/MoniPro-beta/MoniPro-beta/node_modules/jest-circus/build/jestAdapterInit.js:1008:11)\n    at _runTestsForDescribeBlock (/home/runner/work/MoniPro-beta/MoniPro-beta/node_modules/jest-circus/build/jestAdapterInit.js:824:5)\n    at _runTestsForDescribeBlockOnce (/home/runner/work/MoniPro-beta/MoniPro-beta/node_modules/jest-circus/build/jestAdapterInit.js:1003:11)\n    at _runTestsForDescribeBlock (/home/runner/work/MoniPro-beta/MoniPro-beta/node_modules/jest-circus/build/jestAdapterInit.js:824:5)\n    at run (/home/runner/work/MoniPro-beta/MoniPro-beta/node_modules/jest-circus/build/jestAdapterInit.js:789:3)\n    at runAndTransformResultsToJestFormat (/home/runner/work/MoniPro-beta/MoniPro-beta/node_modules/jest-circus/build/jestAdapterInit.js:2300:21)\n    at jestAdapter (/home/runner/work/MoniPro-beta/MoniPro-beta/node_modules/jest-circus/build/runner.js:111:19)\n    at runTestInternal (/home/runner/work/MoniPro-beta/MoniPro-beta/node_modules/jest-runner/build/index.js:247:16)\n    at runTest (/home/runner/work/MoniPro-beta/MoniPro-beta/node_modules/jest-runner/build/index.js:315:7)"},"metodo":"POST","rota":"/monitorias","msg":"Erro inesperado ao processar requisição"}
+{"level":30,"time":1797903133444,"pid":2933,"hostname":"runnervmee2he","id_serie":"s1","canceladas":2,"mantidas":0,"msg":"série de vagas cancelada a partir de uma data"}
+{"level":30,"time":1797903133447,"pid":2933,"hostname":"runnervmee2he","id_serie":"s1","canceladas":1,"mantidas":1,"msg":"série de vagas cancelada a partir de uma data"}
+PASS tests/validacao.test.js
+  ● Console
+
+    console.log
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+{"level":50,"time":1797903133798,"pid":2933,"hostname":"runnervmee2he","id":1,"err":"Cannot read properties of undefined (reading 'updateMany')","msg":"Não foi possível gerar o link de confirmação"}
+{"level":30,"time":1797903133798,"pid":2933,"hostname":"runnervmee2he","id":1,"tipo_usuario":"aluno","msg":"Usuário cadastrado"}
+{"level":40,"time":1797903133865,"pid":2933,"hostname":"runnervmee2he","identificador":"a***@exemplo.edu","tipo_usuario":"aluno","msg":"Tentativa de login falhou"}
+{"level":30,"time":1797903134128,"pid":2933,"hostname":"runnervmee2he","id":7,"msg":"Link de redefinição de senha gerado"}
+{"level":30,"time":1797903134137,"pid":2933,"hostname":"runnervmee2he","id":7,"msg":"Link de redefinição de senha gerado"}
+{"level":30,"time":1797903134230,"pid":2933,"hostname":"runnervmee2he","id":7,"msg":"Senha redefinida pelo link"}
+PASS tests/redefinirSenha.test.js
+  ● Console
+
+    console.log
+      [dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  suppress all logs with { quiet: true }
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+PASS tests/pontos.test.js
+  ● Console
+
+    console.log
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+    console.log
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+    console.log
+      [dotenv@17.3.1] injecting env (0) from .env -- tip: 🛡️ auth for agents: https://vestauth.com
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+PASS tests/erros.test.js
+  ● Console
+
+    console.log
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+PASS tests/agendaIcs.test.js
+PASS tests/r14.test.js
+  ● Console
+
+    console.log
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+PASS tests/monitoriaOnline.test.js
+PASS tests/revogacao.test.js
+  ● Console
+
+    console.log
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+    console.log
+      [dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  write to custom object with { processEnv: myObject }
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+    console.log
+      [dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  write to custom object with { processEnv: myObject }
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+PASS tests/horarioVaga.test.js
+  ● Console
+
+    console.log
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+{"level":30,"time":1797903135706,"pid":2933,"hostname":"runnervmee2he","id_monitoria":7,"id_monitor":10,"campos":["horario","local"],"liberados":0,"promovidos_da_fila":0,"msg":"Vaga de monitoria editada"}
+PASS tests/email.test.js
+PASS tests/inscricaoPropriaVaga.test.js
+  ● Console
+
+    console.log
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+    console.log
+      [dotenv@17.3.1] injecting env (0) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+    console.log
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+    console.log
+      [dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  write to custom object with { processEnv: myObject }
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+PASS tests/verificacao.test.js
+  ● Console
+
+    console.log
+      [dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  specify custom .env file path with { path: '/custom/path/.env' }
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+    console.log
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+    console.log
+      [dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  enable debug logging with { debug: true }
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+PASS tests/marcarRecorrencia.test.js
+PASS tests/filtrosListagem.test.js
+  ● Console
+
+    console.log
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+PASS tests/perfilComum.test.js
+PASS tests/recorrencia.test.js
+PASS tests/senha.test.js
+PASS tests/disciplinaRegras.test.js
+PASS tests/limiteLogin.test.js
+  ● Console
+
+    console.log
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+{"level":40,"time":1797903137754,"pid":2933,"hostname":"runnervmee2he","identificador":"a***@exemplo.com","tipo_usuario":"aluno","msg":"Tentativa de login falhou"}
+{"level":40,"time":1797903137759,"pid":2933,"hostname":"runnervmee2he","identificador":"a***@exemplo.com","tipo_usuario":"aluno","msg":"Tentativa de login falhou"}
+{"level":40,"time":1797903137762,"pid":2933,"hostname":"runnervmee2he","identificador":"a***@exemplo.com","tipo_usuario":"aluno","msg":"Tentativa de login falhou"}
+{"level":40,"time":1797903137771,"pid":2933,"hostname":"runnervmee2he","identificador":"v***@exemplo.com","tipo_usuario":"aluno","msg":"Tentativa de login falhou"}
+{"level":40,"time":1797903137774,"pid":2933,"hostname":"runnervmee2he","identificador":"v***@exemplo.com","tipo_usuario":"aluno","msg":"Tentativa de login falhou"}
+{"level":40,"time":1797903137777,"pid":2933,"hostname":"runnervmee2he","identificador":"v***@exemplo.com","tipo_usuario":"aluno","msg":"Tentativa de login falhou"}
+{"level":40,"time":1797903137780,"pid":2933,"hostname":"runnervmee2he","identificador":"v***@exemplo.com","tipo_usuario":"aluno","msg":"Tentativa de login falhou"}
+{"level":40,"time":1797903137783,"pid":2933,"hostname":"runnervmee2he","identificador":"v***@exemplo.com","tipo_usuario":"aluno","msg":"Tentativa de login falhou"}
+PASS tests/marcarFiltros.test.js
+PASS tests/tratarErro.test.js
+PASS tests/painelFormato.test.js
+PASS tests/saude.test.js
+  ● Console
+
+    console.log
+      [dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  override existing env vars with { override: true }
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+{"level":50,"time":1797903138117,"pid":2933,"hostname":"runnervmee2he","err":{"type":"Error","message":"connect ECONNREFUSED 10.0.0.5:5432","stack":"Error: connect ECONNREFUSED 10.0.0.5:5432\n    at Object.<anonymous> (/home/runner/work/MoniPro-beta/MoniPro-beta/tests/saude.test.js:26:44)\n    at Promise.finally.completed (/home/runner/work/MoniPro-beta/MoniPro-beta/node_modules/jest-circus/build/jestAdapterInit.js:1834:28)\n    at new Promise (<anonymous>)\n    at callAsyncCircusFn (/home/runner/work/MoniPro-beta/MoniPro-beta/node_modules/jest-circus/build/jestAdapterInit.js:1774:10)\n    at _callCircusTest (/home/runner/work/MoniPro-beta/MoniPro-beta/node_modules/jest-circus/build/jestAdapterInit.js:1167:40)\n    at processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at _runTestInContext (/home/runner/work/MoniPro-beta/MoniPro-beta/node_modules/jest-circus/build/jestAdapterInit.js:1103:3)\n    at runTestWithContext (/home/runner/work/MoniPro-beta/MoniPro-beta/node_modules/jest-circus/build/jestAdapterInit.js:996:5)\n    at _runTestsForDescribeBlockOnce (/home/runner/work/MoniPro-beta/MoniPro-beta/node_modules/jest-circus/build/jestAdapterInit.js:1008:11)\n    at _runTestsForDescribeBlock (/home/runner/work/MoniPro-beta/MoniPro-beta/node_modules/jest-circus/build/jestAdapterInit.js:824:5)\n    at _runTestsForDescribeBlockOnce (/home/runner/work/MoniPro-beta/MoniPro-beta/node_modules/jest-circus/build/jestAdapterInit.js:1003:11)\n    at _runTestsForDescribeBlock (/home/runner/work/MoniPro-beta/MoniPro-beta/node_modules/jest-circus/build/jestAdapterInit.js:824:5)\n    at run (/home/runner/work/MoniPro-beta/MoniPro-beta/node_modules/jest-circus/build/jestAdapterInit.js:789:3)\n    at runAndTransformResultsToJestFormat (/home/runner/work/MoniPro-beta/MoniPro-beta/node_modules/jest-circus/build/jestAdapterInit.js:2300:21)\n    at jestAdapter (/home/runner/work/MoniPro-beta/MoniPro-beta/node_modules/jest-circus/build/runner.js:111:19)\n    at runTestInternal (/home/runner/work/MoniPro-beta/MoniPro-beta/node_modules/jest-runner/build/index.js:247:16)\n    at runTest (/home/runner/work/MoniPro-beta/MoniPro-beta/node_modules/jest-runner/build/index.js:315:7)"},"msg":"Health check falhou: banco indisponível"}
+PASS tests/faltas.test.js
+PASS tests/sslBanco.test.js
+PASS tests/limites.test.js
+PASS tests/limite.test.js
+  ● Console
+
+    console.log
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+
+=============================== Coverage summary ===============================
+Statements   : 91.54% ( 2502/2733 )
+Branches     : 81.58% ( 1103/1352 )
+Functions    : 82.63% ( 476/576 )
+Lines        : 92.12% ( 2340/2540 )
+================================================================================
+
+Test Suites: 47 passed, 47 total
+Tests:       730 passed, 730 total
+Snapshots:   0 total
+Time:        14.976 s
+Ran all test suites.
