@@ -41,3 +41,9 @@ Os planos estão como foram aprovados. A seção **Situação**, no início de c
 | [14 – Confirmar o e-mail](2026-11-11-plano-14-confirmar-email.md)         | RF-018, RN-017         | #76                                    | #77              |
 
 A ordem de implementação seguiu as dependências: primeiro a base de e-mail (planos 1, 14 e 3), depois a pontuação e os certificados (plano 5 e plano de certificados), a coordenação e as regras que dependem dela (planos 7, 6, 8, 11 e 12) e, em paralelo, os planos independentes (10, 13 e 9). As decisões da equipe estão na Tabela 7.4 da especificação.
+
+## Resposta à análise da especificação v7.4 (dezembro de 2026)
+
+| Documento                                              | Data       | Assunto                                                                      | Resultado             |
+| ------------------------------------------------------ | ---------- | ---------------------------------------------------------------------------- | --------------------- |
+| [Recusar disciplina](2026-12-21-recusar-disciplina.md) | 21/12/2026 | Coordenação recusa disciplina pendente, com motivo (RN-013 e RF-024 da v7.5) | PR #142, release #143 |
