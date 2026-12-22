@@ -1,5 +1,5 @@
 // src/services/listaEsperaService.js
-// Plano 8 (RF-013, RN-015): lista de espera das vagas lotadas.
+// Plano 8 (RF-012, RN-010): lista de espera das vagas lotadas.
 // - O aluno entra na fila de uma vaga ativa e lotada e vê a própria posição. A fila tem no
 //   máximo tantas pessoas quantos lugares a vaga tem.
 // - Quando um lugar abre (alguém cancela, o monitor aumenta os lugares, uma conta é excluída), o

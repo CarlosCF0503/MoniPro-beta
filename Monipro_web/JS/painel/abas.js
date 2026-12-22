@@ -1,5 +1,5 @@
 // JS/painel/abas.js
-// Plano 7 (RF-012): abas de gestão do painel da coordenação. Só montam HTML a partir do estado;
+// Plano 7 (RF-023 a RF-026): abas de gestão do painel da coordenação. Só montam HTML a partir do estado;
 // os cliques de cada aba são tratados em JS/painel.js.
 
 import { escaparHtml, MB_BETA_ORM } from '../api.js';

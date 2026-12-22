@@ -1,5 +1,5 @@
 // scripts/criar-coordenador.js
-// Plano 7 (RN-014): a conta da coordenação só nasce por aqui, no servidor, nunca pelo cadastro
+// Plano 7 (RN-009): a conta da coordenação só nasce por aqui, no servidor, nunca pelo cadastro
 // público. A pessoa recebe um convite por e-mail com o link "Defina sua senha" (vale 48 horas e
 // uma vez); nenhuma senha passa pelo terminal. A conta nasce com uma senha aleatória que ninguém
 // conhece, o e-mail já confirmado e a criação entra na auditoria do painel.

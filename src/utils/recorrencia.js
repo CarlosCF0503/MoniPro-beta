@@ -1,5 +1,5 @@
 // src/utils/recorrencia.js
-// Plano 9 (RF-014): datas de uma vaga semanal. Cada ocorrência fica 7 dias depois da anterior,
+// Plano 9 (RF-007): datas de uma vaga semanal. Cada ocorrência fica 7 dias depois da anterior,
 // no mesmo horário; o Brasil não tem mais horário de verão, então somar 7 x 24h mantém a hora.
 const { MAX_OCORRENCIAS, DIAS_ENTRE_OCORRENCIAS } = require('../config/recorrencia');
 

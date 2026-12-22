@@ -54,7 +54,7 @@ class PrivacidadeRepository {
             where: { id_monitor: id, status: 'ativa', horario: { gt: agora } },
             data: { status: 'cancelada' }
         });
-        // Links de redefinição de senha (RF-008) deixam de existir junto com o e-mail
+        // Links de redefinição de senha (RF-004) deixam de existir junto com o e-mail
         await db.tokenRedefinicao.deleteMany({ where: { id_usuario: id } });
         // Links de confirmação de e-mail (plano 14) também
         await db.tokenConfirmacaoEmail.deleteMany({ where: { id_usuario: id } });
@@ -88,7 +88,7 @@ class PrivacidadeRepository {
         });
     }
 
-    // Tokens de redefinição de senha (RF-008) com mais de 24h: já venceram (valem 30 min)
+    // Tokens de redefinição de senha (RF-004) com mais de 24h: já venceram (valem 30 min)
     async contarTokensAntigos(limite) {
         return await prisma.tokenRedefinicao.count({ where: { criado_em: { lt: limite } } });
     }
@@ -100,7 +100,7 @@ class PrivacidadeRepository {
         return count;
     }
 
-    // Plano 14 (RN-017): conta que nunca confirmou o e-mail e foi criada antes do limite. Sem
+    // Plano 14 (RN-012): conta que nunca confirmou o e-mail e foi criada antes do limite. Sem
     // confirmação a conta não entra, então não tem inscrições nem vagas; a condição fica por
     // garantia (a contas de antes do plano, já confirmadas na migração, nada acontece).
     filtroContasPendentes(limite) {

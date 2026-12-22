@@ -27,7 +27,7 @@ router.post(
 // Rotas específicas ANTES da rota com parâmetro (ordem importa no Express)
 router.get('/monitor/agendamentos', autenticar, monitoriaController.listarAgendamentosDoMonitor);
 
-// Plano 8 (RF-013): lista de espera de uma vaga lotada. Sair da fila é o DELETE /agendamentos/:id
+// Plano 8 (RF-012): lista de espera de uma vaga lotada. Sair da fila é o DELETE /agendamentos/:id
 router.post('/:id/espera', autenticar, monitoriaController.entrarNaFila);
 
 // Rota de cancelar vaga — chamada pelo perfil.js do monitor
@@ -47,7 +47,7 @@ router.patch(
     monitoriaController.finalizar
 );
 
-// Editar vaga (RF-009): dia, horário, local, lugares e assunto, pelo monitor dono da vaga
+// Editar vaga (RF-008): dia, horário, local, lugares e assunto, pelo monitor dono da vaga
 router.patch(
     '/:id',
     autenticar,

@@ -1,5 +1,5 @@
 // src/services/confirmacaoEmailService.js
-// Plano 14 (RF-018, RN-017): confirmar o e-mail no cadastro.
+// Plano 14 (RF-002, RN-012): confirmar o e-mail no cadastro.
 // - O cadastro gera um link e manda para o e-mail informado; a conta só entra depois de abri-lo.
 // - O link vale 48 horas e uma vez, e um pedido novo invalida os anteriores.
 // - Pedir um link novo responde sempre igual, exista a conta ou não, já confirmada ou não: a

@@ -1,5 +1,5 @@
 // scripts/certificados.js
-// Certificados (RF-005), PR 5: revoga uma declaração de horas pelo código. Enquanto não existe
+// Certificados (RF-031), PR 5: revoga uma declaração de horas pelo código. Enquanto não existe
 // o perfil Administrador, esta é a única forma de revogar; depois, o script fica só para
 // emergências. Grava a data, o motivo e uma linha no log.
 //

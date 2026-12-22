@@ -115,7 +115,7 @@ document.addEventListener('DOMContentLoaded', async () => {
         return '';
     }
 
-    // Plano 6 (RF-006): avaliar a monitoria (nota de 1 a 5), com presença dos dois lados, uma vez,
+    // Plano 6 (RF-017): avaliar a monitoria (nota de 1 a 5), com presença dos dois lados, uma vez,
     // até 7 dias depois da sessão (o mesmo prazo da confirmação)
     // Nota em número ("4/5"): mais legível no celular que uma fileira de estrelas
     const SIGNIFICADO = { 1: 'Ruim', 2: 'Fraca', 3: 'Ok', 4: 'Boa', 5: 'Ótima' };
@@ -243,7 +243,7 @@ document.addEventListener('DOMContentLoaded', async () => {
             'Entrar na sala</a>'
         );
     }
-    // Plano 10 (RF-015): baixa o .ics da inscrição para a agenda do aparelho
+    // Plano 10 (RF-013): baixa o .ics da inscrição para a agenda do aparelho
     function botaoAgenda(i) {
         return (
             '<button type="button" class="pp-btn pp-btn-sec pp-btn-agenda" data-acao="agenda" data-id="' +
@@ -301,7 +301,7 @@ document.addEventListener('DOMContentLoaded', async () => {
             ' pontos</span>'
         );
     }
-    // Plano 5 (RF-011): extrato dos pontos (GET /pontos/extrato). Cada linha é um evento; a
+    // Plano 5 (RF-019): extrato dos pontos (GET /pontos/extrato). Cada linha é um evento; a
     // posição na disciplina em que mais pontuou só aparece para o próprio aluno.
     const dataCurta = (iso) =>
         new Date(iso).toLocaleDateString('pt-BR', {

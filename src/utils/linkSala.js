@@ -1,5 +1,5 @@
 // src/utils/linkSala.js
-// Plano 11 (RF-016): link da sala de uma monitoria on-line. Só https e só das ferramentas que a
+// Plano 11 (RF-006): link da sala de uma monitoria on-line. Só https e só das ferramentas que a
 // instituição usa (decisão de 19/11): Google Meet, Microsoft Teams, Zoom e Jitsi. Um link de
 // outro site (encurtador, página falsa) é recusado. Para aceitar outra ferramenta, basta
 // acrescentar o domínio aqui.

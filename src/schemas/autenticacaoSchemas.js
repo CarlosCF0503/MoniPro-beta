@@ -10,7 +10,7 @@ const tipoUsuario = z.enum(['aluno', 'monitor'], {
             : "O tipo de usuário deve ser 'aluno' ou 'monitor'."
 });
 
-// Plano 7 (RN-014): a coordenação entra pelo mesmo login, mas não se cadastra pela tela (a conta
+// Plano 7 (RN-009): a coordenação entra pelo mesmo login, mas não se cadastra pela tela (a conta
 // só é criada por scripts/criar-coordenador.js). Vale no login e no pedido de nova senha.
 const tipoUsuarioLogin = z.enum(['aluno', 'monitor', 'coordenador'], {
     error: (iss) =>
@@ -56,14 +56,14 @@ const loginSchema = z.object({
     tipo_usuario: tipoUsuarioLogin
 });
 
-// RF-008: pedir o link de redefinição. O e-mail só precisa ter formato válido: a resposta é a
+// RF-004: pedir o link de redefinição. O e-mail só precisa ter formato válido: a resposta é a
 // mesma exista a conta ou não.
 const esqueciSenhaSchema = z.object({
     email: cadastroSchema.shape.email,
     tipo_usuario: tipoUsuarioLogin
 });
 
-// RF-008: criar a senha nova com o token do link. A senha segue a mesma política do cadastro.
+// RF-004: criar a senha nova com o token do link. A senha segue a mesma política do cadastro.
 // O token tem 43 caracteres (32 bytes em base64url); o limite folgado só barra lixo.
 const redefinirSenhaSchema = z.object({
     token: z
@@ -74,7 +74,7 @@ const redefinirSenhaSchema = z.object({
     senha: senhaForte
 });
 
-// Plano 14 (RF-018): token do link de confirmação, no mesmo formato do de redefinição
+// Plano 14 (RF-002): token do link de confirmação, no mesmo formato do de redefinição
 const confirmarEmailSchema = z.object({
     token: z
         .string({ error: 'O link de confirmação está incompleto.' })
@@ -83,7 +83,7 @@ const confirmarEmailSchema = z.object({
         .max(200, 'O link de confirmação está incompleto.')
 });
 
-// Plano 14 (RF-018): pedir outro link de confirmação, pelo e-mail ou pela matrícula (a tela
+// Plano 14 (RF-002): pedir outro link de confirmação, pelo e-mail ou pela matrícula (a tela
 // de login aceita os dois). A resposta é a mesma exista a conta ou não.
 const reenviarConfirmacaoSchema = z.object({
     identificador: loginSchema.shape.identificador,

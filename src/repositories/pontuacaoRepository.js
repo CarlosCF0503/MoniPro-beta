@@ -1,5 +1,5 @@
 // src/repositories/pontuacaoRepository.js
-// Plano 5 (RN-008 revisada, RF-011): eventos de pontuação (eventos_pontuacao).
+// Plano 5 (RN-003, RF-019): eventos de pontuação (eventos_pontuacao).
 
 const prisma = require('../config/bancoDeDados');
 

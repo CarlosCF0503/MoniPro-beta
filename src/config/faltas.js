@@ -1,5 +1,5 @@
 // src/config/faltas.js
-// Plano 12 (RN-016, decisão de 19/11): quem falta repetidamente fica um tempo sem poder se
+// Plano 12 (RN-011, decisão de 19/11): quem falta repetidamente fica um tempo sem poder se
 // inscrever. As faltas são marcadas pelo monitor e contadas pela data da marcação.
 
 const FALTAS_PARA_BLOQUEAR = 3;

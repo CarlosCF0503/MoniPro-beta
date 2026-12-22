@@ -1,5 +1,5 @@
 // src/services/certificadoService.js
-// Certificados (RF-005): elegibilidade da declaração de horas do monitor, por semestre.
+// Certificados (RF-020): elegibilidade da declaração de horas do monitor, por semestre.
 // Emissão (PR 3): uma declaração válida por semestre; emitir de novo substitui a anterior.
 
 const certificadoRepository = require('../repositories/certificadoRepository');

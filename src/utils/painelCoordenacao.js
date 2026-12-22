@@ -1,5 +1,5 @@
 // src/utils/painelCoordenacao.js
-// Plano 7 (RF-012): as contas do painel da coordenação, a partir das vagas de um semestre já
+// Plano 7 (RF-022): as contas do painel da coordenação, a partir das vagas de um semestre já
 // lidas do banco (uma consulta só; ver painelRepository). Funções puras, sem acesso ao banco.
 //
 // Regras (as mesmas do resto do sistema):

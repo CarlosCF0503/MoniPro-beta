@@ -1,5 +1,5 @@
 // src/services/avaliacaoService.js
-// Plano 6 (RF-006/007, RN-013): o aluno avalia a monitoria; o monitor vê o resumo sem saber
+// Plano 6 (RF-017, RF-018, RF-026, RN-008): o aluno avalia a monitoria; o monitor vê o resumo sem saber
 // quem avaliou; a coordenação oculta comentário ofensivo ou pessoal (a nota sai da média).
 
 const avaliacaoRepository = require('../repositories/avaliacaoRepository');

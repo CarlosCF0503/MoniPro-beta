@@ -17,7 +17,7 @@ const HORAS_FILA = 2;
  */
 export function criarTelaAluno({ desktop, disciplinaNome, S, filtradas, calendario, erroCarga }) {
     // --- 6. Aluno ---
-    // Plano 13 (RF-017): período, monitor e só com lugar livre. Calendário e lista mostram só o
+    // Plano 13 (RF-010): período, monitor e só com lugar livre. Calendário e lista mostram só o
     // que combina; o resumo é anunciado pelo leitor de tela.
     function barraFiltros() {
         const f = S.filtros;

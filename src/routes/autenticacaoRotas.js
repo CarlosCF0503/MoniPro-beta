@@ -70,7 +70,7 @@ router.post(
     autenticacaoController.login
 );
 
-// RF-008 (recuperar senha). O pedido de link tem limites próprios, por hora: por IP (antes da
+// RF-004 (recuperar senha). O pedido de link tem limites próprios, por hora: por IP (antes da
 // validação) e por conta (e-mail + tipo, depois dela). A resposta do limite é a mesma exista a
 // conta ou não. A troca da senha usa o mesmo limite de login/cadastro.
 const UMA_HORA = 60 * 60 * 1000;
@@ -106,7 +106,7 @@ router.post(
     autenticacaoController.redefinirSenha
 );
 
-// Plano 14 (RF-018): confirmar o e-mail. Pedir outro link tem os mesmos limites por hora do
+// Plano 14 (RF-002): confirmar o e-mail. Pedir outro link tem os mesmos limites por hora do
 // "esqueci a senha" (por IP e por conta), com contadores próprios.
 const MENSAGEM_LIMITE_CONFIRMACAO = {
     erro: 'Muitos pedidos de link de confirmação. Espere um pouco e tente de novo.'

@@ -1,5 +1,5 @@
 // JS/confirmacao_email.js
-// Plano 14 (RF-018): ações comuns às telas que esperam a confirmação do e-mail (a etapa
+// Plano 14 (RF-002): ações comuns às telas que esperam a confirmação do e-mail (a etapa
 // "Confira seu e-mail" do cadastro e o aviso do login): pedir outro link e corrigir o e-mail
 // digitado errado. Depende de: api.js (chamadaApi, mensagemDaApi, escaparHtml).
 

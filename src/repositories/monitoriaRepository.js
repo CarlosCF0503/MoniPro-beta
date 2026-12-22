@@ -71,7 +71,7 @@ class MonitoriaRepository {
         });
     }
 
-    // Plano 13 (RF-017): ids das vagas ativas da disciplina que passam nos filtros, já
+    // Plano 13 (RF-010): ids das vagas ativas da disciplina que passam nos filtros, já
     // paginados. O turno (hora no fuso do campus) e "com lugar livre" (inscritos que ocupam
     // lugar < capacidade) não cabem no where do Prisma, por isso a consulta é SQL.
     async buscarIdsFiltrados(idDisciplina, filtros, { skip = 0, take = 100 } = {}) {
@@ -202,7 +202,7 @@ class MonitoriaRepository {
         return await prisma.monitoria.findUnique({ where: { id: parseInt(id) } });
     }
 
-    // --- Editar vaga (RF-009) ---
+    // --- Editar vaga (RF-008) ---
 
     async emTransacao(fn) {
         return await prisma.$transaction(fn);

@@ -19,7 +19,7 @@ router.delete('/:id', autenticar, agendamentoController.deletar);
 // /concluir e o aluno inscrito confirma a própria presença em /presenca.
 router.patch('/:id/concluir', autenticar, isMonitor, agendamentoController.concluir);
 router.patch('/:id/presenca', autenticar, agendamentoController.confirmarPresenca);
-// Plano 12 (RN-016): o monitor dono da vaga marca a falta. Desfazer = confirmar a presença.
+// Plano 12 (RN-011): o monitor dono da vaga marca a falta. Desfazer = confirmar a presença.
 router.patch('/:id/ausencia', autenticar, isMonitor, agendamentoController.marcarAusencia);
 // Plano 7: o aluno pede revisão da falta com comprovante (o corpo maior é aceito em app.js)
 // O corpo (até 7 MB, com o comprovante em base64) só é lido depois do login; ver src/app.js

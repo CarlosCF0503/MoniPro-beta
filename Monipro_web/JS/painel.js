@@ -1,5 +1,5 @@
 // JS/painel.js
-// Plano 7 (RF-012): painel da coordenação. As rotas /admin/* exigem tipo_usuario = coordenador
+// Plano 7 (RF-022 a RF-026): painel da coordenação. As rotas /admin/* exigem tipo_usuario = coordenador
 // (middleware isCoordenador; aluno e monitor recebem 403) e toda ação de escrita entra na auditoria.
 // Os blocos (indicadores, gráficos e abas) são montados em JS/painel/blocos.js; aqui ficam a
 // carga dos dados, o desenho da página e os diálogos de cada ação.

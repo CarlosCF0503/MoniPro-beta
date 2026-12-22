@@ -163,7 +163,7 @@ const MarcarDatas = (function () {
         return vagas.filter((v) => v.inicio > agora).sort((a, b) => a.inicio - b.inicio);
     }
 
-    // Plano 13 (RF-017): turnos pela hora de início mostrada na tela. Mesmas faixas da API
+    // Plano 13 (RF-010): turnos pela hora de início mostrada na tela. Mesmas faixas da API
     // (src/config/turnos.js): manhã até 11:59, tarde de 12:00 a 17:59, noite a partir das 18:00.
     const TURNOS = [
         ['manha', 'Manhã'],
@@ -297,7 +297,7 @@ const MarcarDatas = (function () {
      * conflito de horário com outra vaga do mesmo monitor no dia (só o front verifica hoje).
      * @returns {object} campo → mensagem; vazio quando está tudo certo.
      */
-    // Plano 9 (RF-014): vaga que se repete toda semana até um dia, no máximo 16 de uma vez.
+    // Plano 9 (RF-007): vaga que se repete toda semana até um dia, no máximo 16 de uma vez.
     // Mesmas regras da API (src/utils/recorrencia.js).
     const MAX_OCORRENCIAS = 16;
 

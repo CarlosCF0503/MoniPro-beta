@@ -36,7 +36,7 @@ class PerfilController {
     }
 
     // Plano 12: bloqueio por faltas do próprio usuário (null = pode se inscrever)
-    // Plano 6 (RF-007): GET /perfil/avaliacoes/resumo, só para o monitor
+    // Plano 6 (RF-018): GET /perfil/avaliacoes/resumo, só para o monitor
     async resumoAvaliacoes(req, res) {
         if (req.usuario.tipo !== 'monitor')
             throw new ErroNaoAutorizado('O resumo de avaliações é só do monitor.');

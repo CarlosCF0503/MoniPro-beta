@@ -10,7 +10,7 @@ const PADRAO_REQUISICOES_MINUTO = 120; // todas as rotas
 // rede da faculdade junta muitos alunos num IP só (NAT).
 const PADRAO_FALHAS_LOGIN_CONTA = 10;
 const PADRAO_FALHAS_LOGIN_IP = 30;
-// Recuperar senha (RF-008) e reenviar a confirmação do e-mail (plano 14): pedidos de link por
+// Recuperar senha (RF-004) e reenviar a confirmação do e-mail (plano 14): pedidos de link por
 // hora, por conta e por IP. Cada rota tem os próprios contadores.
 const PADRAO_PEDIDOS_SENHA_EMAIL = 3;
 const PADRAO_PEDIDOS_SENHA_IP = 10;
