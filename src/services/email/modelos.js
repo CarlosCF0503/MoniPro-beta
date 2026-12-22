@@ -407,6 +407,21 @@ MODELOS['disciplina-mesclada'] = (d) =>
         rodape: RODAPE_DISCIPLINA
     });
 
+MODELOS['disciplina-recusada'] = (d) =>
+    aviso({
+        assunto: `Disciplina não aprovada: ${d.disciplina}`,
+        titulo: 'Disciplina não aprovada',
+        abertura: `Olá, ${primeiroNome(d.nome)}. A coordenação revisou a disciplina que você cadastrou e não a aprovou.`,
+        linhas: [
+            ['Disciplina', d.disciplina],
+            ['Motivo', d.motivo],
+            ['Vagas removidas', String(d.vagas)]
+        ],
+        depois: 'Nenhum aluno estava inscrito nessas vagas. Se a disciplina já existe com outro nome, crie as vagas nela.',
+        acao: VAGAS,
+        rodape: RODAPE_DISCIPLINA
+    });
+
 // ---------- Plano 7: resposta ao pedido de revisão da falta ----------
 const RODAPE_RECURSO = 'Você recebe este e-mail porque pediu a revisão de uma falta no MoniPro.';
 

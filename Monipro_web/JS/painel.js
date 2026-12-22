@@ -287,7 +287,7 @@ document.addEventListener('DOMContentLoaded', async () => {
         render();
     });
 
-    // ---------- disciplinas: aprovar e mesclar ----------
+    // ---------- disciplinas: aprovar, mesclar e recusar ----------
     const dlgMes = document.getElementById('dlg-mesclar');
 
     function abrirMesclar(d) {
@@ -350,6 +350,45 @@ document.addEventListener('DOMContentLoaded', async () => {
         if (!r) return;
         S.disciplinas = S.disciplinas.filter((x) => x.id !== id);
         dlgMes.close();
+        render();
+    });
+
+    const dlgRcd = document.getElementById('dlg-recusar-disc');
+    function abrirRecusarDisciplina(d) {
+        document.getElementById('rcd-sub').textContent =
+            '"' +
+            d.nome +
+            '"' +
+            (d.criador ? ', pedida por ' + d.criador : '') +
+            ' · ' +
+            d.vagas +
+            (d.vagas === 1 ? ' vaga' : ' vagas');
+        const motivo = document.getElementById('rcd-motivo');
+        motivo.value = '';
+        document.getElementById('rcd-erro').textContent = '';
+        document.getElementById('rcd-confirmar').dataset.id = d.id;
+        dlgRcd.showModal();
+        motivo.focus();
+    }
+    document.getElementById('rcd-form').addEventListener('submit', async (ev) => {
+        ev.preventDefault();
+        const b = document.getElementById('rcd-confirmar');
+        const id = Number(b.dataset.id);
+        const motivo = document.getElementById('rcd-motivo').value.trim();
+        if (motivo.length < 10) {
+            document.getElementById('rcd-erro').textContent =
+                'Escreva o motivo com pelo menos 10 caracteres. O monitor recebe esse texto por e-mail.';
+            return;
+        }
+        const r = await executar(
+            b,
+            '/admin/disciplinas/' + id + '/recusar',
+            { motivo },
+            'Disciplina recusada. O monitor recebe o motivo por e-mail.'
+        );
+        if (!r) return;
+        S.disciplinas = S.disciplinas.filter((x) => x.id !== id);
+        dlgRcd.close();
         render();
     });
 
@@ -549,6 +588,8 @@ document.addEventListener('DOMContentLoaded', async () => {
             return abrirRevogar(S.certificados.assinado.find((x) => x.id === id));
         if (b.dataset.pn === 'mesclar') return abrirMesclar(S.disciplinas.find((x) => x.id === id));
         if (b.dataset.pn === 'aprovar') return aprovarDisciplina(id, b);
+        if (b.dataset.pn === 'recusar-disciplina')
+            return abrirRecusarDisciplina(S.disciplinas.find((x) => x.id === id));
         if (b.dataset.pn === 'anular') return abrirAnular(S.faltas.faltas.find((x) => x.id === id));
         if (b.dataset.pn === 'aceitar-recurso') return aceitarRecurso(id, b);
         if (b.dataset.pn === 'ocultar') return abrirOcultar(S.avaliacoes.find((x) => x.id === id));
