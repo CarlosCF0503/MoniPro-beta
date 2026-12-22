@@ -2,7 +2,7 @@
 
 Planos escritos antes da implementação das funcionalidades do MoniPro no 7º período. Cada plano traz o problema, os requisitos propostos para a especificação, o modelo de dados, a API, as etapas, os testes e os cuidados de segurança e LGPD. As telas foram aprovadas em prévias navegáveis, que não estão publicadas aqui.
 
-Os planos estão como foram aprovados. A seção **Situação**, no início de cada arquivo, diz o que foi implementado, em qual PR e o que mudou em relação ao plano. O comportamento atual do sistema está na especificação (v7.3, seções 13 e 14) e nos PRs citados.
+Os planos estão como foram aprovados. A seção **Situação**, no início de cada arquivo, diz o que foi implementado, em qual PR e o que mudou em relação ao plano. O comportamento atual do sistema está na especificação (v7.5, seções 13 e 14) e nos PRs citados. Os códigos de requisito (RF e RN) nos planos são os da época; a especificação v7.5 renumerou os requisitos, e os códigos atuais estão nas seções 13 e 14 dela.
 
 ## Outubro de 2026 (propostas de escopo)
 

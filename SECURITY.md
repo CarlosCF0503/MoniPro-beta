@@ -20,7 +20,7 @@ ações ficam expostos).
 
 ## LGPD — incidente com dado pessoal (art. 48)
 
-O MoniPro trata nome, e-mail e matrícula como dados pessoais (RNF-005 do Documento de
+O MoniPro trata nome, e-mail e matrícula como dados pessoais (RNF-002 do Documento de
 Especificação). O atestado enviado no recurso de falta é dado de saúde, um dado sensível (LGPD,
 art. 11). Se um incidente expõe esses dados (vazamento, acesso indevido, rota sem
 autorização que mostra dados de outro usuário):
