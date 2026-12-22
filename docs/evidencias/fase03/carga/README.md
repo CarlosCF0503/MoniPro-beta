@@ -1,6 +1,6 @@
 # Teste de carga do MoniPro, 17/12/2026
 
-Verifica o requisito de desempenho com muitos usuários: RNF-005 na especificação v7.4 (era o RNF-006, Escalabilidade, na v7.3).
+Verifica o requisito de desempenho com muitos usuários: RNF-005 nas especificações v7.4 e v7.5 (era o RNF-006, Escalabilidade, na v7.3).
 
 Rodado só numa pilha local e descartável (`docker-compose.e2e.yml`, projeto `monipro-carga`, porta 8090), num computador da equipe (Intel Core Ultra 7, 16 GB, Docker com 22 CPUs).
 Nada foi enviado à homologação nem à produção. O script se recusa a rodar fora de `localhost` e de `127.0.0.1`.
