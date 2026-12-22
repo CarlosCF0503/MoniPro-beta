@@ -38,7 +38,7 @@ body { margin: 0; background: #e9edf5; color: var(--ink); font-family: Inter, 'S
 @page { size: A4; margin: 0; }
 @media print {
   body { background: #fff; padding: 0; }
-  .cert-barra-topo, .cert-aviso, #toast-container { display: none !important; }
+  .cert-barra-topo, .cert-aviso, .rodape-legal, #toast-container { display: none !important; }
   .cert-folha { box-shadow: none; border-radius: 0; margin: 0; max-width: none; min-height: 297mm; }
   * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 }
