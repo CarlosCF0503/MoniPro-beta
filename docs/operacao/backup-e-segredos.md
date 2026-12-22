@@ -1,6 +1,6 @@
 # Cópias de segurança e troca de segredos
 
-Guia de operação para os riscos R22 (cópias do banco sem cifragem) e R23 (sem rotina de troca de segredos) da especificação v7.3, seção 25. Não contém nenhum segredo: os valores ficam só no `.env` de cada ambiente, no servidor.
+Guia de operação para os riscos R22 (cópias do banco sem cifragem) e R23 (sem rotina de troca de segredos) da especificação v7.5, seção 25. Não contém nenhum segredo: os valores ficam só no `.env` de cada ambiente, no servidor.
 
 Ambientes no servidor:
 
@@ -162,7 +162,7 @@ sudo certbot renew --dry-run
 
 ## 3. DMARC do domínio (R24)
 
-Hoje o registro é `v=DMARC1; p=none; rua=mailto:rua@dmarc.brevo.com`: os relatórios chegam, mas e-mails falsos em nome de `moni-pro.app.br` ainda são entregues.
+O registro já está em `p=quarantine` (passos 1 e 2 abaixo já feitos): e-mails falsos em nome de `moni-pro.app.br` vão para a quarentena. Falta o passo 3.
 
 1. No painel do Brevo, conferir os relatórios DMARC das últimas semanas: todos os envios legítimos devem passar em DKIM ou SPF.
 2. No Registro.br, trocar o TXT de `_dmarc` para `v=DMARC1; p=quarantine; pct=100; rua=mailto:rua@dmarc.brevo.com; adkim=r; aspf=r`.
