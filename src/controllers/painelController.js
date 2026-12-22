@@ -118,6 +118,16 @@ exports.mesclarDisciplina = async (req, res) => {
     return res.status(200).json({ success: true, ...r });
 };
 
+// POST /admin/disciplinas/:id/recusar { motivo }
+exports.recusarDisciplina = async (req, res) => {
+    const r = await painelService.recusarDisciplina(
+        idDaRota(req.params.id, 'Disciplina inválida.'),
+        req.body ? req.body.motivo : undefined,
+        coordenadorDe(req)
+    );
+    return res.status(200).json({ success: true, ...r });
+};
+
 // GET /admin/faltas?periodo=2026.2: faltas do semestre, inscrições sem presença e bloqueados
 exports.faltas = async (req, res) => {
     const r = await painelService.faltas(periodoDaConsulta(req.query.periodo));

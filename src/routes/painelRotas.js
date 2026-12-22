@@ -19,10 +19,11 @@ router.get('/certificados/:id/sessoes', painelController.sessoesDoCertificado);
 router.post('/certificados/:id/assinar', painelController.assinarCertificado);
 router.post('/certificados/:id/revogar', painelController.revogarCertificado);
 
-// Disciplinas criadas por monitores: aprovar (publica) ou mesclar com uma aprovada
+// Disciplinas criadas por monitores: aprovar (publica), mesclar com uma aprovada ou recusar
 router.get('/disciplinas', painelController.disciplinas);
 router.post('/disciplinas/:id/aprovar', painelController.aprovarDisciplina);
 router.post('/disciplinas/:id/mesclar', painelController.mesclarDisciplina);
+router.post('/disciplinas/:id/recusar', painelController.recusarDisciplina);
 
 // Faltas: a coordenação é a instância de recurso (marca e anula, sem o prazo do monitor)
 router.get('/faltas', painelController.faltas);
