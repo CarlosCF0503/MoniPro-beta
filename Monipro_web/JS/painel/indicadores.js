@@ -22,7 +22,7 @@ export function criarIndicadores({ S }) {
             [
                 'certificados',
                 ICO.cert,
-                'Certificados para assinar',
+                'Declarações para assinar',
                 cert ? 'monitores esperando a assinatura' : 'nenhum esperando assinatura',
                 cert
             ],

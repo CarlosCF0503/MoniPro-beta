@@ -54,6 +54,10 @@ cert_tem_www() {
 # Blocos de proxy, iguais em HTTP e HTTPS
 LOCAIS="    location ~^/($PREFIXOS)(/|\$) {
         proxy_pass http://127.0.0.1:$PORTA_BACKEND;
+        # Plano 7: o pedido de revisão de falta leva o atestado (até 5 MB, cerca de 7 MB em
+        # base64, o limite da rota no backend); 8 MB dá folga para o resto do pedido. Sem isto,
+        # vale o padrão do Nginx (1 MB). Igual a e2e/pilha/gateway.conf.
+        client_max_body_size 8m;
         proxy_set_header Host \$host;
         proxy_set_header X-Real-IP \$remote_addr;
         proxy_set_header X-Forwarded-For \$proxy_add_x_forwarded_for;

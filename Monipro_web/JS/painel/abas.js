@@ -73,9 +73,9 @@ export function criarAbas({ S }) {
 
     function abaMonitores() {
         const situ = {
-            assinado: ['pill-ok', 'Assinado'],
+            assinado: ['pill-ok', 'Assinada'],
             pendente: ['pill-atencao', 'Para assinar'],
-            nenhum: ['pill-aberta', 'Não emitido']
+            nenhum: ['pill-aberta', 'Não emitida']
         };
         return tabela(
             [
@@ -87,7 +87,7 @@ export function criarAbas({ S }) {
                 ['Presença', 'num'],
                 ['Avaliação', 'num'],
                 ['Últimas 8 semanas', 'num'],
-                ['Certificado']
+                ['Declaração']
             ],
             S.monitores.map((m) => {
                 const s = situ[m.certificado] || situ.nenhum;
@@ -150,7 +150,7 @@ export function criarAbas({ S }) {
             '<div class="pn-filtro" role="group" aria-label="Situação">' +
             [
                 ['pendente', 'Para assinar', S.certificados.pendente.length],
-                ['assinado', 'Assinados em ' + S.periodo, S.certificados.assinado.length]
+                ['assinado', 'Assinadas em ' + S.periodo, S.certificados.assinado.length]
             ]
                 .map(
                     ([k, t, n]) =>
@@ -175,14 +175,14 @@ export function criarAbas({ S }) {
         if (f === 'pendente')
             return (
                 filtro +
-                '<p class="pn-dica">O certificado já vale como "emitido pela plataforma". Com a assinatura, o documento e a verificação pública passam a mostrar quem da coordenação assinou e quando. Confira as sessões antes de assinar.</p>' +
+                '<p class="pn-dica">A declaração já vale como "emitida pela plataforma". Com a assinatura, o documento e a verificação pública passam a mostrar quem da coordenação assinou e quando. Confira as sessões antes de assinar.</p>' +
                 tabela(
                     [
                         ['Monitor'],
                         ['Semestre'],
                         ['Carga', 'num'],
                         ['Sessões', 'num'],
-                        ['Emitido em'],
+                        ['Emitida em'],
                         ['', 'num']
                     ],
                     lista.map(
@@ -205,14 +205,14 @@ export function criarAbas({ S }) {
                             ico(ICO.pena, 16) +
                             'Assinar</button></div></td></tr>'
                     ),
-                    'Nenhum certificado esperando assinatura.'
+                    'Nenhuma declaração esperando assinatura.'
                 )
             );
         return (
             filtro +
-            '<p class="pn-dica">Revogar invalida o código na verificação pública e avisa o monitor por e-mail com o motivo. Ele pode emitir outro certificado depois.</p>' +
+            '<p class="pn-dica">Revogar invalida o código na verificação pública e avisa o monitor por e-mail com o motivo. Ele pode emitir outra declaração depois.</p>' +
             tabela(
-                [['Monitor'], ['Semestre'], ['Carga', 'num'], ['Assinado em'], ['', 'num']],
+                [['Monitor'], ['Semestre'], ['Carga', 'num'], ['Assinada em'], ['', 'num']],
                 lista.map(
                     (c) =>
                         '<tr>' +
@@ -229,7 +229,7 @@ export function criarAbas({ S }) {
                         c.id +
                         '">Revogar</button></div></td></tr>'
                 ),
-                'Nenhum certificado assinado em ' + esc(S.periodo) + '.'
+                'Nenhuma declaração assinada em ' + esc(S.periodo) + '.'
             )
         );
     }
@@ -495,7 +495,7 @@ export function criarAbas({ S }) {
         const baixa = S.monitores.filter(presencaBaixa).length;
         const pend = S.certificados.pendente.length;
         const abas = [
-            ['certificados', 'Certificados', pend, pend > 0],
+            ['certificados', 'Declarações', pend, pend > 0],
             [
                 'disciplinas',
                 'Disciplinas pendentes',

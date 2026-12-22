@@ -190,7 +190,7 @@ document.addEventListener('DOMContentLoaded', async () => {
                         horas(s.minutos) +
                         '</span></li>'
                 )
-                .join('') || '<li><small>Nenhuma sessão guardada neste certificado.</small></li>';
+                .join('') || '<li><small>Nenhuma sessão guardada nesta declaração.</small></li>';
         total.innerHTML =
             '<span>' +
             r.sessoes.length +
@@ -245,7 +245,7 @@ document.addEventListener('DOMContentLoaded', async () => {
             botao,
             '/admin/certificados/' + id + '/assinar',
             null,
-            'Certificado de ' + c.monitor + ' assinado. O monitor recebe um e-mail.'
+            'Declaração de ' + c.monitor + ' assinada. O monitor recebe um e-mail.'
         );
         if (!r) return;
         S.certificados.pendente = S.certificados.pendente.filter((x) => x.id !== id);
@@ -277,7 +277,7 @@ document.addEventListener('DOMContentLoaded', async () => {
             b,
             '/admin/certificados/' + id + '/revogar',
             { motivo },
-            'Certificado revogado. O código já aparece como revogado na verificação.'
+            'Declaração revogada. O código já aparece como revogado na verificação.'
         );
         if (!r) return;
         S.certificados.assinado = S.certificados.assinado.filter((x) => x.id !== id);
