@@ -1,5 +1,5 @@
 // src/routes/certificadoRotas.js
-// Certificados (RF-005). Prefixo novo: precisa estar no Nginx do servidor (hml e produção) e
+// Certificados (RF-020, RF-021). Prefixo novo: precisa estar no Nginx do servidor (hml e produção) e
 // no e2e/pilha/gateway.conf.
 const express = require('express');
 const rateLimit = require('express-rate-limit');

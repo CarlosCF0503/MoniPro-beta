@@ -1,5 +1,5 @@
 // JS/confirmar_email.js
-// Plano 14 (RF-018): o link do e-mail abre esta página com ?token=. A confirmação sai por
+// Plano 14 (RF-002): o link do e-mail abre esta página com ?token=. A confirmação sai por
 // POST /auth/email/confirmar (um GET de verificador de links não confirma sozinho).
 // Depende de: api.js (chamadaApi, mensagemDaApi), toast.js.
 

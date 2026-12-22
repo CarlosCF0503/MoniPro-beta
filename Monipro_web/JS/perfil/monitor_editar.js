@@ -1,5 +1,5 @@
 // JS/perfil/monitor_editar.js
-// Perfil do monitor: diálogo de editar vaga (RF-009), com o calendário do mês e o campo de horário.
+// Perfil do monitor: diálogo de editar vaga (RF-008), com o calendário do mês e o campo de horário.
 
 import { showToast, mensagemDaApi } from '../toast.js';
 import { chamadaApi, escaparHtml } from '../api.js';

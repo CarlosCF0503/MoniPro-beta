@@ -1,5 +1,5 @@
 // src/config/listaEspera.js
-// Plano 8 (RF-013, RN-015): regras da lista de espera das vagas lotadas.
+// Plano 8 (RF-012, RN-010): regras da lista de espera das vagas lotadas.
 
 // Com menos que isso até o início, um lugar liberado não promove ninguém da fila: o aviso
 // chegaria tarde demais para a pessoa se organizar. O lugar fica livre para quem quiser.

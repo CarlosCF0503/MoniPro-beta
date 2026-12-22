@@ -1,5 +1,5 @@
 // src/repositories/painelRepository.js
-// Plano 7 (RF-012): leituras do painel da coordenação e o registro de auditoria. As contas ficam
+// Plano 7 (RF-022): leituras do painel da coordenação e o registro de auditoria. As contas ficam
 // em src/utils/painelCoordenacao.js; aqui só uma consulta por bloco, sem N+1.
 
 const prisma = require('../config/bancoDeDados');

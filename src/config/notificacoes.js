@@ -1,5 +1,5 @@
 // src/config/notificacoes.js
-// Plano 3 (RF-010, RN-011): ritmo da fila de e-mails de aviso.
+// Plano 3 (RF-014, RN-006): ritmo da fila de e-mails de aviso.
 
 // De quanto em quanto tempo o backend processa a fila e procura lembretes. 0 desliga (a pilha
 // de testes e quem roda scripts avulsos não precisam do temporizador).

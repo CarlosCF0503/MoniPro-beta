@@ -106,7 +106,7 @@ class MonitoriaController {
         });
     }
 
-    // Plano 8 (RF-013): entra na lista de espera de uma vaga lotada
+    // Plano 8 (RF-012): entra na lista de espera de uma vaga lotada
     async entrarNaFila(req, res) {
         if (req.usuario.tipo !== 'aluno')
             throw new ErroNaoAutorizado('Só alunos entram na lista de espera.');

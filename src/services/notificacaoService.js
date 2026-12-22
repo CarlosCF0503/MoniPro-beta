@@ -1,5 +1,5 @@
 // src/services/notificacaoService.js
-// Plano 3 (RF-010, RN-011): avisos por e-mail ao aluno.
+// Plano 3 (RF-014, RN-006): avisos por e-mail ao aluno.
 // - inscrição confirmada, vaga alterada (dia, horário ou local), vaga cancelada pelo monitor e
 //   lembrete 24h antes. O monitor não recebe aviso por enquanto (decisão do time).
 // - Plano 8: "abriu um lugar" para quem sai da lista de espera; quem está na fila também recebe

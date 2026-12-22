@@ -58,7 +58,7 @@ const primeiroNome = (nome) =>
 const nomeDoTipo = (tipo) => (tipo === 'monitor' ? 'monitor' : 'aluno');
 
 const MODELOS = {
-    // Plano 1 (RF-008, RN-009)
+    // Plano 1 (RF-004, RN-004)
     'redefinir-senha'({ nome, tipo, link, minutos }) {
         const ola = `Olá, ${primeiroNome(nome)}.`;
         const pedido = `Recebemos um pedido para trocar a senha da sua conta de ${nomeDoTipo(tipo)}.`;
@@ -83,7 +83,7 @@ const MODELOS = {
 };
 
 MODELOS['confirmar-email'] = ({ nome, tipo, link, horas }) => {
-    // Plano 14 (RF-018, RN-017)
+    // Plano 14 (RF-002, RN-012)
     const ola = `Olá, ${primeiroNome(nome)}.`;
     const pedido = `Falta só confirmar este e-mail para usar sua conta de ${nomeDoTipo(tipo)} no MoniPro.`;
     const aviso = `O link vale por ${horas} horas e só funciona uma vez. Se não foi você quem se cadastrou, ignore este e-mail: a conta é apagada sozinha em 7 dias.`;
@@ -111,7 +111,7 @@ MoniPro`,
     };
 };
 
-// Plano 7 (RN-014): convite da coordenação, mandado por scripts/criar-coordenador.js. Usa o
+// Plano 7 (RN-009): convite da coordenação, mandado por scripts/criar-coordenador.js. Usa o
 // mesmo link da redefinição de senha, com validade maior.
 MODELOS['convite-coordenacao'] = ({ nome, link, horas }) => {
     // Nome completo: na coordenação o primeiro "nome" costuma ser o título ("Profa.", "Prof. Dr.")
@@ -144,7 +144,7 @@ MODELOS['convite-coordenacao'] = ({ nome, link, horas }) => {
     };
 };
 
-// ---------- Plano 3 (RF-010): avisos sobre monitorias ----------
+// ---------- Plano 3 (RF-014): avisos sobre monitorias ----------
 // Horários no fuso do campus, por extenso ("sexta, 13/11, às 15:00") e curto ("sex 13/11 às 15:00")
 const FUSO = 'America/Sao_Paulo';
 const partes = (iso, opcoes) =>

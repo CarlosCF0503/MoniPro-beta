@@ -1,5 +1,5 @@
 // src/repositories/tokenRedefinicaoRepository.js
-// RF-008 / RN-009: tokens do link "esqueci minha senha", guardados só como hash SHA-256.
+// RF-004 / RN-004: tokens do link "esqueci minha senha", guardados só como hash SHA-256.
 
 const prisma = require('../config/bancoDeDados');
 
@@ -8,7 +8,7 @@ class TokenRedefinicaoRepository {
         return await prisma.$transaction(fn);
     }
 
-    // Um link novo invalida os anteriores ainda não usados (RN-009)
+    // Um link novo invalida os anteriores ainda não usados (RN-004)
     async invalidarAbertos(idUsuario, agora, db = prisma) {
         await db.tokenRedefinicao.updateMany({
             where: { id_usuario: idUsuario, usado_em: null },

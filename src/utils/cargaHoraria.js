@@ -1,5 +1,5 @@
 // src/utils/cargaHoraria.js
-// Certificados (RF-005), regra das horas: uma única conta, usada pela elegibilidade, pela
+// Certificados (RN-007), regra das horas: uma única conta, usada pela elegibilidade, pela
 // emissão e pelo número "Horas comprovadas" do perfil.
 // - A sessão conta se a vaga foi finalizada (realizada/concluida, com data_fim) e tem pelo
 //   menos uma inscrição com presença confirmada pelos dois lados (agendamento concluido).

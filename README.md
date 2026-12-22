@@ -45,7 +45,7 @@ do horário e a plataforma registra pontos e horas de monitoria.
 
 A RN-014 está parcial porque a rotina de retenção (`scripts/retencao.js`) ainda não roda automaticamente no servidor.
 
-Os códigos seguem a numeração da especificação v7.5 (RN-001 a RN-016, RF-001 a RF-032). Os planos em `docs/planejamento/` usam a numeração da época.
+Os códigos desta tabela e dos comentários do código seguem a numeração da especificação v7.5 (RN-001 a RN-016, RF-001 a RF-032). Os planos em `docs/planejamento/` usam a numeração da época.
 A assinatura e a revogação das declarações são feitas pelo painel; o script
 `scripts/certificados.js` continua para emergências.
 

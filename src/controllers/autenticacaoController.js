@@ -50,7 +50,7 @@ class AutenticacaoController {
         }
     }
 
-    // POST /auth/senha/esqueci (RF-008): a resposta é sempre a mesma, exista a conta ou não
+    // POST /auth/senha/esqueci (RF-004): a resposta é sempre a mesma, exista a conta ou não
     async esqueciSenha(req, res) {
         await redefinicaoSenhaService.pedir(req.body.email, req.body.tipo_usuario);
         res.json({
@@ -60,7 +60,7 @@ class AutenticacaoController {
         });
     }
 
-    // POST /auth/senha/redefinir (RF-008, RN-009): grava a senha nova e encerra as sessões
+    // POST /auth/senha/redefinir (RF-004, RN-004): grava a senha nova e encerra as sessões
     async redefinirSenha(req, res) {
         await redefinicaoSenhaService.redefinir(req.body.token, req.body.senha);
         // Quem redefiniu neste navegador também sai: entra de novo com a senha nova
@@ -68,13 +68,13 @@ class AutenticacaoController {
         res.json({ success: true, mensagem: 'Senha alterada. Entre com a senha nova.' });
     }
 
-    // POST /auth/email/confirmar (RF-018): abre o link do e-mail e libera o login
+    // POST /auth/email/confirmar (RF-002): abre o link do e-mail e libera o login
     async confirmarEmail(req, res) {
         await confirmacaoEmailService.confirmar(req.body.token);
         res.json({ success: true, mensagem: 'E-mail confirmado. Agora você já pode entrar.' });
     }
 
-    // POST /auth/email/reenviar (RF-018): a resposta é sempre a mesma, exista a conta ou não
+    // POST /auth/email/reenviar (RF-002): a resposta é sempre a mesma, exista a conta ou não
     async reenviarConfirmacao(req, res) {
         await confirmacaoEmailService.reenviar(req.body.identificador, req.body.tipo_usuario);
         res.json({

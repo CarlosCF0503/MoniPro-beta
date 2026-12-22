@@ -1,5 +1,5 @@
 // JS/agenda.js
-// Plano 10 (RF-015): "Adicionar à agenda". Monta um arquivo .ics (RFC 5545) com a monitoria e
+// Plano 10 (RF-013): "Adicionar à agenda". Monta um arquivo .ics (RFC 5545) com a monitoria e
 // entrega ao navegador para baixar. Nada vai ao servidor: o arquivo é feito com os dados que a
 // tela já tem. As funções de texto não tocam no DOM: os perfis importam AgendaIcs, e o Jest
 // testa as mesmas funções — ver tests/agendaIcs.test.js.

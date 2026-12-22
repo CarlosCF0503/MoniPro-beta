@@ -1,5 +1,5 @@
 // src/services/restricaoService.js
-// Plano 12 (RN-016): bloqueio de novas inscrições por faltas. Usado na inscrição, na entrada na
+// Plano 12 (RN-011): bloqueio de novas inscrições por faltas. Usado na inscrição, na entrada na
 // lista de espera e no perfil do aluno (GET /perfil/restricao).
 
 const agendamentoRepository = require('../repositories/agendamentoRepository');
