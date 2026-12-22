@@ -299,6 +299,13 @@ describe('Presença confirmada pelos dois lados (P2: aluno e monitor)', () => {
             expect(prisma.$queryRaw).not.toHaveBeenCalled();
         });
 
+        it('marcar falta: 403 para aluno (só o monitor marca), sem tocar no banco', async () => {
+            const resposta = await pedir('ausencia', tokenAluno);
+
+            expect(resposta.status).toBe(403);
+            expect(prisma.$queryRaw).not.toHaveBeenCalled();
+        });
+
         it('403 quando o monitor de outra vaga confirma', async () => {
             prisma.$queryRaw.mockResolvedValue([linha()]);
 
