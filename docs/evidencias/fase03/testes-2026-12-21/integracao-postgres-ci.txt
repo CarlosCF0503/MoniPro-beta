@@ -1,4 +1,4 @@
-Integração com PostgreSQL real	Rodar testes de integração	﻿2026-12-22T01:32:24.6719219Z ##[group]Run npm run test:int
+Integração com PostgreSQL real	Rodar testes de integração	﻿2026-12-22T02:48:01.1427971Z ##[group]Run npm run test:int
 ^[[36;1mnpm run test:int^[[0m
 shell: /usr/bin/bash -e {0}
 env:
@@ -8,17 +8,18 @@ env:
 > Moni-Pro@1.0.0 test:int
 > jest --config jest.integracao.config.js --runInBand
 
-(node:2892) DeprecationWarning: Calling client.query() when the client is already executing a query is deprecated and will be removed in pg@9.0. Use async/await or an external async flow control mechanism instead.
+(node:2713) DeprecationWarning: Calling client.query() when the client is already executing a query is deprecated and will be removed in pg@9.0. Use async/await or an external async flow control mechanism instead.
 (Use `node --trace-deprecation ...` to show where the warning was created)
 PASS tests/integracao/listaEspera.int.test.js
   ● Console
 
     console.log
+      [dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  suppress all logs with { quiet: true }
 
       at _log (node_modules/dotenv/lib/main.js:139:11)
 
     console.log
-      [dotenv@17.3.1] injecting env (0) from .env -- tip: 🛡️ auth for agents: https://vestauth.com
+      [dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  enable debug logging with { debug: true }
 
       at _log (node_modules/dotenv/lib/main.js:139:11)
 
@@ -30,70 +31,7 @@ PASS tests/integracao/certificados.int.test.js
       at _log (node_modules/dotenv/lib/main.js:139:11)
 
     console.log
-      [dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  enable debug logging with { debug: true }
-
-      at _log (node_modules/dotenv/lib/main.js:139:11)
-
-(node:2892) DeprecationWarning: Calling client.query() when the client is already executing a query is deprecated and will be removed in pg@9.0. Use async/await or an external async flow control mechanism instead.
-PASS tests/integracao/notificacoes.int.test.js
-  ● Console
-
-    console.log
-      [dotenv@17.3.1] injecting env (0) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
-
-      at _log (node_modules/dotenv/lib/main.js:139:11)
-
-    console.log
-      [dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  write to custom object with { processEnv: myObject }
-
-      at _log (node_modules/dotenv/lib/main.js:139:11)
-
-PASS tests/integracao/painelCoordenacao.int.test.js
-  ● Console
-
-    console.log
-      [dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  override existing env vars with { override: true }
-
-      at _log (node_modules/dotenv/lib/main.js:139:11)
-
-    console.log
-      [dotenv@17.3.1] injecting env (0) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
-
-      at _log (node_modules/dotenv/lib/main.js:139:11)
-
-PASS tests/integracao/confirmarEmail.int.test.js
-  ● Console
-
-    console.log
       [dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  specify custom .env file path with { path: '/custom/path/.env' }
-
-      at _log (node_modules/dotenv/lib/main.js:139:11)
-
-    console.log
-      [dotenv@17.3.1] injecting env (0) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
-
-      at _log (node_modules/dotenv/lib/main.js:139:11)
-
-PASS tests/integracao/coordenacaoCertificados.int.test.js
-  ● Console
-
-    console.log
-
-      at _log (node_modules/dotenv/lib/main.js:139:11)
-
-    console.log
-
-      at _log (node_modules/dotenv/lib/main.js:139:11)
-
-PASS tests/integracao/recursoFalta.int.test.js
-  ● Console
-
-    console.log
-      [dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  specify custom .env file path with { path: '/custom/path/.env' }
-
-      at _log (node_modules/dotenv/lib/main.js:139:11)
-
-    console.log
 
       at _log (node_modules/dotenv/lib/main.js:139:11)
 
@@ -101,6 +39,7 @@ PASS tests/integracao/coordenacaoDisciplinas.int.test.js
   ● Console
 
     console.log
+      [dotenv@17.3.1] injecting env (0) from .env -- tip: 🛡️ auth for agents: https://vestauth.com
 
       at _log (node_modules/dotenv/lib/main.js:139:11)
 
@@ -108,107 +47,8 @@ PASS tests/integracao/coordenacaoDisciplinas.int.test.js
 
       at _log (node_modules/dotenv/lib/main.js:139:11)
 
-(node:2892) DeprecationWarning: Calling client.query() when the client is already executing a query is deprecated and will be removed in pg@9.0. Use async/await or an external async flow control mechanism instead.
-PASS tests/integracao/editarVaga.int.test.js
-  ● Console
-
-    console.log
-      [dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  write to custom object with { processEnv: myObject }
-
-      at _log (node_modules/dotenv/lib/main.js:139:11)
-
-    console.log
-
-      at _log (node_modules/dotenv/lib/main.js:139:11)
-
-(node:2892) DeprecationWarning: Calling client.query() when the client is already executing a query is deprecated and will be removed in pg@9.0. Use async/await or an external async flow control mechanism instead.
-PASS tests/integracao/monitoriaOnline.int.test.js
-  ● Console
-
-    console.log
-      [dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  specify custom .env file path with { path: '/custom/path/.env' }
-
-      at _log (node_modules/dotenv/lib/main.js:139:11)
-
-    console.log
-
-      at _log (node_modules/dotenv/lib/main.js:139:11)
-
-PASS tests/integracao/avaliacao.int.test.js
-  ● Console
-
-    console.log
-      [dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  specify custom .env file path with { path: '/custom/path/.env' }
-
-      at _log (node_modules/dotenv/lib/main.js:139:11)
-
-    console.log
-
-      at _log (node_modules/dotenv/lib/main.js:139:11)
-
-(node:2892) DeprecationWarning: Calling client.query() when the client is already executing a query is deprecated and will be removed in pg@9.0. Use async/await or an external async flow control mechanism instead.
-PASS tests/integracao/recorrentes.int.test.js
-  ● Console
-
-    console.log
-      [dotenv@17.3.1] injecting env (0) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
-
-      at _log (node_modules/dotenv/lib/main.js:139:11)
-
-    console.log
-      [dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  enable debug logging with { debug: true }
-
-      at _log (node_modules/dotenv/lib/main.js:139:11)
-
-PASS tests/integracao/faltas.int.test.js
-  ● Console
-
-    console.log
-
-      at _log (node_modules/dotenv/lib/main.js:139:11)
-
-    console.log
-      [dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  enable debug logging with { debug: true }
-
-      at _log (node_modules/dotenv/lib/main.js:139:11)
-
-PASS tests/integracao/pontos.int.test.js
-  ● Console
-
-    console.log
-      [dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  specify custom .env file path with { path: '/custom/path/.env' }
-
-      at _log (node_modules/dotenv/lib/main.js:139:11)
-
-    console.log
-      [dotenv@17.3.1] injecting env (0) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
-
-      at _log (node_modules/dotenv/lib/main.js:139:11)
-
-PASS tests/integracao/concorrencia.int.test.js
-  ● Console
-
-    console.log
-
-      at _log (node_modules/dotenv/lib/main.js:139:11)
-
-    console.log
-
-      at _log (node_modules/dotenv/lib/main.js:139:11)
-
-PASS tests/integracao/coordenacaoFaltas.int.test.js
-  ● Console
-
-    console.log
-      [dotenv@17.3.1] injecting env (0) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
-
-      at _log (node_modules/dotenv/lib/main.js:139:11)
-
-    console.log
-
-      at _log (node_modules/dotenv/lib/main.js:139:11)
-
-PASS tests/integracao/filtrosListagem.int.test.js
+(node:2713) DeprecationWarning: Calling client.query() when the client is already executing a query is deprecated and will be removed in pg@9.0. Use async/await or an external async flow control mechanism instead.
+PASS tests/integracao/notificacoes.int.test.js
   ● Console
 
     console.log
@@ -221,7 +61,56 @@ PASS tests/integracao/filtrosListagem.int.test.js
 
       at _log (node_modules/dotenv/lib/main.js:139:11)
 
-PASS tests/integracao/redefinirSenha.int.test.js
+PASS tests/integracao/painelCoordenacao.int.test.js
+  ● Console
+
+    console.log
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+    console.log
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+PASS tests/integracao/confirmarEmail.int.test.js
+  ● Console
+
+    console.log
+      [dotenv@17.3.1] injecting env (0) from .env -- tip: 🛡️ auth for agents: https://vestauth.com
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+    console.log
+      [dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  enable debug logging with { debug: true }
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+PASS tests/integracao/coordenacaoCertificados.int.test.js
+  ● Console
+
+    console.log
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+    console.log
+      [dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  write to custom object with { processEnv: myObject }
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+PASS tests/integracao/recursoFalta.int.test.js
+  ● Console
+
+    console.log
+      [dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  write to custom object with { processEnv: myObject }
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+    console.log
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+(node:2713) DeprecationWarning: Calling client.query() when the client is already executing a query is deprecated and will be removed in pg@9.0. Use async/await or an external async flow control mechanism instead.
+PASS tests/integracao/editarVaga.int.test.js
   ● Console
 
     console.log
@@ -230,6 +119,116 @@ PASS tests/integracao/redefinirSenha.int.test.js
       at _log (node_modules/dotenv/lib/main.js:139:11)
 
     console.log
+      [dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  enable debug logging with { debug: true }
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+(node:2713) DeprecationWarning: Calling client.query() when the client is already executing a query is deprecated and will be removed in pg@9.0. Use async/await or an external async flow control mechanism instead.
+PASS tests/integracao/monitoriaOnline.int.test.js
+  ● Console
+
+    console.log
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+    console.log
+      [dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  write to custom object with { processEnv: myObject }
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+PASS tests/integracao/avaliacao.int.test.js
+  ● Console
+
+    console.log
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+    console.log
+      [dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  override existing env vars with { override: true }
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+(node:2713) DeprecationWarning: Calling client.query() when the client is already executing a query is deprecated and will be removed in pg@9.0. Use async/await or an external async flow control mechanism instead.
+PASS tests/integracao/recorrentes.int.test.js
+  ● Console
+
+    console.log
+      [dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  specify custom .env file path with { path: '/custom/path/.env' }
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+    console.log
+      [dotenv@17.3.1] injecting env (0) from .env -- tip: 🛡️ auth for agents: https://vestauth.com
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+PASS tests/integracao/faltas.int.test.js
+  ● Console
+
+    console.log
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+    console.log
+      [dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  specify custom .env file path with { path: '/custom/path/.env' }
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+PASS tests/integracao/pontos.int.test.js
+  ● Console
+
+    console.log
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+    console.log
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+PASS tests/integracao/concorrencia.int.test.js
+  ● Console
+
+    console.log
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+    console.log
+      [dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  write to custom object with { processEnv: myObject }
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+PASS tests/integracao/coordenacaoFaltas.int.test.js
+  ● Console
+
+    console.log
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+    console.log
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+PASS tests/integracao/filtrosListagem.int.test.js
+  ● Console
+
+    console.log
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+    console.log
+      [dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  load multiple .env files with { path: ['.env.local', '.env'] }
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+PASS tests/integracao/redefinirSenha.int.test.js
+  ● Console
+
+    console.log
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+    console.log
+      [dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  suppress all logs with { quiet: true }
 
       at _log (node_modules/dotenv/lib/main.js:139:11)
 
@@ -237,11 +236,12 @@ PASS tests/integracao/unicidade.int.test.js
   ● Console
 
     console.log
-      [dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  load multiple .env files with { path: ['.env.local', '.env'] }
+      [dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  enable debug logging with { debug: true }
 
       at _log (node_modules/dotenv/lib/main.js:139:11)
 
     console.log
+      [dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  enable debug logging with { debug: true }
 
       at _log (node_modules/dotenv/lib/main.js:139:11)
 
@@ -249,6 +249,7 @@ PASS tests/integracao/limpeza.int.test.js
   ● Console
 
     console.log
+      [dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  load multiple .env files with { path: ['.env.local', '.env'] }
 
       at _log (node_modules/dotenv/lib/main.js:139:11)
 
@@ -267,19 +268,18 @@ PASS tests/integracao/inscricaoPropriaVaga.int.test.js
   ● Console
 
     console.log
-      [dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  override existing env vars with { override: true }
 
       at _log (node_modules/dotenv/lib/main.js:139:11)
 
     console.log
-      [dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  load multiple .env files with { path: ['.env.local', '.env'] }
+      [dotenv@17.3.1] injecting env (0) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
 
       at _log (node_modules/dotenv/lib/main.js:139:11)
 
 
 Test Suites: 22 passed, 22 total
-Tests:       139 passed, 139 total
+Tests:       142 passed, 142 total
 Snapshots:   0 total
-Time:        12.72 s
+Time:        17.996 s
 Ran all test suites.
 Force exiting Jest: Have you considered using `--detectOpenHandles` to detect async operations that kept running after all tests finished?
