@@ -14,4 +14,19 @@ function emDias(dias, hora = 14, minuto = 0) {
     );
 }
 
-module.exports = { emDias };
+/**
+ * Daqui a `horas` horas, se cair entre 07:00 e 21:30 em Brasília; senão, às 10:00 do próximo dia
+ * útil do relógio (hoje, se ainda é madrugada, ou amanhã, se já passou das 21:30). Fica sempre a
+ * menos de 24h, para os testes da regra das 24h, e dentro do horário das vagas (RN-015).
+ */
+function emBreve(horas) {
+    const FUSO = 3 * 60 * 60 * 1000;
+    const alvo = new Date(Date.now() + horas * 60 * 60 * 1000);
+    const noCampus = new Date(alvo.getTime() - FUSO);
+    const minutos = noCampus.getUTCHours() * 60 + noCampus.getUTCMinutes();
+    if (minutos >= 7 * 60 && minutos <= 21 * 60 + 30) return alvo;
+    const dia = noCampus.getUTCDate() + (minutos > 21 * 60 + 30 ? 1 : 0);
+    return new Date(Date.UTC(noCampus.getUTCFullYear(), noCampus.getUTCMonth(), dia, 10 + 3, 0));
+}
+
+module.exports = { emDias, emBreve };
