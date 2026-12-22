@@ -132,7 +132,7 @@ export function criarTelasMonitor({
             '<a class="pp-voltar" href="base.html">' +
             icone('esquerda', 16) +
             'Início</a>' +
-            '<div class="pp-cabecalho"><div><h1>Meu perfil</h1><p>Suas vagas, suas horas e seus certificados.</p></div>' +
+            '<div class="pp-cabecalho"><div><h1>Meu perfil</h1><p>Suas vagas, suas horas e suas declarações.</p></div>' +
             '<a class="pp-btn pp-btn-pri" href="escolha_disciplina.html">' +
             icone('mais', 18) +
             'Abrir nova vaga</a></div>' +
@@ -160,7 +160,7 @@ export function criarTelasMonitor({
             // R3 (LGPD): Aviso de Privacidade e "Excluir minha conta" (excluir_conta.js)
             (u ? PerfilExcluirConta.blocoHTML() : '') +
             '</section>' +
-            '<section class="pp-cartao pp-cert" aria-labelledby="h-cert"><h2 id="h-cert">Certificados</h2>' +
+            '<section class="pp-cartao pp-cert" aria-labelledby="h-cert"><h2 id="h-cert">Declarações</h2>' +
             certificadosHTML() +
             '</section>' +
             '<section class="pp-cartao pp-aval" aria-labelledby="h-aval"><h2 id="h-aval">Avaliações</h2>' +
@@ -355,9 +355,9 @@ export function criarTelasMonitor({
                     : '');
         }
         return (
-            '<div class="cel-topo"><h1>Horas e certificados</h1></div><div class="cel-corpo">' +
+            '<div class="cel-topo"><h1>Horas e declarações</h1></div><div class="cel-corpo">' +
             topo +
-            '<h2 class="lc-secao">Certificados</h2>' +
+            '<h2 class="lc-secao">Declarações</h2>' +
             certificadosHTML() +
             '<h2 class="lc-secao">Avaliações</h2>' +
             '<div class="pp-aval pp-aval-cel">' +
