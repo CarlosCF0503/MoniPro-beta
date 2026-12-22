@@ -341,7 +341,7 @@ MODELOS.espera = (d) => {
 };
 
 // ---------- Plano 7: certificado assinado ou revogado pela coordenação ----------
-const CERTIFICADOS = { texto: 'Ver meus certificados', pagina: 'perfil_monitor.html' };
+const CERTIFICADOS = { texto: 'Ver minhas declarações', pagina: 'perfil_monitor.html' };
 const RODAPE_CERTIFICADO =
     'Você recebe este e-mail porque emitiu uma declaração de horas de monitoria no MoniPro.';
 const horasPorExtenso = (minutos) => {

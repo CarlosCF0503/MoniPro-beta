@@ -75,16 +75,15 @@ function linhaCertificado(c) {
 
 /** 404 para inexistente; 409 para o que não pode mais mudar. */
 function exigirValido(c, acao) {
-    if (!c) throw new ErroNaoEncontrado('Certificado não encontrado.');
-    if (c.situacao === 'revogado')
-        throw new ErroAplicacao('Este certificado já foi revogado.', 409);
+    if (!c) throw new ErroNaoEncontrado('Declaração não encontrada.');
+    if (c.situacao === 'revogado') throw new ErroAplicacao('Esta declaração já foi revogada.', 409);
     if (acao === 'assinar' && c.situacao === 'substituido')
         throw new ErroAplicacao(
-            'Este certificado foi substituído por um emitido depois. Assine o mais recente.',
+            'Esta declaração foi substituída por uma emitida depois. Assine a mais recente.',
             409
         );
     if (acao === 'assinar' && c.assinado_em)
-        throw new ErroAplicacao('Este certificado já foi assinado.', 409);
+        throw new ErroAplicacao('Esta declaração já foi assinada.', 409);
 }
 
 function avisarTitular(contato, modelo, c, extra) {
@@ -206,7 +205,7 @@ class PainelService {
     /** As sessões que entraram na carga, como foram guardadas na emissão. */
     async sessoesDoCertificado(id) {
         const c = await painelRepository.buscarCertificado(id);
-        if (!c) throw new ErroNaoEncontrado('Certificado não encontrado.');
+        if (!c) throw new ErroNaoEncontrado('Declaração não encontrada.');
         const sessoes = (c.snapshot.sessoes || []).map((s) => ({
             data: s.data,
             disciplina: s.disciplina,
@@ -230,7 +229,7 @@ class PainelService {
             );
             if (!n)
                 throw new ErroAplicacao(
-                    'Este certificado acabou de mudar. Recarregue o painel.',
+                    'Esta declaração acabou de mudar. Recarregue o painel.',
                     409
                 );
             const registro = await painelRepository.registrar(
@@ -238,7 +237,7 @@ class PainelService {
                     id_usuario: coordenador.id,
                     acao: 'assinar_certificado',
                     alvo: `certificado:${id}`,
-                    descricao: `Assinou o certificado de ${c.usuario.nome_completo} (${c.periodo}, ${horasTexto(c.carga_minutos)})`
+                    descricao: `Assinou a declaração de ${c.usuario.nome_completo} (${c.periodo}, ${horasTexto(c.carga_minutos)})`
                 },
                 tx
             );
@@ -278,14 +277,14 @@ class PainelService {
             const c = await painelRepository.buscarCertificado(id, tx);
             exigirValido(c, 'revogar');
             const n = await certificadoRepository.revogar(id, motivo, agora, tx);
-            if (!n) throw new ErroAplicacao('Este certificado acabou de ser revogado.', 409);
+            if (!n) throw new ErroAplicacao('Esta declaração acabou de ser revogada.', 409);
             const registro = await painelRepository.registrar(
                 {
                     id_usuario: coordenador.id,
                     acao: 'revogar_certificado',
                     alvo: `certificado:${id}`,
                     descricao:
-                        `Revogou o certificado de ${c.usuario.nome_completo} (${c.periodo}): ${motivo}`.slice(
+                        `Revogou a declaração de ${c.usuario.nome_completo} (${c.periodo}): ${motivo}`.slice(
                             0,
                             300
                         )

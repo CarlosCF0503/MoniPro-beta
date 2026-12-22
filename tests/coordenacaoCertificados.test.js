@@ -114,7 +114,7 @@ describe('Assinar', () => {
                 id_usuario: 50,
                 acao: 'assinar_certificado',
                 alvo: 'certificado:41',
-                descricao: 'Assinou o certificado de Ana Ribeiro (2026.2, 48h)'
+                descricao: 'Assinou a declaração de Ana Ribeiro (2026.2, 48h)'
             }),
             'tx'
         );
@@ -131,9 +131,9 @@ describe('Assinar', () => {
     });
 
     it.each([
-        [{ situacao: 'revogado' }, 409, /revogado/],
-        [{ situacao: 'substituido' }, 409, /substituído/],
-        [{ assinado_em: new Date() }, 409, /já foi assinado/]
+        [{ situacao: 'revogado' }, 409, /revogada/],
+        [{ situacao: 'substituido' }, 409, /substituída/],
+        [{ assinado_em: new Date() }, 409, /já foi assinada/]
     ])('não assina %o', async (extra, status, mensagem) => {
         repo.buscarCertificado.mockResolvedValue(certificado(extra));
         await expect(painelService.assinarCertificado(41, COORD, AGORA)).rejects.toMatchObject({
@@ -183,7 +183,7 @@ describe('Revogar', () => {
         expect(certRepo.revogar).toHaveBeenCalledWith(41, motivo, AGORA, 'tx');
         expect(repo.registrar.mock.calls[0][0]).toMatchObject({
             acao: 'revogar_certificado',
-            descricao: `Revogou o certificado de Ana Ribeiro (2026.2): ${motivo}`
+            descricao: `Revogou a declaração de Ana Ribeiro (2026.2): ${motivo}`
         });
         await esperarEmails();
         expect(enviados[0]).toMatchObject({ modelo: 'certificado-revogado' });

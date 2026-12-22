@@ -37,12 +37,12 @@ test('CT-12 o monitor emite a declaração do semestre e abre o documento', asyn
             .getByRole('button', { name: 'Horas' })
             .click();
         await expect(
-            page.getByRole('heading', { level: 1, name: 'Horas e certificados' })
+            page.getByRole('heading', { level: 1, name: 'Horas e declarações' })
         ).toBeVisible();
     }
     const cartao = ehCelular(testInfo)
         ? page.getByRole('main')
-        : page.getByRole('region', { name: 'Certificados' });
+        : page.getByRole('region', { name: 'Declarações' });
     await expect(cartao.getByText(/1h30.*pronta para emitir/)).toBeVisible();
 
     await cartao.getByRole('button', { name: 'Emitir declaração' }).click();

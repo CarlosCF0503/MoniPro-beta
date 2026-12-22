@@ -42,7 +42,7 @@ exports.auditoria = async (req, res) => {
     return res.status(200).json({ success: true, registros });
 };
 
-function idDaRota(valor, mensagem = 'Certificado inválido.') {
+function idDaRota(valor, mensagem = 'Declaração inválida.') {
     const id = Number(valor);
     if (!Number.isInteger(id) || id <= 0) {
         throw new ErroValidacao(mensagem, { id: mensagem });
