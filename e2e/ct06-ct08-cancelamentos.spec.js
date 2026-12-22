@@ -4,7 +4,8 @@
 //        recusada, com mensagem sobre a antecedência de 24 horas.
 const { test, expect } = require('@playwright/test');
 const api = require('./apoio/api');
-const { diaAFrente, HORA } = require('./apoio/telas');
+const { diaAFrente } = require('./apoio/telas');
+const { emBreve } = require('../tests/helpers/horario');
 const { ehCelular, linha, abrirAba, acaoNaLinha } = require('./apoio/perfil');
 
 const aviso = (page) => page.locator('#toast-container');
@@ -72,7 +73,7 @@ test('CT-08 a menos de 24 horas o aluno não consegue sair da monitoria', async 
     request,
     baseURL
 }, testInfo) => {
-    const daquiADuasHoras = new Date(Date.now() + 2 * HORA);
+    const daquiADuasHoras = emBreve(2);
     const { disciplina, aluno, agendamento } = await vagaComAluno(request, daquiADuasHoras);
     await api.entrarNoNavegador(context, request, aluno, baseURL);
     await page.goto('/perfil_aluno.html');

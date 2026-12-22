@@ -4,6 +4,7 @@
 const request = require('supertest');
 const app = require('../../src/app');
 const h = require('./helpers');
+const { emDias, emBreve } = require('../helpers/horario');
 
 afterAll(() => h.prisma.$disconnect());
 beforeEach(() => h.limparBanco());
@@ -82,7 +83,7 @@ describe('Mudança de dia, horário ou local libera o cancelamento (ajuste da RN
         const vaga = await h.criarVaga({ monitor, disciplina, capacidade: 2, emMs: 3 * h.DIA });
         const agendamento = await h.inscrever(aluno, vaga);
         const outro = await h.inscrever(outroAluno, vaga);
-        const novoHorario = new Date(Date.now() + 2 * h.HORA);
+        const novoHorario = emBreve(2);
 
         const edicao = await request(app)
             .patch(`/monitorias/${vaga.id}`)
@@ -138,9 +139,7 @@ describe('Como a vaga era antes (perfil do aluno)', () => {
             request(app).patch(`/monitorias/${vaga.id}`).set('Cookie', cookie).send(corpo);
 
         expect((await editar({ local: 'Sala 202' })).status).toBe(200);
-        expect(
-            (await editar({ local: 'Sala 303', horario: new Date(Date.now() + 6 * h.DIA) })).status
-        ).toBe(200);
+        expect((await editar({ local: 'Sala 303', horario: emDias(6) })).status).toBe(200);
 
         const final = await h.prisma.agendamento.findUnique({ where: { id: agendamento.id } });
         expect(final.local_anterior).toBe('Sala 101');

@@ -2,6 +2,7 @@
 const request = require('supertest');
 const app = require('../../src/app');
 const h = require('./helpers');
+const { emDias: emDiasNoHorario } = require('../helpers/horario');
 
 afterAll(() => h.prisma.$disconnect());
 beforeEach(() => h.limparBanco());
@@ -18,7 +19,7 @@ const como = async (usuario) => {
         get: (url) => request(app).get(url).set('Cookie', cookie)
     };
 };
-const emDias = (dias) => new Date(Date.now() + dias * 24 * h.HORA).toISOString();
+const emDias = (dias) => emDiasNoHorario(dias).toISOString();
 
 async function vagaOnline({ capacidade = 1 } = {}) {
     const monitor = await h.criarUsuario('monitor');
