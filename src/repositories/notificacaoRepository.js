@@ -1,5 +1,5 @@
 // src/repositories/notificacaoRepository.js
-// Plano 3 (RF-010, RN-011): fila de e-mails de aviso (tabela notificacoes).
+// Plano 3 (RF-014, RN-006): fila de e-mails de aviso (tabela notificacoes).
 
 const prisma = require('../config/bancoDeDados');
 const { OCUPA_LUGAR } = require('../utils/statusInscricao');

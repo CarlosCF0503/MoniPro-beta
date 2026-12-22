@@ -1,5 +1,5 @@
 // src/repositories/certificadoRepository.js
-// Certificados (RF-005): leitura das vagas que entram na declaração de horas.
+// Certificados (RF-020): leitura das vagas que entram na declaração de horas.
 
 const prisma = require('../config/bancoDeDados');
 

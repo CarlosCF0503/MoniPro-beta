@@ -1,5 +1,5 @@
 // src/utils/avaliacao.js
-// Plano 6 (RF-007, RN-013): o resumo que o monitor vê. Sem id do aluno nem da inscrição, e os
+// Plano 6 (RF-018, RN-008): o resumo que o monitor vê. Sem id do aluno nem da inscrição, e os
 // comentários só com mês e ano. A média só aparece com MINIMO_MEDIA avaliações ou mais.
 
 const MINIMO_MEDIA = 3;

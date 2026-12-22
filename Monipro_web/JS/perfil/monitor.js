@@ -123,7 +123,7 @@ document.addEventListener('DOMContentLoaded', async () => {
         );
     }
     const AVISO_24H = 'Cancelamento só até ' + D.HORAS_CANCELAMENTO + 'h antes';
-    // Plano 10 (RF-015): baixa o .ics da vaga para a agenda do aparelho
+    // Plano 10 (RF-013): baixa o .ics da vaga para a agenda do aparelho
     function botaoAgenda(v) {
         return (
             '<button type="button" class="pp-btn pp-btn-sec pp-btn-agenda" data-acao="agenda" data-id="' +
@@ -297,7 +297,7 @@ document.addEventListener('DOMContentLoaded', async () => {
             '</ul>'
         );
     }
-    // Plano 6 (RF-007): resumo das avaliações (média só com 3 ou mais; comentários sem nome)
+    // Plano 6 (RF-018): resumo das avaliações (média só com 3 ou mais; comentários sem nome)
     async function carregarAvaliacoes() {
         try {
             const r = await chamadaApi('/perfil/avaliacoes/resumo');

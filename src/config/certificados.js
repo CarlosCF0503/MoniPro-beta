@@ -1,5 +1,5 @@
 // src/config/certificados.js
-// Certificados (RF-005, decisão D-C1): carga mínima para emitir a declaração de horas.
+// Certificados (RF-020, decisão D-C1): carga mínima para emitir a declaração de horas.
 // CERT_MINIMO_MINUTOS no .env muda o valor; ausente ou inválido = 60 (1h).
 
 const PADRAO_MINIMO_MINUTOS = 60;

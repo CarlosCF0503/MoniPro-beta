@@ -1,5 +1,5 @@
 // JS/painel/indicadores.js
-// Plano 7 (RF-012): topo do painel da coordenação (pendências, indicadores e os quatro gráficos).
+// Plano 7 (RF-022): topo do painel da coordenação (pendências, indicadores e os quatro gráficos).
 // Só montam HTML a partir do estado; as abas de gestão ficam em JS/painel/abas.js e a carga dos
 // dados e os cliques, em JS/painel.js.
 // Os gráficos são SVG/HTML montados aqui: a CSP do site só aceita scripts do próprio domínio.

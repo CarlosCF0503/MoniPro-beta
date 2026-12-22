@@ -1,5 +1,5 @@
 // src/controllers/painelController.js
-// Plano 7 (RF-012): rotas /admin/* do painel da coordenação (só coordenador; ver painelRotas.js).
+// Plano 7 (RF-022 a RF-026, RF-031, RF-032): rotas /admin/* do painel da coordenação (só coordenador; ver painelRotas.js).
 const painelService = require('../services/painelService');
 const recursoService = require('../services/recursoService');
 const avaliacaoService = require('../services/avaliacaoService');

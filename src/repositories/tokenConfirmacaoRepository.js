@@ -1,5 +1,5 @@
 // src/repositories/tokenConfirmacaoRepository.js
-// Plano 14 (RF-018, RN-017): tokens do link de confirmação do e-mail, guardados só como hash.
+// Plano 14 (RF-002, RN-012): tokens do link de confirmação do e-mail, guardados só como hash.
 
 const prisma = require('../config/bancoDeDados');
 
@@ -8,7 +8,7 @@ class TokenConfirmacaoRepository {
         return await prisma.$transaction(fn);
     }
 
-    // Um link novo invalida os anteriores ainda não usados (RN-017)
+    // Um link novo invalida os anteriores ainda não usados (RN-012)
     async invalidarAbertos(idUsuario, agora, db = prisma) {
         await db.tokenConfirmacaoEmail.updateMany({
             where: { id_usuario: idUsuario, usado_em: null },

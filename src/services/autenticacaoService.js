@@ -12,7 +12,7 @@ const logger = require('../utils/logger');
 
 const MENSAGEM_CREDENCIAIS_INVALIDAS = 'E-mail/matrícula ou senha incorretos.';
 
-// Plano 14 (RF-018): senha certa, mas o e-mail ainda não foi confirmado
+// Plano 14 (RF-002): senha certa, mas o e-mail ainda não foi confirmado
 class ErroEmailNaoConfirmado extends ErroAplicacao {
     constructor() {
         super(
@@ -50,7 +50,7 @@ class AutenticacaoService {
         const hashSenha = await bcrypt.hash(dados.senha, CUSTO_BCRYPT);
         const usuario = await usuarioRepository.criar({ ...dados, senha: hashSenha });
 
-        // 3. Plano 14 (RF-018): link de confirmação para o e-mail informado. A conta nasce sem
+        // 3. Plano 14 (RF-002): link de confirmação para o e-mail informado. A conta nasce sem
         // confirmação; se o link não puder ser gerado, a pessoa pede outro pela tela de login.
         try {
             await confirmacaoEmailService.gerar(usuario);
@@ -98,7 +98,7 @@ class AutenticacaoService {
     async login(identificador, senha, tipo_usuario) {
         const usuario = await this.conferirCredenciais(identificador, senha, tipo_usuario);
 
-        // Plano 14 (RF-018): só depois da senha certa, para não revelar quais contas existem
+        // Plano 14 (RF-002): só depois da senha certa, para não revelar quais contas existem
         if (exigirConfirmacaoEmail() && !usuario.email_confirmado_em) {
             throw new ErroEmailNaoConfirmado();
         }

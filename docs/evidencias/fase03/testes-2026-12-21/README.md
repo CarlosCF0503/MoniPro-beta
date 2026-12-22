@@ -1,4 +1,6 @@
-# Evidências dos testes da versão em produção (21/12/2026)
+# Evidências dos testes da versão em produção (22/12/2026)
+
+A pasta manteve o nome da primeira execução guardada aqui, a de 21/12/2026; os arquivos foram trocados pelos da execução de 22/12/2026, a do release #147.
 
 Saída dos testes que rodaram na verificação do release develop → main #147 (commit `23de4e3`, 22/12/2026), o código publicado na produção. Os números citados na seção 24 e no RNF-007 da especificação v7.5 vêm destes arquivos.
 

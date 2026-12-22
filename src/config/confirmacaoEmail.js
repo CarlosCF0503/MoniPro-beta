@@ -1,5 +1,5 @@
 // src/config/confirmacaoEmail.js
-// Plano 14 (RF-018, RN-017): confirmar o e-mail no cadastro.
+// Plano 14 (RF-002, RN-012): confirmar o e-mail no cadastro.
 
 // O link de confirmação vale 48 horas e uma vez só
 const HORAS_VALIDADE_CONFIRMACAO = 48;

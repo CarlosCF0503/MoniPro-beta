@@ -11,7 +11,8 @@ Registros das execuções que comprovam os itens do plano da Fase 03, a resposta
 | [`rf005-certificados/`](rf005-certificados/) | RF-005: declaração de horas, verificação pública e revogação; CT-12 e CT-13 no navegador | local (pilha E2E e Postgres real) | 17/11/2026 |
 | [`deploy-producao/`](deploy-producao/) | Falha do deploy de produção do #64 e a correção do #68 | GitHub Actions e local | 08 e 09/11/2026 |
 | [`carga/`](carga/) | Teste de carga (desempenho com muitos usuários) na develop e na main | local (pilha E2E descartável) | 17/12/2026 |
-| [`testes-2026-12-21/`](testes-2026-12-21/) | Testes de unidade e de API com cobertura (756, 92,01% das linhas), integração (142) e CT-01 a CT-19 (46) da versão publicada (release #147) | CI (GitHub Actions) | 21/12/2026 |
+| [`testes-2026-12-21/`](testes-2026-12-21/) | Testes de unidade e de API com cobertura (756, 92,01% das linhas), integração (142) e CT-01 a CT-19 (46) da versão publicada (release #147) | CI (GitHub Actions) | 22/12/2026 |
+| [`r8-cabecalhos/`](r8-cabecalhos/) | R8: cabeçalhos de segurança e versão do servidor oculta | produção e hml | 22/12/2026 |
 
 As evidências do P4 (publicação do arquivo da Fase 02) estão em [`../fase02/`](../fase02/).
 

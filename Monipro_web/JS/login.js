@@ -58,7 +58,7 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 
-    // Plano 7 (RN-014): a coordenação entra por /coordenacao (o Nginx leva a ?perfil=coordenacao)
+    // Plano 7 (RN-009): a coordenação entra por /coordenacao (o Nginx leva a ?perfil=coordenacao)
     // ou pelo link "Acesso da coordenação" do rodapé. Nesse modo o perfil já vem marcado e a
     // escolha some (aqui e em Esqueci minha senha), junto com o "Cadastre-se", que não vale para
     // a coordenação. A conta continua só sendo criada no servidor.
@@ -112,7 +112,7 @@ document.addEventListener('DOMContentLoaded', () => {
                     window.location.href = destino;
                 }, 1000);
             } else if (dados.codigo === 'email_nao_confirmado' && aviso) {
-                // Plano 14 (RF-018): só chega aqui com a senha certa
+                // Plano 14 (RF-002): só chega aqui com a senha certa
                 montarAcoesConfirmacao(document.getElementById('acoesConfirmacao'), {
                     identificador: identificadorInput.value.trim(),
                     senha: senhaInput.value,

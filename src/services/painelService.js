@@ -1,5 +1,5 @@
 // src/services/painelService.js
-// Plano 7 (RF-012): painel da coordenação. Indicadores do semestre, tabela de monitores e o
+// Plano 7 (RF-022): painel da coordenação. Indicadores do semestre, tabela de monitores e o
 // registro de auditoria. Só leitura neste PR; as ações (assinar e revogar certificados, revisar
 // disciplinas) entram nos próximos e gravam a auditoria com `registrar`.
 

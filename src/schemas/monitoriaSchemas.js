@@ -59,7 +59,7 @@ const camposCriar = z.object({
         .min(1, MENSAGEM_CAPACIDADE)
         .max(INT_MAXIMO, MENSAGEM_CAPACIDADE)
         .optional(),
-    // Plano 9 (RF-014): repetir toda semana até a data `ate` (dia, sem hora)
+    // Plano 9 (RF-007): repetir toda semana até a data `ate` (dia, sem hora)
     repeticao: z
         .object({
             frequencia: z.literal('semanal', 'A vaga só pode se repetir toda semana.'),
@@ -126,7 +126,7 @@ const finalizarMonitoriaSchema = z.object({
     })
 });
 
-// Editar vaga (RF-009): atualização parcial. Todos os campos são opcionais, mas pelo menos um
+// Editar vaga (RF-008): atualização parcial. Todos os campos são opcionais, mas pelo menos um
 // precisa vir. As regras que dependem da vaga no banco (dono, status, janela de 24h, lugares
 // >= inscritos) ficam em monitoriaService.atualizar. A disciplina não muda: mudar a disciplina
 // é outra vaga.
@@ -148,7 +148,7 @@ const atualizarMonitoriaSchema = z
         path: ['corpo']
     });
 
-// Plano 13 (RF-017): filtros opcionais da listagem por disciplina (query string). Monitor que
+// Plano 13 (RF-010): filtros opcionais da listagem por disciplina (query string). Monitor que
 // não existe não é erro: só não traz nenhuma vaga.
 const filtrosListagemSchema = z.object({
     periodo: z.enum(Object.keys(TURNOS), 'O período deve ser manha, tarde ou noite.').optional(),

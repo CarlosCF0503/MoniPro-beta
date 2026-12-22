@@ -1,5 +1,5 @@
 // src/routes/painelRotas.js
-// Plano 7 (RF-012, RN-014): painel da coordenação. Tudo exige login de coordenador; aluno e
+// Plano 7 (RF-022 a RF-026, RF-031, RF-032, RN-009): painel da coordenação. Tudo exige login de coordenador; aluno e
 // monitor recebem 403. Prefixo novo: precisa estar no Nginx do servidor (hml e produção) e no
 // e2e/pilha/gateway.conf.
 const express = require('express');

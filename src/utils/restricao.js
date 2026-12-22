@@ -1,5 +1,5 @@
 // src/utils/restricao.js
-// Plano 12 (RN-016): bloqueio por faltas, calculado na hora a partir das datas das ausências
+// Plano 12 (RN-011): bloqueio por faltas, calculado na hora a partir das datas das ausências
 // (sem tabela própria). FALTAS_PARA_BLOQUEAR faltas dentro de DIAS_JANELA dias bloqueiam novas
 // inscrições por DIAS_BLOQUEIO dias, contados da falta que completou a conta.
 

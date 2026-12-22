@@ -22,7 +22,7 @@ const {
     ErroConflito
 } = require('../utils/erros');
 
-// RN-010: devolve o novo horário (Date) se ele de fato muda, ou null. Mudar dia ou horário
+// RN-005: devolve o novo horário (Date) se ele de fato muda, ou null. Mudar dia ou horário
 // exige 24h ou mais até o início atual, um horário que ainda não passou, entre 07:00 e 22:00
 // (RN-015), e nenhuma outra vaga ativa do mesmo monitor no mesmo horário.
 async function validarNovoHorario(vaga, horario, agora, tx) {
@@ -92,7 +92,7 @@ function definirModalidade(vaga, dados, alteracoes) {
 }
 
 class MonitoriaService {
-    // Plano 9 (RF-014): vaga semanal. Cada data vira uma vaga independente com o mesmo id_serie;
+    // Plano 9 (RF-007): vaga semanal. Cada data vira uma vaga independente com o mesmo id_serie;
     // as datas em que o monitor já tem vaga ativa no mesmo horário são puladas.
     async criarSerie({ repeticao, ...dados }) {
         const horarios = gerarOcorrencias(new Date(dados.horario), repeticao.ate);
@@ -270,7 +270,7 @@ class MonitoriaService {
         }
         return finalizada;
     }
-    // Editar vaga (RF-009, RN-010). Só o monitor dono altera uma vaga ativa que ainda não
+    // Editar vaga (RF-008, RN-005). Só o monitor dono altera uma vaga ativa que ainda não
     // começou. Dia e horário só mudam com 24h ou mais até o início atual; local, lugares e
     // assunto, até o início. Lugares nunca ficam abaixo dos inscritos. Se dia, horário ou local
     // mudarem, os inscritos podem cancelar sem a regra das 24h (ajuste da RN-001).

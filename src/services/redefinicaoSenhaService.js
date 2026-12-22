@@ -1,5 +1,5 @@
 // src/services/redefinicaoSenhaService.js
-// RF-008 / RN-009: recuperar a senha pelo e-mail.
+// RF-004 / RN-004: recuperar a senha pelo e-mail.
 // - O pedido responde sempre igual, exista a conta ou não, e o e-mail sai sem a resposta esperar
 //   por ele: nem a mensagem nem o tempo revelam quais e-mails estão cadastrados.
 // - O token tem 32 bytes aleatórios; o banco guarda só o SHA-256. Vale 30 minutos e uma vez, e
@@ -62,7 +62,7 @@ class RedefinicaoSenhaService {
             const id = await tokenRepository.consumir(hashDoToken(token), agora, tx);
             if (!id) throw new ErroLinkInvalido();
             await tokenRepository.trocarSenha(id, hashSenha, tx);
-            // Plano 14 (RN-009 ajustada): abrir o link do e-mail prova que a pessoa tem acesso a
+            // Plano 14 (RN-004): abrir o link do e-mail prova que a pessoa tem acesso a
             // ele, então também confirma o e-mail de uma conta pendente
             await tokenConfirmacaoRepository.marcarConfirmado(id, agora, tx);
             return id;

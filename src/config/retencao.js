@@ -9,10 +9,10 @@ const MESES_CONTA_PARADA = 12;
 // Inscrições e vagas mais antigas que isso são apagadas. Os pontos ficam na conta do usuário.
 const ANOS_HISTORICO = 2;
 
-// Tokens de redefinição de senha (RF-008) valem 30 minutos; os registros são apagados depois disto
+// Tokens de redefinição de senha (RF-004) valem 30 minutos; os registros são apagados depois disto
 const HORAS_TOKEN_REDEFINICAO = 24;
 
-// Plano 14 (RN-017): conta que não confirmou o e-mail é apagada depois disto, o que libera o
+// Plano 14 (RN-012): conta que não confirmou o e-mail é apagada depois disto, o que libera o
 // e-mail e a matrícula. Os tokens de confirmação (valem 48h) são apagados no mesmo prazo.
 const DIAS_CONTA_PENDENTE = 7;
 

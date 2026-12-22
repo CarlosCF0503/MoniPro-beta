@@ -89,7 +89,7 @@ document.addEventListener('DOMContentLoaded', () => {
             });
 
             if (data.success) {
-                // Plano 14 (RF-018): a conta só entra depois de abrir o link do e-mail
+                // Plano 14 (RF-002): a conta só entra depois de abrir o link do e-mail
                 mostrarConfiraEmail({ email, matricula, senha, tipo_usuario });
             } else {
                 showToast(mensagemDaApi(data, 'Erro ao realizar o cadastro.'), 'error', data);

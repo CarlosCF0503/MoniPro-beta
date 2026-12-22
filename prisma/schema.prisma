@@ -9,7 +9,7 @@ datasource db {
 enum TipoUsuario {
   aluno
   monitor
-  // Plano 7 (RN-014): só criado por scripts/criar-coordenador.js, nunca pelo cadastro público
+  // Plano 7 (RN-009): só criado por scripts/criar-coordenador.js, nunca pelo cadastro público
   coordenador
 }
 
@@ -21,7 +21,7 @@ enum StatusMonitoria {
   cancelada
 }
 
-// Plano 11 (RF-016): a vaga é presencial (com local) ou on-line (com link da sala)
+// Plano 11 (RF-006): a vaga é presencial (com local) ou on-line (com link da sala)
 enum Modalidade {
   presencial
   online
@@ -32,7 +32,7 @@ enum StatusAgendamento {
   confirmado
   concluido
   cancelado
-  // Plano 8 (RF-013): na lista de espera de uma vaga lotada. Não ocupa lugar; a posição é a
+  // Plano 8 (RF-012): na lista de espera de uma vaga lotada. Não ocupa lugar; a posição é a
   // ordem de entrada (id)
   em_espera
 }
@@ -50,7 +50,7 @@ model Usuario {
   // (ou parada além do prazo) é anonimizada, e anonimizado_em guarda quando
   ultimo_acesso  DateTime?   @default(now())
   anonimizado_em DateTime?
-  // Plano 14 (RF-018, RN-017): null = e-mail ainda não confirmado (login bloqueado). criado_em
+  // Plano 14 (RF-002, RN-012): null = e-mail ainda não confirmado (login bloqueado). criado_em
   // conta o prazo da conta pendente, apagada pela retenção se ninguém confirmar
   criado_em           DateTime  @default(now())
   email_confirmado_em DateTime?
@@ -132,14 +132,14 @@ model Agendamento {
   // Como a vaga era quando o aluno se inscreveu (só o que mudou), para o perfil mostrar o antes
   horario_anterior     DateTime?
   local_anterior       String?
-  // Plano 8: quando saiu da lista de espera e virou inscrição (RN-015)
+  // Plano 8: quando saiu da lista de espera e virou inscrição (RN-010)
   promovido_em         DateTime?
-  // Plano 12 (RN-016): o monitor marcou que o aluno faltou. Exclui a presença do monitor;
+  // Plano 12 (RN-011): o monitor marcou que o aluno faltou. Exclui a presença do monitor;
   // apagado pela retenção depois de 180 dias (LGPD)
   ausente_em           DateTime?
   // Plano 7: pedido de revisão da falta (recurso), um por inscrição
   recurso              RecursoFalta?
-  // Plano 6 (RF-006): a avaliação que o aluno deu a esta monitoria, uma por inscrição
+  // Plano 6 (RF-017): a avaliação que o aluno deu a esta monitoria, uma por inscrição
   avaliacao            Avaliacao?
 
   id_monitoria Int
@@ -157,7 +157,7 @@ model Agendamento {
   @@map("agendamentos")
 }
 
-// RF-008 / RN-009 (recuperar senha): o link de redefinição vale 30 minutos e uma única vez.
+// RF-004 / RN-004 (recuperar senha): o link de redefinição vale 30 minutos e uma única vez.
 // Só o hash SHA-256 do token fica no banco; o token puro existe apenas no e-mail enviado.
 model TokenRedefinicao {
   id         Int       @id @default(autoincrement())
@@ -172,7 +172,7 @@ model TokenRedefinicao {
   @@map("tokens_redefinicao")
 }
 
-// Plano 14 (RF-018, RN-017): tokens do link de confirmação do e-mail, guardados só como hash
+// Plano 14 (RF-002, RN-012): tokens do link de confirmação do e-mail, guardados só como hash
 model TokenConfirmacaoEmail {
   id         Int       @id @default(autoincrement())
   id_usuario Int
@@ -186,7 +186,7 @@ model TokenConfirmacaoEmail {
   @@map("tokens_confirmacao_email")
 }
 
-// Plano 3 (RF-010, RN-011): fila de e-mails de aviso. A ação (inscrição, edição, cancelamento)
+// Plano 3 (RF-014, RN-006): fila de e-mails de aviso. A ação (inscrição, edição, cancelamento)
 // grava a notificação na mesma transação; o backend envia depois, com novas tentativas.
 enum StatusNotificacao {
   pendente
@@ -213,7 +213,7 @@ model Notificacao {
   @@map("notificacoes")
 }
 
-// Plano 5 (RN-008 revisada, RF-011): cada ganho de pontos vira um evento com disciplina, motivo e
+// Plano 5 (RN-003, RF-019): cada ganho de pontos vira um evento com disciplina, motivo e
 // semestre. Usuario.pontos continua como saldo pronto (cache), atualizado na mesma transação.
 enum TipoEventoPontuacao {
   presenca_aluno
@@ -240,7 +240,7 @@ model EventoPontuacao {
   @@map("eventos_pontuacao")
 }
 
-// Certificados (RF-005): declaração de horas do monitor, uma válida por semestre. O snapshot
+// Certificados (RF-020, RF-021): declaração de horas do monitor, uma válida por semestre. O snapshot
 // congela nome, horas e sessões na emissão: o documento não muda depois.
 enum SituacaoCertificado {
   valido
@@ -272,7 +272,7 @@ model Certificado {
   @@map("certificados")
 }
 
-// Plano 7 (RN-014): cada ação de escrita do painel da coordenação, com quem e quando. Guarda só
+// Plano 7 (RN-009): cada ação de escrita do painel da coordenação, com quem e quando. Guarda só
 // ids e um resumo; o painel não apaga nem edita linhas.
 model Auditoria {
   id         Int      @id @default(autoincrement())
@@ -318,7 +318,7 @@ model RecursoFalta {
   @@map("recursos_falta")
 }
 
-// Plano 6 (RF-006/007, RN-013): o aluno com presença dos dois lados avalia a monitoria (1 a 5,
+// Plano 6 (RF-017, RF-018, RF-026, RN-008): o aluno com presença dos dois lados avalia a monitoria (1 a 5,
 // comentário opcional), uma vez, até 7 dias depois. O monitor vê sem o nome do aluno; a
 // coordenação oculta comentário ofensivo ou pessoal, e a nota oculta sai da média (22/11).
 model Avaliacao {

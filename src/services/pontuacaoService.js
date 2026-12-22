@@ -1,5 +1,5 @@
 // src/services/pontuacaoService.js
-// Plano 5 (RN-008 revisada, RF-011): extrato de pontos e ranking por disciplina e semestre.
+// Plano 5 (RN-003, RF-019): extrato de pontos e ranking por disciplina e semestre.
 // - Cada ponto é um evento com motivo, disciplina e semestre; o saldo continua em Usuario.pontos.
 // - O ranking mostra só monitores, zera a cada semestre e nunca expõe e-mail nem matrícula.
 // - A posição de um aluno só aparece para ele mesmo, no extrato.
@@ -56,7 +56,7 @@ class PontuacaoService {
         );
     }
 
-    /** RF-011: saldo, últimos eventos e a posição da própria pessoa no semestre. */
+    /** RF-019: saldo, últimos eventos e a posição da própria pessoa no semestre. */
     async extrato(idUsuario, agora = new Date()) {
         const periodo = periodoDe(agora);
         const [conta, eventos, idDisciplina] = await Promise.all([
