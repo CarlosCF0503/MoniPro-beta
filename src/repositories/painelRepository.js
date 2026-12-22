@@ -171,6 +171,21 @@ class PainelRepository {
     }
 
     /**
+     * Recusa a pendente: apaga as vagas dela e a própria disciplina. Os alunos nunca viram essas
+     * vagas (RN-013); se alguma tiver inscrição, nada é apagado. Devolve null se a disciplina não
+     * estava mais pendente e { inscricoes } se havia inscrição.
+     */
+    async recusarDisciplina(id, db) {
+        const inscricoes = await db.agendamento.count({
+            where: { monitoria: { id_disciplina: id } }
+        });
+        if (inscricoes) return { inscricoes };
+        const vagas = await db.monitoria.deleteMany({ where: { id_disciplina: id } });
+        const { count } = await db.disciplina.deleteMany({ where: { id, status: 'pendente' } });
+        return count ? { vagas: vagas.count } : null;
+    }
+
+    /**
      * Junta a pendente `origem` na aprovada `destino`: as vagas e os pontos passam para o
      * destino e a origem é apagada. Devolve null se a origem não estava mais pendente.
      */

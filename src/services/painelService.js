@@ -394,6 +394,53 @@ class PainelService {
     }
 
     /**
+     * Recusa a disciplina pedida (nome indevido ou fora do curso): ela e as vagas do monitor nela
+     * deixam de existir, e o monitor recebe o motivo por e-mail. Os alunos nunca viram essas vagas.
+     */
+    async recusarDisciplina(id, motivoDigitado, coordenador) {
+        const motivo = String(motivoDigitado || '').trim();
+        if (motivo.length < MOTIVO_MIN || motivo.length > MOTIVO_MAX)
+            throw new ErroAplicacao(
+                `Escreva o motivo com ${MOTIVO_MIN} a ${MOTIVO_MAX} caracteres. O monitor recebe esse texto.`,
+                400
+            );
+        const { d, vagas, registro } = await painelRepository.emTransacao(async (tx) => {
+            const d = await exigirPendente(id, tx);
+            const r = await painelRepository.recusarDisciplina(id, tx);
+            if (r && r.inscricoes)
+                throw new ErroAplicacao(
+                    'Esta disciplina tem inscrições. Aprove ou mescle com outra.',
+                    409
+                );
+            if (!r)
+                throw new ErroAplicacao(
+                    'Esta disciplina acabou de ser revisada. Recarregue o painel.',
+                    409
+                );
+            const registro = await painelRepository.registrar(
+                {
+                    id_usuario: coordenador.id,
+                    acao: 'recusar_disciplina',
+                    alvo: `disciplina:${id}`,
+                    descricao:
+                        `Recusou a disciplina "${d.nome}" (${r.vagas} ${r.vagas === 1 ? 'vaga removida' : 'vagas removidas'}): ${motivo}`.slice(
+                            0,
+                            300
+                        )
+                },
+                tx
+            );
+            return { d, vagas: r.vagas, registro };
+        });
+        logger.info(
+            { id_disciplina: id, id_coordenador: coordenador.id, vagas },
+            'Disciplina recusada'
+        );
+        avisarCriador(d, 'disciplina-recusada', { disciplina: d.nome, motivo, vagas });
+        return { vagas, registro: { ...registro, usuario: coordenador.nome } };
+    }
+
+    /**
      * Plano 7 (faltas, decisão de 21/11): a coordenação é a instância de recurso. Lista as faltas
      * do semestre, as inscrições passadas sem presença e quem está bloqueado agora.
      */

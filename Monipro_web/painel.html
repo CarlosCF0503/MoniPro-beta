@@ -278,6 +278,26 @@
       </form>
     </dialog>
 
+    <!-- Recusar uma disciplina pendente (o monitor recebe o motivo por e-mail) -->
+    <dialog class="pp-dlg" id="dlg-recusar-disc" aria-labelledby="rcd-titulo">
+      <form id="rcd-form" novalidate>
+        <div>
+          <h2 id="rcd-titulo">Recusar a disciplina?</h2>
+          <p class="pp-sub" id="rcd-sub"></p>
+        </div>
+        <div class="pp-campo">
+          <label class="pp-rotulo" for="rcd-motivo">Motivo</label>
+          <textarea id="rcd-motivo" rows="3" maxlength="300" placeholder="Ex.: o nome não corresponde a uma disciplina do curso."></textarea>
+          <p class="pp-erro" id="rcd-erro" aria-live="polite"></p>
+        </div>
+        <p class="nota-24h nota-bloco">A disciplina e as vagas dela são removidas. Nenhum aluno viu essas vagas. O monitor recebe o motivo por e-mail.</p>
+        <div class="pp-acoes">
+          <button type="button" class="pp-btn pp-btn-sec" data-fechar>Voltar</button>
+          <button type="submit" class="pp-btn pp-btn-perigo" id="rcd-confirmar">Recusar disciplina</button>
+        </div>
+      </form>
+    </dialog>
+
     <!-- Anular uma falta (a coordenação é a instância de recurso; justificativa obrigatória) -->
     <dialog class="pp-dlg" id="dlg-anular" aria-labelledby="anu-titulo">
       <form id="anu-form" novalidate>

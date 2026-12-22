@@ -1,5 +1,6 @@
 // Plano 7, PR 3, contra o Postgres real: disciplina criada por monitor fica pendente, só quem
-// criou a vê, e a coordenação aprova ou mescla (vagas e pontos passam para a aprovada).
+// criou a vê, e a coordenação aprova, mescla (vagas e pontos passam para a aprovada) ou recusa
+// (a disciplina e as vagas dela são removidas).
 const request = require('supertest');
 const app = require('../../src/app');
 const h = require('./helpers');
@@ -179,5 +180,86 @@ describe('Revisão pela coordenação', () => {
         ).toBe(400);
         expect(await h.prisma.disciplina.count({ where: { status: 'pendente' } })).toBe(2);
         expect(await h.prisma.auditoria.count()).toBe(0);
+    });
+});
+
+describe('Recusa pela coordenação', () => {
+    const MOTIVO = 'O nome não corresponde a uma disciplina do curso.';
+
+    it('remove a disciplina e as vagas dela e registra o motivo', async () => {
+        const { coord, doCriador, pendente } = await cenario();
+        for (const dias of [3, 4])
+            await doCriador.post('/monitorias', {
+                id_disciplina: pendente.id,
+                horario: emDias(dias).toISOString(),
+                local: 'Sala 1'
+            });
+        const doCoord = await como(coord);
+
+        expect((await doCoord.post(`/admin/disciplinas/${pendente.id}/recusar`)).status).toBe(400);
+        const r = await doCoord.post(`/admin/disciplinas/${pendente.id}/recusar`, {
+            motivo: MOTIVO
+        });
+        expect(r.status).toBe(200);
+        expect(r.body).toMatchObject({ vagas: 2 });
+
+        expect(await h.prisma.disciplina.findUnique({ where: { id: pendente.id } })).toBeNull();
+        expect(await h.prisma.monitoria.count({ where: { id_disciplina: pendente.id } })).toBe(0);
+        expect(await h.prisma.disciplina.count()).toBe(1);
+        expect(
+            await h.prisma.auditoria.findFirst({ where: { acao: 'recusar_disciplina' } })
+        ).toMatchObject({
+            alvo: `disciplina:${pendente.id}`,
+            descricao: `Recusou a disciplina "Calculo 1" (2 vagas removidas): ${MOTIVO}`
+        });
+        expect((await doCoord.get('/admin/disciplinas')).body.disciplinas).toEqual([]);
+        expect(
+            (await doCoord.post(`/admin/disciplinas/${pendente.id}/recusar`, { motivo: MOTIVO }))
+                .status
+        ).toBe(404);
+    });
+
+    it('aprovada ou com inscrição: 409, nada é apagado', async () => {
+        const { coord, aluno, calc, doCriador, pendente } = await cenario();
+        const vaga = await doCriador.post('/monitorias', {
+            id_disciplina: pendente.id,
+            horario: emDias(3).toISOString(),
+            local: 'Sala 1'
+        });
+        await h.prisma.agendamento.create({
+            data: {
+                id_aluno: aluno.id,
+                id_monitoria: vaga.body.monitoria.id,
+                data_hora: emDias(3)
+            }
+        });
+        const doCoord = await como(coord);
+
+        const comInscricao = await doCoord.post(`/admin/disciplinas/${pendente.id}/recusar`, {
+            motivo: MOTIVO
+        });
+        expect(comInscricao.status).toBe(409);
+        expect(await h.prisma.monitoria.count({ where: { id_disciplina: pendente.id } })).toBe(1);
+        expect(await h.prisma.disciplina.count({ where: { id: pendente.id } })).toBe(1);
+
+        const aprovada = await doCoord.post(`/admin/disciplinas/${calc.id}/recusar`, {
+            motivo: MOTIVO
+        });
+        expect(aprovada.status).toBe(409);
+        expect(await h.prisma.disciplina.count({ where: { id: calc.id } })).toBe(1);
+        expect(await h.prisma.auditoria.count()).toBe(0);
+    });
+
+    it('aluno e monitor não recusam', async () => {
+        const { aluno, criador, pendente } = await cenario();
+        for (const u of [aluno, criador])
+            expect(
+                (
+                    await (
+                        await como(u)
+                    ).post(`/admin/disciplinas/${pendente.id}/recusar`, { motivo: MOTIVO })
+                ).status
+            ).toBe(403);
+        expect(await h.prisma.disciplina.count({ where: { id: pendente.id } })).toBe(1);
     });
 });

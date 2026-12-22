@@ -1,5 +1,5 @@
-// Plano 7, PR 3: disciplinas criadas por monitores ficam pendentes até a coordenação aprovar ou
-// mesclar. O banco real fica com tests/integracao/coordenacaoDisciplinas.int.test.js.
+// Plano 7, PR 3: disciplinas criadas por monitores ficam pendentes até a coordenação aprovar,
+// mesclar ou recusar. O banco real fica com tests/integracao/coordenacaoDisciplinas.int.test.js.
 jest.mock('../src/repositories/painelRepository');
 
 const request = require('supertest');
@@ -234,6 +234,79 @@ describe('Mesclar', () => {
     });
 });
 
+describe('Recusar', () => {
+    const MOTIVO = 'O nome não corresponde a uma disciplina do curso.';
+
+    it('remove a disciplina e as vagas, registra o motivo e avisa quem criou', async () => {
+        repo.buscarDisciplina.mockResolvedValue(pendente());
+        repo.recusarDisciplina.mockResolvedValue({ vagas: 3 });
+
+        const r = await painelService.recusarDisciplina(31, `  ${MOTIVO}  `, COORD);
+
+        expect(repo.recusarDisciplina).toHaveBeenCalledWith(31, 'tx');
+        expect(r).toMatchObject({ vagas: 3 });
+        expect(r.registro.usuario).toBe('Profa. Helena');
+        expect(repo.registrar.mock.calls[0][0]).toMatchObject({
+            acao: 'recusar_disciplina',
+            alvo: 'disciplina:31',
+            descricao: `Recusou a disciplina "Calculo 1" (3 vagas removidas): ${MOTIVO}`
+        });
+        await esperarEmails();
+        expect(enviados[0]).toMatchObject({
+            para: 'carlos@exemplo.invalid',
+            modelo: 'disciplina-recusada'
+        });
+        expect(enviados[0].dados).toMatchObject({
+            disciplina: 'Calculo 1',
+            motivo: MOTIVO,
+            vagas: 3
+        });
+    });
+
+    it('uma vaga só: "vaga removida" no singular', async () => {
+        repo.buscarDisciplina.mockResolvedValue(pendente());
+        repo.recusarDisciplina.mockResolvedValue({ vagas: 1 });
+        await painelService.recusarDisciplina(31, MOTIVO, COORD);
+        expect(repo.registrar.mock.calls[0][0].descricao).toMatch(/\(1 vaga removida\)/);
+    });
+
+    it.each([undefined, '', '   curto  ', 'x'.repeat(301)])(
+        'motivo %p: 400, sem mexer no banco',
+        async (motivo) => {
+            await expect(painelService.recusarDisciplina(31, motivo, COORD)).rejects.toMatchObject({
+                statusCode: 400,
+                message: expect.stringMatching(/10 a 300 caracteres/)
+            });
+            expect(repo.emTransacao).not.toHaveBeenCalled();
+        }
+    );
+
+    it('inexistente 404; já aprovada, com inscrição ou revisada ao mesmo tempo 409', async () => {
+        repo.buscarDisciplina.mockResolvedValue(null);
+        await expect(painelService.recusarDisciplina(31, MOTIVO, COORD)).rejects.toMatchObject({
+            statusCode: 404
+        });
+        repo.buscarDisciplina.mockResolvedValue(pendente({ status: 'aprovada' }));
+        await expect(painelService.recusarDisciplina(31, MOTIVO, COORD)).rejects.toMatchObject({
+            statusCode: 409
+        });
+        repo.buscarDisciplina.mockResolvedValue(pendente());
+        repo.recusarDisciplina.mockResolvedValue({ inscricoes: 1 });
+        await expect(painelService.recusarDisciplina(31, MOTIVO, COORD)).rejects.toMatchObject({
+            statusCode: 409,
+            message: expect.stringMatching(/tem inscrições/)
+        });
+        repo.recusarDisciplina.mockResolvedValue(null);
+        await expect(painelService.recusarDisciplina(31, MOTIVO, COORD)).rejects.toMatchObject({
+            statusCode: 409,
+            message: expect.stringMatching(/acabou de ser revisada/)
+        });
+        expect(repo.registrar).not.toHaveBeenCalled();
+        await esperarEmails();
+        expect(enviados).toHaveLength(0);
+    });
+});
+
 describe('E-mails', () => {
     it('aprovada e mesclada', () => {
         const a = montar('disciplina-aprovada', { nome: 'Carlos Mendes', disciplina: 'POO' });
@@ -246,6 +319,18 @@ describe('E-mails', () => {
         });
         expect(m.assunto).toBe('Sua disciplina "Calculo 1" passou para "Cálculo I"');
         expect(m.texto).toMatch(/Vagas movidas: 2/);
+    });
+
+    it('recusada: traz o motivo e as vagas removidas', () => {
+        const r = montar('disciplina-recusada', {
+            nome: 'Carlos Mendes',
+            disciplina: 'Calculo 1',
+            motivo: 'Nome fora do curso.',
+            vagas: 2
+        });
+        expect(r.assunto).toBe('Disciplina não aprovada: Calculo 1');
+        expect(r.texto).toMatch(/Motivo: Nome fora do curso\./);
+        expect(r.texto).toMatch(/Vagas removidas: 2/);
     });
 });
 
@@ -263,7 +348,11 @@ describe('Rotas /admin/disciplinas', () => {
             expect((await com(request(app).post('/admin/disciplinas/31/mesclar'), t)).status).toBe(
                 403
             );
+            expect((await com(request(app).post('/admin/disciplinas/31/recusar'), t)).status).toBe(
+                403
+            );
         }
+        expect(repo.recusarDisciplina).not.toHaveBeenCalled();
     });
 
     it('lista, aprova e mescla pela coordenação', async () => {
@@ -287,6 +376,16 @@ describe('Rotas /admin/disciplinas', () => {
         });
         expect(m.status).toBe(200);
         expect((await com(request(app).post('/admin/disciplinas/31/mesclar'), coord)).status).toBe(
+            400
+        );
+        repo.buscarDisciplina.mockResolvedValue(pendente());
+        repo.recusarDisciplina.mockResolvedValue({ vagas: 0 });
+        const rc = await com(request(app).post('/admin/disciplinas/31/recusar'), coord).send({
+            motivo: 'Nome fora do curso de Engenharia.'
+        });
+        expect(rc.status).toBe(200);
+        expect(rc.body).toMatchObject({ success: true, vagas: 0 });
+        expect((await com(request(app).post('/admin/disciplinas/31/recusar'), coord)).status).toBe(
             400
         );
         const ruim = await com(request(app).post('/admin/disciplinas/x/aprovar'), coord);

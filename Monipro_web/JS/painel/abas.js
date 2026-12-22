@@ -236,7 +236,7 @@ export function criarAbas({ S }) {
 
     function abaDisciplinas() {
         return (
-            '<p class="pn-dica">Disciplinas cadastradas por monitores ficam ocultas para os alunos até a revisão. Aprovar publica a disciplina. Mesclar junta com uma que já existe: as vagas e os pontos passam para ela.</p>' +
+            '<p class="pn-dica">Disciplinas cadastradas por monitores ficam ocultas para os alunos até a revisão. Aprovar publica a disciplina. Mesclar junta com uma que já existe: as vagas e os pontos passam para ela. Recusar remove a disciplina e as vagas dela, e o monitor recebe o motivo por e-mail.</p>' +
             tabela(
                 [['Nome pedido'], ['Pedido por'], ['Parecida com'], ['Vagas', 'num'], ['', 'num']],
                 S.disciplinas.map(
@@ -253,7 +253,10 @@ export function criarAbas({ S }) {
                             : '<small>nenhuma</small>') +
                         '</td><td class="num">' +
                         d.vagas +
-                        '</td><td><div class="pn-acoes">' +
+                        '</td><td><div class="pn-acoes pn-acoes-linha">' +
+                        '<button type="button" class="pp-btn pp-btn-texto-perigo pp-btn-p" data-pn="recusar-disciplina" data-id="' +
+                        d.id +
+                        '">Recusar</button>' +
                         '<button type="button" class="pp-btn pp-btn-sec pp-btn-p" data-pn="mesclar" data-id="' +
                         d.id +
                         '">' +
@@ -456,6 +459,7 @@ export function criarAbas({ S }) {
             revogar_certificado: [ICO.x, 'perigo'],
             aprovar_disciplina: [ICO.ok, 'ok'],
             mesclar_disciplina: [ICO.juntar, ''],
+            recusar_disciplina: [ICO.x, 'perigo'],
             marcar_falta: [ICO.alerta, 'perigo'],
             anular_falta: [ICO.ok, 'ok'],
             aceitar_recurso: [ICO.ok, 'ok'],

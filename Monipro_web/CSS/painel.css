@@ -107,6 +107,8 @@
 .pagina-perfil .pn-filtro button { min-height: 36px; padding: 0 14px; border-radius: 9px; font-size: 13px; font-weight: 700; color: var(--slate-ink); }
 .pagina-perfil .pn-filtro button[aria-pressed='true'] { background: var(--white); color: var(--navy); box-shadow: var(--sombra-cartao); }
 .pn .pn-acoes { display: flex; justify-content: flex-end; gap: 6px; flex-wrap: wrap; }
+/* Disciplinas: três ações na mesma linha; no celular a tabela rola para o lado */
+.pn .pn-acoes-linha { flex-wrap: nowrap; }
 .pn .pn-cod { font-family: ui-monospace, Consolas, monospace; font-size: 12px; color: var(--slate-ink); }
 .pn .pn-tabela-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; }
 .pn table { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 720px; }
